@@ -160,8 +160,26 @@
    "https://deepmind.google/blog/accelerating-mathematical-and-scientific-discovery-with-gemini-deep-think/"
   ]
  },
+ "Google Search Central": {
+  "last_checked": 1796835240.676985,
+  "seen": [
+   "2026-12-09-Generative-AI-performance-data-and-platform-properties-in-the-Search-Console-API",
+   "2026-12-01-How-to-be-heard-within-the-AI-search-conversation",
+   "2026-12-01-Deeper-insights-into-your-Search-generative-AI-and-property-group-performance-in-Search-Console",
+   "2026-11-16-New-filtering-and-reporting-capabilities-in-the-Search-Analytics-API",
+   "2026-11-11-Moving-to-a-CDN-without-overwhelming-your-origin-(or-blocking-Googlebot)",
+   "2026-11-04-Search-Central-Live-in-Zurich-is-back!",
+   "2026-10-30-Supporting-a-shared-AI-training-control-for-websites",
+   "2026-10-06-New-learning-paths:-curated-YouTube-playlists-for-Search-fundamentals-and-Technical-SEO",
+   "2026-09-24-Announcing-web-multimodal-Search-performance-reporting-in-Search-Console",
+   "2026-09-16-Search-Central-Live-Deep-Dive-Europe-2026:-Meet-the-community-speakers"
+  ]
+ },
  "Hacker News (300+ points)": {
   "seen": [
+   "https://news.ycombinator.com/item?id=50822944",
+   "https://news.ycombinator.com/item?id=50818663",
+   "https://news.ycombinator.com/item?id=50812260",
    "https://news.ycombinator.com/item?id=50818064",
    "https://news.ycombinator.com/item?id=50814491",
    "https://news.ycombinator.com/item?id=50813672",
@@ -1122,6 +1140,7 @@
  },
  "OpenAI": {
   "seen": [
+   "https://openai.com/index/mazda-openai-automotive-design-astra",
    "https://openai.com/index/vulnerability-response-with-ai",
    "https://openai.com/business/customer-stories/perplexity-builds-and-secures-codex",
    "https://openai.com/index/millennium-expands-openai-access",
@@ -2572,6 +2591,100 @@
    "https://openai.com/index/team-plus-plus",
    "https://openai.com/index/weight-normalization",
    "https://openai.com/index/introducing-openai"
+  ]
+ },
+ "Search Engine Journal": {
+  "last_checked": 1796835240.676985,
+  "seen": [
+   "https://www.searchenginejournal.com/a-new-framework-for-managing-bot-traffic-in-the-age-of-ai/594081/",
+   "https://www.searchenginejournal.com/30-ai-prompt-ideas-examples-for-ppc-updated-november-2026/595065/",
+   "https://www.searchenginejournal.com/google-search-inject/600766/",
+   "https://www.searchenginejournal.com/fix-ai-visibility-gaps-writesonic-spa/599786/",
+   "https://www.searchenginejournal.com/google-nick-fox-discovery-ads-pilot/600671/",
+   "https://www.searchenginejournal.com/how-did-my-2026-seo-aeo-geo-predictions-age/600429/",
+   "https://www.searchenginejournal.com/the-lead-gen-smart-bidding-spectrum-how-to-balance-data-density-and-lead-quality/599337/",
+   "https://www.searchenginejournal.com/google-ads-nano-banana-3/600633/",
+   "https://www.searchenginejournal.com/chatgpt-business-hub-gives-smbs-more-control-but-claiming-doesnt-guarantee-visibility/598193/",
+   "https://www.searchenginejournal.com/what-still-works-for-brand-discovery-as-ai-changes-search/599143/",
+   "https://www.searchenginejournal.com/google-announces-december-2026-spam-update/600601/",
+   "https://www.searchenginejournal.com/google-ads-to-pause-shopping-ads-in-italy-on-december-16/600529/",
+   "https://www.searchenginejournal.com/forget-google-zero-the-real-threat-is-discover-zero/600114/",
+   "https://www.searchenginejournal.com/more-than-half-of-shoppers-used-ai-on-black-friday-but-ai-agents-only-placed-1-order-in-6150/600426/",
+   "https://www.searchenginejournal.com/what-belongs-in-your-2027-ai-search-plan-free-sej-live-event/599745/",
+   "https://www.searchenginejournal.com/39-of-advertisers-are-losing-search-query-data-45-are-gaining-it-iab-finds/599927/",
+   "https://www.searchenginejournal.com/the-week-after-christmas-splits-retailers-2-years-of-data-from-4-brands/596276/",
+   "https://www.searchenginejournal.com/ga4-data-for-chatgpt-ads-what-openai-imports-from-your-property/600406/",
+   "https://www.searchenginejournal.com/adding-stats-quotes-barely-moved-ai-citations-study-finds/600401/",
+   "https://www.searchenginejournal.com/google-trends-retiring-classic-explore/600392/"
+  ]
+ },
+ "Search Engine Land": {
+  "last_checked": 1796835240.676985,
+  "seen": [
+   "CBMiekFVX3lxTE1uZlExbmdGbkRNNkpTYmd5eFlKV296SHBlUVB3TDA2NGs3NEoxcFd0QmVJTGZ2d19ONzlnd3BVWlhja0xrZXRPcXpJcXhGa0NwaVNmSWlkQ0hPLU9DT1hfdTM2WTV5YkpIeHpfR1JDNDNTZlR4TWZvcG9R",
+   "CBMimgFBVV95cUxOOXZ6TkdQd0RTWFNRb0pydjZBbVE1aFpLTE9Sc081eURnLUhLMVpTU1c2UWh2cV81Z19PV0c1Wkp4Z2lnbXY2Y2gwTzFSQm8zSm84M3o5cDFIRFNOX1pkSXFKMHFoOHFvQWdTR3RBLUlDZU95VzRaWm9iZUF6aDEyRmNDNlY3UTdtdlEzbU45b1FTR2xPY1lrRU9R",
+   "CBMiigFBVV95cUxPdk9jU0lSXzJYLS1qVTNUXzlDQkV5OVBZd3huTUpUR0xpZW5uTjl5a19xYV8xdmxHaXRVWVYtNDBEWHBlYVVSclhIVjFxRzJ2S19rY0FVdG5hcVFDQnNHSFlIaWk2MFl5UDM0WEJtU0hBcTNQUWZJbFlQenpfYzg2QTVpa0FsWFJsd1E",
+   "CBMigwFBVV95cUxPV2VoVnhERHJWZ2Z0c01VbFpPNDZPeWFvLVZ1cEstclVuVzZGM0VzODFLYkh5LTYzaUF4V01kYnN4bkNWT3NQNEJlM0x2M2tlaG96dDZOX0RiS3JYSmVkakZEbG9SRVVZbzdCeWdZRU1kZGxWdTJIUXJyeDNKRkxtbGxWOA",
+   "CBMijAFBVV95cUxNZUp0bmVraHZDdVRsTTlKTXNtUjE2X0xkVHVxTnVIRl9xdHFrMEVwdHU3WHZOaFNVXzFZcVllM1g0WjhRMUctRlZfd2ZxNzBXSHExUVU3ZkdZQXZRNW5LN1UzbUZIRTNwTUVBckt1NDh0ZW50Tjlhb3pNa3V2Rkd4RTJad2ZBM3lubTBDNQ",
+   "CBMiiwFBVV95cUxQYnNzQXNsUFpxdjdhMFR1dmlLaThvdTZTNUdCcHVfQWxtMWZtdWx1NDR6T1I0c0dubFd3elhJOFI4dGhRcHNYcVg2czRLVGdBY29tSF8weFowMk95SzMtWWQ2M3JCOEdocm1aRHdMTDJBZjNyNlJIYXpzaWZvNWxpNnJwdWtrYzZlVVc4",
+   "CBMigAFBVV95cUxQMjllLWpBSF9Eam1qMFhkUkJQX1dFaXRNa0hJazBUQnpzLVNhRWJpdkZ4cm5YTXQ1TEZyNVFMY24xTFdSdGRFdVV4RzFEMjI3dU00Ujd3MV9BaVNrZXpPT0FSNGVvaThyZkFMZUtiMklNNjdfWm92NnF2c2JCS1FsMQ",
+   "CBMijwFBVV95cUxOMTFONFhWV1VhLWYwSXdUUGh3UkJjNlZqa3dmcGpLeUpBdjkzTHpDaGZXX1NBcVZuTWRzVWJCN21kUU12RUxqTlpaRjRxNGpvY0h0UTVZaDh5VFhCT3NheWk0eFg1TUVMNlZwdmRfVVdjb1M3U2dRVDNJM1JKZ0h3bE1TMkMxUWxBQjVVQjIwaw",
+   "CBMiogFBVV95cUxQMnpaaTBaMjhqMFZHcTgzY1pWTDl5alRQcGd0TWIybW8zLVB0M1g3cnB3WTNNdmJFZS00eHZfczZ5ejlRaWtYcS1iV3lFTnpyRkk3NlBHanV0ZnN4YllNamNOYklhNzBfU3AzSThoV0t6QXpYX2lpbTh5NnJySkpSb193OFVDTlg3Zk5BRGMwclJUU29DSTU1WXpBRXNCQVhUcWc",
+   "CBMijwFBVV95cUxQVXpyaU5XZ1ZxS1J4UU05bFNETEhGRVRjOEJhMUQxbTFIelR2RjhTQXBtS1pBRndJdU9PYXl5anBjMmRGbTJDM3o1cjhUblVrTzQyalJCMk9ZSXU2NFBvZlVPMEZuM3JXQkpfaEJpTnJyb0gxRHVfc19kRXB6ZFNPSHEwejQxcFlrbGZwd1ozNA",
+   "CBMimgFBVV95cUxOZUE0S1J5SFBIcDNZS203NWd5Wk5tTVRaQy1tODRIZ1RyOVVtX0hla3J5WEVaWDZWR0dSd3ZfQXZJTmZwM244b2owcFhQMnd2VmhnNUtKLUFsNWVlSHpqd1pLSmhwQW8zZ0NGdjNCc0ZWSGtfWjJSeHV3eTVBS3Y5cVlNVUNnbFB5dm9OZmFKOFA4ajk1WmVNX2tR",
+   "CBMilAFBVV95cUxPdU5lTUxGZlhMZjZrV3pMSkU3SUMyOWJBNG5NMExYeVVneE5sUVcyUFJNS3BnQktVUS11aEZ2aWo3aUVpRGpGTmEtZWxTMXc2RmwxcmtGbTBiOWtCa2JJbGhJTGZNZU15UEFLWk9OeUc1YmpER2lWNExCa3dqZ1ZDcXlQVl81b2FTeUtscHExQmZORDdk",
+   "CBMieEFVX3lxTE9ZT3dzN0pEcWFBTEZTYy1RbHd5eHM4TEE5R1lpMFR1YjFwMl9DNFY1SkFaMXNnWXNUeDhlb1M2cGx3c2lRU2JOVzk4eW1zb0hfejhlY05xNGNtR3V0QlBCcnRhUThJcHg5dGFxWEx0MXRvUkctU01KRA",
+   "CBMihwFBVV95cUxQeTBhWTRjTFV2d0hCVG12WDhEa0lFSGxZY0RKMzcwMGdjWTRmVGpTbUZGRWxpRElHM0J0S3BINkYyQkc4VF9WSDJ5UXFMbnc4NFlRRXdYTXlNTkhmU2x2RXRzMDB3d0Y1amxnQWdEZUVtMzh2X0FkeUVGbUZ5US1ydUN6eUFiUzA",
+   "CBMiiAFBVV95cUxNUGZzMUpfVUpVeTJodmpoZDhpVlhvTzBPbXdqUDB0ejBoZFlQRktrVWxhTm5McVpNdTlBOE1UdzVoTWRHUnZSYlhaY1BhUXFnMHdRUVFseEo3V0FONzFGbUIyTjVnSmZlRHFrN2NubVNPSWJ2cHFpOE1LVDc4Y3REU1plZzk3cC1C",
+   "CBMihwFBVV95cUxPTEhFdVVjMHhxWUUzS3pKM2Raam1TZUdRV0dkZERrQ1lORUdDTDVNWUM1czlrTU03WlBpX2NXZmI4Y2dtUG00clpGdnh1UDJlaWd5QkJ4VDF2cUUtazg0Rms1cUN2N29zYmZSeFpuZWdjMDMxTHd5Vl9Xa3d6UUlsZ0lybnk4bGM",
+   "CBMipgFBVV95cUxQN0VSaWE4N0ZDN0tNMUUtTnE4Y3pEcS1yLThzRjRuRGlRbTlablg1Z21wZlFRYkpmTVFfVm5COHp0MlhpaktjeGNrcHRJN2EzRGMzei1BWXFVMVNPR285ZmRqU2RHWThHNjlaekxqbGpYZFk1NFVvNlc1dHJLLTZrZmxHY0hnbnZtZV9JOEwwSVVBUHdkbldJLVlTdmtsY2w3T0tBa2Z3",
+   "CBMirgFBVV95cUxNbUZWREYzYnFES0hNNGEwM1huTzEtTEFTV2k2TWYwMkYybDlXUXNvMUcybFp0cEtRT3REZXdZdTZ2dVd5bW9BVXkwQnFack9JMDJyMDNDbUFpUHBpU2xyMjNvUW5pcFlrUUhfMlA1MzVPMFZoU1JlQ2xzOVI1TzlMTjVXVnd5bl9wSmkzek1RaXJHQnh0UVVZUWtSeHNISlV0RkZNclVIMVFiS1RNNHc",
+   "CBMipgFBVV95cUxQRjdZTFgwWlFEVTJQUUFWbVZtdGNaaVlDanBadGoyalM1dHllLUgtbFp3SzlqQXJMU0IxVmJqbUJJeTM1ZWY4aHN4TERjaWFSR2VFMG9BeS15TlRMa083LVlWWDRXelAwWjJHb2VKUkprenByQVczbzdvMVB3aDk0bWZSMTYyZmV2aVhtWHdZeWhxQjZRQ1NXbVU0X1BpSjZKcy1vSHdn",
+   "CBMifkFVX3lxTE43bmlnU2tfMFMzNGhTb1YzdHY5aUpJNVZLQWZqcUdXd3MxQ1ZjMUsyYzlpSEdsam9OV2VQSDRIQWZkaDZVdnUtbDRVTWxQeUNOczR6b0kyb2tSb1pFRVhIcUFTZm8zOE02SG1adUVfUHlqdW40Umt1M19xOVd5QQ",
+   "CBMicEFVX3lxTE42Q0kxbHJIcW9kc2JyVG9sNGgyLVB2UDE4cUlLcnhmMXFBa0ItRkJBY0c1OHZVTEQyNWJWYWZzNzdlaU9TNDYybmpUR2dHVTNZX3lFZExzcG1JQXVDT21EeDA0bDJPalBmMVIxZDdzb1Q",
+   "CBMiiAFBVV95cUxNYi15VmVOSk1LWlJ0M3VWbGFjS1A0VlF3Y1BoVTJlUFB6QWpVRVNKb3YxNnlrblRpZ004b20xYWd2Yk90MlVQTDJhREF1TnJXRk9HaElTS0lxdWxGckNDTkhVMzRlSmo5Ykg1VjltUVdHQzduM3pmdXFfM0Q4ZFFpU1BmUzhpV0po",
+   "CBMitAFBVV95cUxPU2tZRVZFd0NPTlpKNGRZLTVsNGxrWHlhVXZIeWlnV1IteWdCMW9fam5udXZ6Y2R1d25zYzktYUx2MENCTjcyeWFJOUptX2k3LU1fYllYUGtQaURQUUkyRzNsdHRoeXhXVkhFR3l6MGpabXVxczBCY0ZzUWhKMHNGYVZCY25ObTYtU2d2M1ozUlY0c1lHaUNzUk5EOF9rTjlRRkN0UVNUdGxjb29OZTI1Q3VzbDY",
+   "CBMibEFVX3lxTFAxZEh0aHFaZUZLdGQtREtWNHUxRTMwa3FfeGFrWEQ4a01YNTNHV0ZyRHVhZ0VnSkF1RUQ5VGJHeDdLNkpZdy1jZ1NTRkZqbzJ0SnJNT1d4UlJocmZaTXlReUZES2FDR2ZaUzNkbw",
+   "CBMiggFBVV95cUxQYVhDUldkbk0xNUl5TDJqVVowRnJOZTZOb0FJdEVZX2p1Vk5mOTZ0ek1yWnByck5FQlpzaW5jVzd6cmY2RDdEeEdmaGtVa2E1VjNuWHdZdGNYWkN4Y2FmUUZqUlloMWJUS0FKNEpVaElXQW5tWXN5bEozX3VoLXdOT2hn",
+   "CBMigAFBVV95cUxQU2Vqc0daVmxGMUlwS3lnWkNibUJaWXlVMGNZMUJfYzFYZlNNZXRiaHpWcmVHVmdMQlQwU2FRSEFDMGQySHZxWWpPRlpadVpzdHI1WXBKSGNHd3hBbjZGVmM3Z01RSTI5UlR6eVoxZExRWWFyNGROaUpLWERyYWI2RA",
+   "CBMiggFBVV95cUxPNDhnb0x0Q1dOMWYyWHZZOS16QmN6UTlDTmhGbHpiTVl5ZFZGSlUya1d1V1pUeGJKQmVRLUlwVmFCdm1CZUs4REtBSXA4WGVzVlR4aVBwVWFTODlaUGFJV0x3VDJaVFZQbUpfczh4RlVBZE44Tjk0YXpva3IxSTRUVTFB",
+   "CBMiiAFBVV95cUxNUjJFcm4wTEQtNFZ3czd1b3NWVXN6RGNWUm1sMUlmZjc3U1dpSnNoRlhLTjk1QVcySDEtRmxvOVYtdS1zQU5salRha1ZhaC1ZckJWMWp3YXdYM0F3dzZmcEZRVmoyRjVITDF6d0lBZ21aTEVWNDY2R1c1U1lEQnM0VWdhTjRTRTFn",
+   "CBMidkFVX3lxTE00WWpwS0I4dzBFQWN1Z3Bxend4bmIzTWxqZEZRVW1qckh5LUNBamliSGc1Sko2ckplUDFOaHdFSEw4ZTdpNjRLSVhQVGZQMmtjMlpUOUFCZW9TamQxWkZBYkw5Rl9ISEFFc0ZYbWw1V3phV21fbUE",
+   "CBMibkFVX3lxTE5jc0JhalBFN0QxM2lDVHlVdnFoVHkxRy0zUGtWbFd6UGJad0NFUF9vUTl6TXVxeFdnWlhzdV8tckE0WXE4b1pWNnZjSi13NDJlX0s3bG9zUFdjOWJ5aDM2LUNBNDNta2FEa0lMVkZB",
+   "CBMilAFBVV95cUxOSDhQQUdFRC1HZUFPOHBCWUNfejg3TkpVV2c2bUpPd2ZzQ09Od0lWSG91d2NzYzRsdlBHWEtQckZ4NW5RRmxZSk10a2tubzY4Vk1neHZjRjhtQW53Sl9PbGNRVnVLa095VVZnSDN3djg2cWlDdUdFQkN1WWtEZ09Hd3hkR0dWLXN3MmVZSFdLTUJRNHZ4",
+   "CBMihwFBVV95cUxNUFV2WTBSUm5zUERrWmlXWFdJSC1JWDZDR3ZEMzJGa1o5UlhwV0tTU2xZNm1kYmJFUG9Ga0N4eXRERmNnNGNNTmhsRnlXMUN3aEU5RnhHRFdxdkI3NXlCVDM1R2pBLUlJS24tU0tzTEs4YW5xUVlWYXpvRUxveHFrMEVNVi1abzQ",
+   "CBMiuwFBVV95cUxPNmhhOEg0Vmtfc2xPcW42MzRDMXdLRHRJaFhPU1VYeEllSlhYVHc1T1VlVG5MZk1BbW14M3pFT28zUEZ6SmtqOUFJRG44aDdSZjRTakkyMWd0WWxSRkRUUU1tVkdWLU5VQmpPZG11LURWWmpPTnJ6NUoxMHdJMUl0MmpQMExlNVBXcTVZbDJ4MzFsYjdYTzF5d3ZrRWNFSDRrbmpWNjFoalFNb2t5alpoVlZZQmRIMHRNVnFN",
+   "CBMipwFBVV95cUxPQTBkTkZkZU1xdUlKeUZjUFZ5Snd3anZ1aTNRb2t0aFU5Mk5ZNXlnRnktSlhYbDhKZENPOUJTQlVsTVBFOTBYcHdXd0Y0QlZyWmNKQ25jSHhVa0lVaV9PcDN2R0t0dkN6LWNrT1J0WkxPa2tOVlVfR2toVGNreXNSQlhaMXhWMnlTTFI2SU1sbDlCMkItLW90ZWE2bGJfOU5hTTdQU1lGcw",
+   "CBMipgFBVV95cUxOSmhaX3c4UkVnVmxDdEluMkFSWnRFa1dHQ3ZRaWdXYlN4Vk03RGNlWW5QRUNjVG1kYll0TDBuX0ZBMDJ2cFYyNzMtWUZwMWpSeHo2WTBSY3UxaUpYZVFRN0RkZVppVlRWSzJXMURuZWtMUG84aWVZTW5Melp6V0ZHNFIxQzVXdVRyekpJT0xpdG9QbWhLZmwzdzhUTVBWOGNZd1JWLUl3",
+   "CBMiekFVX3lxTE93UmE2VFpxQmlTTUs2YVo3VDUxX1JNNFNPWVlHZWRXMUNNTmFpLW0xNmRVRXRLdzJBTmlpbXFfQ1Q0Zm5lT0xjN2JoVjI0bzhUOE4xQ2g5TFJNRThiXzZBdTZGbnBCeEk3MUIxTVZoa1F6djN5MnZNVzlB",
+   "CBMiZkFVX3lxTE93d19CUDJNZ2hEd3l2RFl0ODItYlA2a01zTldFaTVNZXhYcXBNZ3h1d0JTVEt5bUVlZlhGQkptTjBsZmNtMXppZjZHNEZFSkYwRHJfeFVEQWdWUDRkZzhBd2I3bkZVQQ",
+   "CBMicEFVX3lxTE83NUJSSzBtMWVWMTlXUHlhT1RjSTVGU2NUWmFnMGNxLVZmeTVNTHBlQ1JNemxxNVg5aUN1LVRrODJpSWp6LWZtVlNBS3JraVd4ZU9zVHNZRkZxbFpwRGVMNWpYSGhJaTVqblVMOHlzMlo",
+   "CBMiWEFVX3lxTE1nQUpMRzU4SXV6SWg3dkZCb1A5QkVBSVdBMmxsMVNoWU0tN25MTC1DbnhydmVUbHR4UjhSeHJGd1daaGFPVzdweHZDRkpHM0FsUXpnSEVaNFI",
+   "CBMid0FVX3lxTE52ZHlhQ2NYQVNhN1JPUGtpeG1tSDI2dklMZ3daZWdWeVNSSUVRSmRQbFo1UUdDcXhITkNNdzZ0TUZHNlRvVHpwS3BCckdDTklPUk5PdjNoNERadmNlTnVfY3hFcEozYTMwd3hLdm9IRDVqVXVEeVNv",
+   "CBMimAFBVV95cUxPTzB5MHkwQ0hBRTNDb0ZBaFRtb2pNWTA4N1NHTWVZZUVzMkx2blFEQTdfLXhqZnF6aUJLZEg5M3l0SEtiZGpDUV9YbWhzZUMzbmhSbWZESENvdGhISG5FZ3NGcW5VWHZqMjRTT1RqUmhQNE0wRC1vS1JsbEpKX1haSk13akgxeDBJN0VqU1AzR3ROSDlZQjRMeg",
+   "CBMiowFBVV95cUxNUGljeWpQZ0JCWHBYMWU5ajFlYnQ0SDNxQUdkRnZXU1FnZkJBZGhaVkFkRjd3MG8yVzBqT0k1N1lDTU1oN2FrN2UyLWg5OUE5NHJnekJRM2FGOWlTT3V3cFMyZnc2YjhkNW1uX3Jwd3otVFMxSE5aT1k1dXRWbEJSVFR3WmVtYmNRUlFRZ0IwSVhLM2tTS25aWXFQcS1ILWIwNzY0",
+   "CBMilwFBVV95cUxPVW0zUnk2YTdIQW4zN29PX2c4Z1pUd242X255VHNGRHg0UkVMN21scHd6bGpaSlU5QTZoZ1I0MDdURUtyeEszbFdISkVQZUtpWDEzUDhuYnBRQXpvZmpMMV82RFBGV3N0QjJrRGNyUFV2UVBnRzZTZnF1eHpJallMVGlBUUdIbHV1VFFUblR4Vy1yek5ZVm5J",
+   "CBMigwFBVV95cUxNcV9YZUozczBvQlVOTGY2MjZfcHNfa1I1OUZlNmJYUGh0NEhGX0EtOGJabUZWeEI3WHIxd294VXZaSG55a2ZBVnIyYnl4enpTYUM5QmRlTWZILXlJaXNZNGVSdmdTTk1ubEE4cmZSLWUxTlZkclpOUnF3TFcyeHlrbXhadw"
+  ]
+ },
+ "Search Engine Roundtable": {
+  "last_checked": 1796835240.676985,
+  "seen": [
+   "https://www.seroundtable.com/recap-12-09-2026-42725.html",
+   "https://www.seroundtable.com/google-sc-ai-api-access-42726.html",
+   "https://www.seroundtable.com/openai-chatgpt-hero-ad-units-42712.html",
+   "https://www.seroundtable.com/google-december-2026-spam-update-done-42721.html",
+   "https://www.seroundtable.com/google-ai-mode-broken-hyphen-article-card-bug-42690.html",
+   "https://www.seroundtable.com/google-shopping-ads-ai-label-42711.html",
+   "https://www.seroundtable.com/google-iterating-search-42719.html",
+   "https://www.seroundtable.com/chatgpt-business-hub-logo-42724.html",
+   "https://www.seroundtable.com/google-explicit-video-demotion-42722.html",
+   "https://www.seroundtable.com/google-search-trends-2026-42723.html",
+   "https://www.seroundtable.com/google-reinventing-search-ads-42720.html",
+   "https://www.seroundtable.com/nano-banana-3-google-search-42707.html",
+   "https://www.seroundtable.com/recap-12-08-2026-42710.html",
+   "https://www.seroundtable.com/openai-chatgpt-ads-enable-agent-chats-42703.html",
+   "https://www.seroundtable.com/google-ads-dismiss-recommendations-time-period-42708.html"
   ]
  },
  "Simon Willison": {

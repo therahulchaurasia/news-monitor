@@ -58,3 +58,25 @@ sources:
     url: https://simonwillison.net/atom/everything/
     type: feed
     speed: daily
+
+  # ---- daily: SEO / AEO ----
+  - name: Google Search Central
+    url: https://developers.google.com/search/blog/feed.xml
+    type: feed
+    speed: daily
+
+  # their own feed blocks scripts, so this reads it via Google News (runs a few hours behind)
+  - name: Search Engine Land
+    url: https://news.google.com/rss/search?q=site:searchengineland.com+when:7d&hl=en-US&gl=US&ceid=US:en
+    type: feed
+    speed: daily
+
+  - name: Search Engine Roundtable
+    url: https://www.seroundtable.com/index.xml
+    type: feed
+    speed: daily
+
+  - name: Search Engine Journal
+    url: https://www.searchenginejournal.com/feed/
+    type: feed
+    speed: daily

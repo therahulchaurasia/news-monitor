@@ -28,7 +28,8 @@ SOURCES_FILE = ROOT / "sources.yaml"
 
 DAILY_INTERVAL = 23.5 * 3600  # a bit under 24h so schedule jitter doesn't skip a day
 MAX_SEEN = 500                # ids remembered per source
-MAX_ALERTS_PER_SOURCE = 10    # cap per run, avoids floods if a site reshuffles
+MAX_ALERTS_PER_SOURCE = 40    # cap per run, avoids floods if a site reshuffles
+ITEMS_PER_MESSAGE = 10        # busy daily sources get split into several messages
 USER_AGENT = "Mozilla/5.0 (compatible; news-monitor/1.0)"
 TIMEOUT = 30
 
@@ -150,7 +151,9 @@ def main():
         seen = set(entry["seen"])
         new_items = [i for i in items if i["id"] not in seen]
         if new_items:
-            send_telegram(format_alert(name, new_items[:MAX_ALERTS_PER_SOURCE]))
+            to_send = new_items[:MAX_ALERTS_PER_SOURCE]
+            for start in range(0, len(to_send), ITEMS_PER_MESSAGE):
+                send_telegram(format_alert(name, to_send[start:start + ITEMS_PER_MESSAGE]))
             entry["seen"] = ([i["id"] for i in new_items] + entry["seen"])[:keep]
             print(f"[new] {name}: {len(new_items)} new")
             changed = True
