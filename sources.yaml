@@ -31,11 +31,13 @@ sources:
     type: feed
     speed: fast
 
-  # ---- daily: news and community ----
+  # every story the moment it reaches 300 points
   - name: Hacker News (300+ points)
-    url: https://hnrss.org/frontpage?points=300
+    url: https://hnrss.org/newest?points=300
     type: feed
-    speed: daily
+    speed: fast
+
+  # ---- daily: news and community ----
 
   - name: TechCrunch AI
     url: https://techcrunch.com/category/artificial-intelligence/feed/
