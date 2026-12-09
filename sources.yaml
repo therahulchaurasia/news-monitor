@@ -1,0 +1,58 @@
+# Sites to watch. Edit this file to add or remove sources.
+#
+# name:  shown in the Telegram alert (must be unique)
+# url:   the feed or page address
+# type:  feed  = RSS/Atom feed (best, most sites have one)
+#        page  = a normal web page; alerts when new links matching `match` appear
+# speed: fast  = checked every ~15 minutes
+#        daily = checked once a day
+# match: (page only) the start of article links, e.g. /news/
+
+sources:
+  # ---- fast: official AI lab announcements ----
+  - name: OpenAI
+    url: https://openai.com/news/rss.xml
+    type: feed
+    speed: fast
+
+  - name: Anthropic
+    url: https://www.anthropic.com/news
+    type: page
+    match: /news/
+    speed: fast
+
+  - name: Google DeepMind
+    url: https://deepmind.google/blog/rss.xml
+    type: feed
+    speed: fast
+
+  - name: Google AI
+    url: https://blog.google/technology/ai/rss/
+    type: feed
+    speed: fast
+
+  # ---- daily: news and community ----
+  - name: Hacker News (300+ points)
+    url: https://hnrss.org/frontpage?points=300
+    type: feed
+    speed: daily
+
+  - name: TechCrunch AI
+    url: https://techcrunch.com/category/artificial-intelligence/feed/
+    type: feed
+    speed: daily
+
+  - name: The Verge AI
+    url: https://www.theverge.com/rss/ai-artificial-intelligence/index.xml
+    type: feed
+    speed: daily
+
+  - name: Hugging Face Blog
+    url: https://huggingface.co/blog/feed.xml
+    type: feed
+    speed: daily
+
+  - name: Simon Willison
+    url: https://simonwillison.net/atom/everything/
+    type: feed
+    speed: daily
