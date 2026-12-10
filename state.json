@@ -34,6 +34,7 @@
  },
  "Google AI": {
   "seen": [
+   "https://blog.google/innovation-and-ai/technology/developers-tools/google-ai-ultra-eligible-coding-agents/",
    "https://blog.google/innovation-and-ai/models-and-research/google-research/policy-compass-south-africa-ai-research/",
    "https://blog.google/products-and-platforms/products/search/nano-banana-3-search/",
    "https://blog.google/products/marketingplatform/analytics/end-of-year-analytics/",
@@ -178,6 +179,17 @@
  },
  "Hacker News (300+ points)": {
   "seen": [
+   "https://news.ycombinator.com/item?id=50829167",
+   "https://news.ycombinator.com/item?id=50828982",
+   "https://news.ycombinator.com/item?id=50827884",
+   "https://news.ycombinator.com/item?id=50826766",
+   "https://news.ycombinator.com/item?id=50826435",
+   "https://news.ycombinator.com/item?id=50826306",
+   "https://news.ycombinator.com/item?id=50825765",
+   "https://news.ycombinator.com/item?id=50825254",
+   "https://news.ycombinator.com/item?id=50823377",
+   "https://news.ycombinator.com/item?id=50820868",
+   "https://news.ycombinator.com/item?id=50816784",
    "https://news.ycombinator.com/item?id=50822944",
    "https://news.ycombinator.com/item?id=50818663",
    "https://news.ycombinator.com/item?id=50812260",
@@ -1141,6 +1153,8 @@
  },
  "OpenAI": {
   "seen": [
+   "https://openai.com/index/violence-interventions-in-chatgpt",
+   "https://openai.com/index/how-much-water-and-electricity-does-ai-use",
    "https://openai.com/index/mazda-openai-automotive-design-astra",
    "https://openai.com/index/vulnerability-response-with-ai",
    "https://openai.com/business/customer-stories/perplexity-builds-and-secures-codex",
