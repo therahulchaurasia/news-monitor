@@ -1,6 +1,7 @@
 {
  "Anthropic": {
   "seen": [
+   "https://www.anthropic.com/news/risk-report-updates",
    "https://www.anthropic.com/news/announcements",
    "https://www.anthropic.com/news/joint-statement-cryptography",
    "https://www.anthropic.com/news/features",
@@ -34,6 +35,10 @@
  },
  "Google AI": {
   "seen": [
+   "https://blog.google/innovation-and-ai/technology/ai/new-updates-to-synthid-detector/",
+   "https://blog.google/innovation-and-ai/technology/ai/playground-expansion/",
+   "https://blog.google/products-and-platforms/products/search/search-live-visual-responses-gemini-4-live/",
+   "https://blog.google/innovation-and-ai/infrastructure-and-cloud/global-network/american-farm-bureau-federation-partnership/",
    "https://blog.google/innovation-and-ai/technology/developers-tools/google-ai-ultra-eligible-coding-agents/",
    "https://blog.google/innovation-and-ai/models-and-research/google-research/policy-compass-south-africa-ai-research/",
    "https://blog.google/products-and-platforms/products/search/nano-banana-3-search/",
@@ -60,6 +65,8 @@
  },
  "Google DeepMind": {
   "seen": [
+   "https://deepmind.google/blog/accurate-robust-transcription-for-real-world-audio/",
+   "https://deepmind.google/blog/alphafold-kinome-mapping-the-internal-wiring-of-the-cell/",
    "https://deepmind.google/blog/nano-banana-3-brings-precise-creative-control-to-your-images/",
    "https://deepmind.google/blog/cellgemma-predicting-cell-responses-to-help-accelerate-cancer-research/",
    "https://deepmind.google/blog/scientific-data-curation-citation-verification-with-google-antigravity/",
@@ -163,7 +170,7 @@
   ]
  },
  "Google Search Central": {
-  "last_checked": 1796835240.676985,
+  "last_checked": 1796986707.5304897,
   "seen": [
    "2026-12-09-Generative-AI-performance-data-and-platform-properties-in-the-Search-Console-API",
    "2026-12-01-How-to-be-heard-within-the-AI-search-conversation",
@@ -179,6 +186,26 @@
  },
  "Hacker News (300+ points)": {
   "seen": [
+   "https://news.ycombinator.com/item?id=50848787",
+   "https://news.ycombinator.com/item?id=50847856",
+   "https://news.ycombinator.com/item?id=50844197",
+   "https://news.ycombinator.com/item?id=50844068",
+   "https://news.ycombinator.com/item?id=50843712",
+   "https://news.ycombinator.com/item?id=50843521",
+   "https://news.ycombinator.com/item?id=50843242",
+   "https://news.ycombinator.com/item?id=50842801",
+   "https://news.ycombinator.com/item?id=50842707",
+   "https://news.ycombinator.com/item?id=50842081",
+   "https://news.ycombinator.com/item?id=50842022",
+   "https://news.ycombinator.com/item?id=50841026",
+   "https://news.ycombinator.com/item?id=50838361",
+   "https://news.ycombinator.com/item?id=50837516",
+   "https://news.ycombinator.com/item?id=50837118",
+   "https://news.ycombinator.com/item?id=50836606",
+   "https://news.ycombinator.com/item?id=50836021",
+   "https://news.ycombinator.com/item?id=50833569",
+   "https://news.ycombinator.com/item?id=50833479",
+   "https://news.ycombinator.com/item?id=50832741",
    "https://news.ycombinator.com/item?id=50829167",
    "https://news.ycombinator.com/item?id=50828982",
    "https://news.ycombinator.com/item?id=50827884",
@@ -216,8 +243,16 @@
   ]
  },
  "Hugging Face Blog": {
-  "last_checked": 1796827768.1256201,
+  "last_checked": 1796986707.5304897,
   "seen": [
+   "https://huggingface.co/blog/nvidia/open-data-behind-nemotron-models",
+   "https://huggingface.co/blog/allenai/google-cloud-neurips",
+   "https://huggingface.co/blog/qvac/transcribepsy2",
+   "https://huggingface.co/blog/phonon-15-languages",
+   "https://huggingface.co/blog/color-speech",
+   "https://huggingface.co/blog/evaleval-eu-ai-office",
+   "https://huggingface.co/blog/Dharma-AI/lenovo-nvidia-hackathon-thinkstation-pgx",
+   "https://huggingface.co/blog/ibm-research/cuga-agents-that-wake-up",
    "https://huggingface.co/blog/recall-eval",
    "https://huggingface.co/blog/allenai/specter3",
    "https://huggingface.co/blog/ssh-post-quantum",
@@ -1153,6 +1188,10 @@
  },
  "OpenAI": {
   "seen": [
+   "https://openai.com/index/investing-in-san-francisco-housing",
+   "https://openai.com/index/honoring-human-rights-defenders",
+   "https://openai.com/policies/au-privacy-information",
+   "https://openai.com/index/reconstructing-molecular-structures-with-ai",
    "https://openai.com/index/violence-interventions-in-chatgpt",
    "https://openai.com/index/how-much-water-and-electricity-does-ai-use",
    "https://openai.com/index/mazda-openai-automotive-design-astra",
@@ -2609,8 +2648,22 @@
   ]
  },
  "Search Engine Journal": {
-  "last_checked": 1796835240.676985,
+  "last_checked": 1796986707.5304897,
   "seen": [
+   "https://www.searchenginejournal.com/google-ai-overview-ai-mode-clicks-ga4-search-console-api/601140/",
+   "https://www.searchenginejournal.com/chewy-seo-traffic-growth-ai-referrals/601127/",
+   "https://www.searchenginejournal.com/googles-rater-guidelines-add-guidance-on-old-pages-fake-dates/601118/",
+   "https://www.searchenginejournal.com/11-common-robots-txt-issues-and-how-to-fix-them/598188/",
+   "https://www.searchenginejournal.com/google-gemini-chrome-apply-saved-skills/600939/",
+   "https://www.searchenginejournal.com/ask-a-ppc-how-do-you-make-value-based-bidding-work-for-lead-gen/599397/",
+   "https://www.searchenginejournal.com/the-top-geo-tactics-from-2024-stopped-working-keyword-stuffing-now-beats-them/600423/",
+   "https://www.searchenginejournal.com/cloudflare-will-extend-page-data-sharing-for-ai-to-every-site/601028/",
+   "https://www.searchenginejournal.com/70-of-u-s-adults-get-news-from-search-at-least-sometimes-pew/601026/",
+   "https://www.searchenginejournal.com/12-best-wordpress-speed-optimization-plugins/600156/",
+   "https://www.searchenginejournal.com/international-ai-search-visibility-weglot-spa/599795/",
+   "https://www.searchenginejournal.com/google-year-in-search-2026/600929/",
+   "https://www.searchenginejournal.com/november-core-update-hit-scaled-and-commodity-content-patterns-from-30-sites/600622/",
+   "https://www.searchenginejournal.com/why-does-ai-recommend-different-brands-in-different-languages/596879/",
    "https://www.searchenginejournal.com/a-new-framework-for-managing-bot-traffic-in-the-age-of-ai/594081/",
    "https://www.searchenginejournal.com/30-ai-prompt-ideas-examples-for-ppc-updated-november-2026/595065/",
    "https://www.searchenginejournal.com/google-search-inject/600766/",
@@ -2634,8 +2687,26 @@
   ]
  },
  "Search Engine Land": {
-  "last_checked": 1796835240.676985,
+  "last_checked": 1796986707.5304897,
   "seen": [
+   "CBMidkFVX3lxTE1SUEZOdWpYTndaQlYzc01OUFBUd2pJUTR6V1cyZHk2T2UwNm13MnZ5dnQ2emdvZEVaTkVOTko2WG0wMjNXTzAxRWg3bVduNjAtSzlTSk9Qa1UzdUthaHdlb0JXZ2dsZnVidHlKODFySG1CekVNSWc",
+   "CBMiswFBVV95cUxQUmhVcFdZc1E2cE5SMnhIZkYyR19CR2I0cnBaSlFxS2F5Rkk4THVFZERGZFdHa1lPR1BOdmpSa1ZIMjcwOXluUGNKWWNvaUVSVlgydDJsZmM0M1ZSUUQ2NEZaNGdDaTU1amVIYTZ3SDkxVllnbmtNTzZ3RlBjNVozbVRZZ3ZXWkhlQ1d2ZWpsbUNkXy1ZcTA0SFd0NlYtNUlOUkJJUTdWa2hvdWgwMHBnTXk0RQ",
+   "CBMiqwFBVV95cUxNQ2o5T3VXQ21SZEU3SWplaVR2RUNYRUxTMERkRkd4aFhEVm1kS3prWUs0Wm8wSld2NjVqaHBxRUVzN09jRFVQQTJqb3h6YTBuV0xNS3laV1RseTNPd3E3VnVFT2dzWmhzR0ppUVZMZFpsZ29sOGN3ZFljR1Nqa0l1UnE4Mmk2bnVkWHJfYnpMYVVQV1lXMnhrSWo0Vi1HZTBrOHR0YXJYdVU0Mnc",
+   "CBMijgFBVV95cUxOSHVsU3JRbUdJVjE4RWtOeVNPa1h1ZkVoQnVhX0NudS0wRTBTdUd4QzgxOFJWd3ltMmhQLVhtN3E1X1VDM1ItSnltQ2UtS0psX05NOE9hWGRETFg3UFZRcS13eThSYnQyOW1vdW1PR3h3QmFSYnRtMTlXUjZrU3o5Z1BXbVV0a053T0daN3NR",
+   "CBMiqwFBVV95cUxOaV96TnFOYVg5U2VQbURRNHBQSXp4RzVmRmo1UmRId0J2LWVjbHlyZVMtOGJ5RkxJUV9vX00xT2twNU5lMTV1dW5hWXNIS051X2Y0aUV4NlpZTTlGcWhnX1hGN2RWQlNxcm9PVzhWYmcwR09qWUlCVlNTVWJBVm1LTlEzUWkzdFpraEU2N0JQbndGR1hobnFZd0kxWjBuX2t4bi1nN1pPclk4M1U",
+   "CBMimAFBVV95cUxPdVd3RG81amQ1Sk1DNTliczFHMnhUUnR4eEhoTTFMXzFPanA1dHNGcXhTaUZuTW54LWJNNDJZUHZBVTEzUF9wX1l3YnptcnQ2cGhxVWxwS1l5MHN6anNTZWI1cUN5LU9WdF8xVjhHNmhNa1FYNnFEZDV5M0VsbFBHQUlIM1JSY21NSExKQ21PVTZtUkdWSk1iYQ",
+   "CBMijgFBVV95cUxQRTlNWlY5V3B3VnFFakF6Z2FRX1FQWGpHUWM4SXFtNWxlWDdEei04UHppU3BZMlFaQTRsRDNKRkN4Q0tPX2N6T1QzU3Q0SUdaQm9XVUtkU3RDU2VoZUVkOFRfVk1QUjFrTUwxZHFFUXhZWENsVUJNVUotMFNDaG1XUDBQTlJadG5IYU1zSlJR",
+   "CBMitgFBVV95cUxON3R2WmFlUFRJTjR0QUNYcFBEa2lCdzhGSERMYTVOUjh5SXZnUVEtLTlYWV9fazRHek53YWd2Q0dCQ3F4OEpVYzFCbWdKQWhVcFdXUVRsV3NBM3p3RnYyekl2akpqM3BsWG5xUjZYWERTRFliUnVIWngzR3VtejA1LWVfQ0lfSVFsMHF6ZUpnWFVpS2FvcmlnOU1VMXRiYlVoM3Y5RGktd1NHLWh5YkE5cVd4N0Q1QQ",
+   "CBMicEFVX3lxTE5kNk9sOVN2LW93LW94dGs5THNPRDZkVDF0Z01oZDRQUjFwbnJhc1hzRkdGVGd0QXA0Y2xaLXpoUEl0akhhUWNHMWlHYVRQZGJMZXBhOTBzbnVqMThwaUlYQnd3Z0ZmMXVlLWVta2tvZ2M",
+   "CBMiQ0FVX3lxTE1ISEVKTVo1UmdyVUdGbDlESTJMUlV6ei1rTy1JMjZTcVhqTzhUZFRyNXBfZ3RVcDdSdUxSbmpSWS1OOFU",
+   "CBMipgFBVV95cUxPX1NqQlFjT2RCSlFCdDdndVdXTURzeHQwWWk3QUtxdE9GREhuMDRGelp2T0I3eElIX2RDbUZaME00SnhKazBFNndnRV9razdkM1l2aVJrYUd6b2tZQzJSSUtBdlUyN1BXaWxpbDhwa3Z0bWd1bWVFQ0FMRnFlUU1MRzlzUnlJekdtc01kemZWSGRwMkNDMkYzM1ZOUGxCUHRQNGgyUmpB",
+   "CBMiekFVX3lxTFB1TlNsOUtNNmNTX1hOSWp5STVvUFZuUlVpQWxFdlg5NFIwazJCU3IxMGlDU2d5dlpDYnFwellhMlBpdjFyRGw5a1M2MDdqcFN3OXNsWWZpeUcxZktJOFVFYUtuOG5YZlNXSk1UZDI2dEg0UmFYUE9xekRB",
+   "CBMie0FVX3lxTFBxSnpkQ0I1RW11OTRxUWF4dlh3WWtMS0tHRHZtOGxjMG5zTEhJYU1wZXVkUFhBUjgyRHFUb0VCT0pKaFFHUXo5WmhzckoyaDhDVXJ2amRTbFpDT28zZEZHbXNmZzVDdXZRb29pbjJXak11eU41bC1BTFlicw",
+   "CBMijgFBVV95cUxQYlAyOXR4VnNCNmxHV0pHZ3BDZnQ1STJralhVVW93T1NacnRQYTY3NVpJSDljU0N1ZlJELVc4dzZBeXlkbWg5SjRhNXJZMm5pN0pPNkdEVG1ZUHRuSG9ydFBtblVLMHdwWUpmRjdlc0V2a0tFS2xaZlNYQVZ6elpCa3BmclRMRVo4RGJhQWVR",
+   "CBMiXkFVX3lxTFBzcm1DNDlXZk92NERzMTZzUHl6VF9rV3lCNDBQTEJINGlxWm1ySERmZGpDdlAyVjQxRVdPTlVjSmJvWWw2Nk5OblJQRXRTV29UWnVEN2k1VjZ3dm1zNmc",
+   "CBMia0FVX3lxTE9Ta3lrNjZTYlFuOG1pMUc0alhaX2xOa2x3S0VvVF9scWtfdThlVnd3dDhxVlZSNXN4OGtCMUJta05UV1V5MzlVcW1PQzRmOTRKb2NDM0ZKZDFGeVZvdVNhYmNUbzIzTnJpbms0",
+   "CBMicEFVX3lxTFA2YlhxaGJOeUZ0M2RyWmwtSDJwb083M1dnbnpIVWVVcHowN2R6REdpWnNXVHlxc3AxTXlLOTdoMk5DQlc2TkZZYTRMT244TG9sdE9JT2tZalpBRTFYVjJ5eTdURnk5WmU1TnB4UWg3N2s",
+   "CBMiXEFVX3lxTFBYSE5BQ29jOWI3Um40el9fZUlPd3BTcWJRcUstbERvV0MzNnVxTTJwSURxSXZ1UHRrMV96emhwS011NkRwS0lCZmJTSENOX2RpbFNDUi1feG1mRHJ2",
    "CBMiekFVX3lxTE1uZlExbmdGbkRNNkpTYmd5eFlKV296SHBlUVB3TDA2NGs3NEoxcFd0QmVJTGZ2d19ONzlnd3BVWlhja0xrZXRPcXpJcXhGa0NwaVNmSWlkQ0hPLU9DT1hfdTM2WTV5YkpIeHpfR1JDNDNTZlR4TWZvcG9R",
    "CBMimgFBVV95cUxOOXZ6TkdQd0RTWFNRb0pydjZBbVE1aFpLTE9Sc081eURnLUhLMVpTU1c2UWh2cV81Z19PV0c1Wkp4Z2lnbXY2Y2gwTzFSQm8zSm84M3o5cDFIRFNOX1pkSXFKMHFoOHFvQWdTR3RBLUlDZU95VzRaWm9iZUF6aDEyRmNDNlY3UTdtdlEzbU45b1FTR2xPY1lrRU9R",
    "CBMiigFBVV95cUxPdk9jU0lSXzJYLS1qVTNUXzlDQkV5OVBZd3huTUpUR0xpZW5uTjl5a19xYV8xdmxHaXRVWVYtNDBEWHBlYVVSclhIVjFxRzJ2S19rY0FVdG5hcVFDQnNHSFlIaWk2MFl5UDM0WEJtU0hBcTNQUWZJbFlQenpfYzg2QTVpa0FsWFJsd1E",
@@ -2683,8 +2754,19 @@
   ]
  },
  "Search Engine Roundtable": {
-  "last_checked": 1796835240.676985,
+  "last_checked": 1796986707.5304897,
   "seen": [
+   "https://www.seroundtable.com/chatgpt-ads-updates-42742.html",
+   "https://www.seroundtable.com/google-analytics-search-console-generative-ai-metrics-42740.html",
+   "https://www.seroundtable.com/google-ads-api-version-262-42739.html",
+   "https://www.seroundtable.com/google-search-quality-raters-guidelines-updated-42734.html",
+   "https://www.seroundtable.com/recap-12-10-2026-42732.html",
+   "https://www.seroundtable.com/google-ads-forwarding-numbers-bug-42728.html",
+   "https://www.seroundtable.com/google-ai-mode-ads-urls-42727.html",
+   "https://www.seroundtable.com/google-search-console-performance-reports-bots-42730.html",
+   "https://www.seroundtable.com/google-search-stock-charts-ai-financials-42731.html",
+   "https://www.seroundtable.com/google-ads-you-visit-often-label-42713.html",
+   "https://www.seroundtable.com/google-ads-asset-studio-human-faces-42729.html",
    "https://www.seroundtable.com/recap-12-09-2026-42725.html",
    "https://www.seroundtable.com/google-sc-ai-api-access-42726.html",
    "https://www.seroundtable.com/openai-chatgpt-hero-ad-units-42712.html",
@@ -2703,8 +2785,17 @@
   ]
  },
  "Simon Willison": {
-  "last_checked": 1796827768.1256201,
+  "last_checked": 1796986707.5304897,
   "seen": [
+   "https://simonwillison.net/2026/Dec/11/unpatched-critical-vulnerabilities-in-orjson/",
+   "https://simonwillison.net/2026/Dec/10/sqlite-utils-migrations/",
+   "https://simonwillison.net/2026/Dec/10/sqlite-utils/",
+   "https://simonwillison.net/2026/Dec/10/claude-model-4/",
+   "https://simonwillison.net/2026/Dec/10/donate/",
+   "https://simonwillison.net/2026/Dec/9/running-local-llms/",
+   "https://simonwillison.net/2026/Dec/9/datasette-llama-server-mac/",
+   "https://simonwillison.net/2026/Dec/9/datasette-llama-server/",
+   "https://simonwillison.net/2026/Dec/7/datasette-release-notes/",
    "https://simonwillison.net/2026/Dec/9/datasette/",
    "https://simonwillison.net/2026/Dec/9/dbshare-town/",
    "https://simonwillison.net/2026/Dec/8/the-datasette-json-api/",
@@ -2738,8 +2829,28 @@
   ]
  },
  "TechCrunch AI": {
-  "last_checked": 1796827768.1256201,
+  "last_checked": 1796986707.5304897,
   "seen": [
+   "https://techcrunch.com/?p=3197921",
+   "https://techcrunch.com/?p=3197894",
+   "https://techcrunch.com/?p=3197785",
+   "https://techcrunch.com/?p=3197808",
+   "https://techcrunch.com/?p=3197744",
+   "https://techcrunch.com/?p=3197715",
+   "https://techcrunch.com/?p=3197630",
+   "https://techcrunch.com/?p=3197627",
+   "https://techcrunch.com/?p=3197637",
+   "https://techcrunch.com/?p=3197219",
+   "https://techcrunch.com/?p=3196905",
+   "https://techcrunch.com/?p=3197455",
+   "https://techcrunch.com/?p=3197273",
+   "https://techcrunch.com/?p=3197412",
+   "https://techcrunch.com/?p=3197414",
+   "https://techcrunch.com/?p=3197200",
+   "https://techcrunch.com/?p=3197286",
+   "https://techcrunch.com/?p=3197301",
+   "https://techcrunch.com/?p=3197251",
+   "https://techcrunch.com/?p=3197217",
    "https://techcrunch.com/?p=3196396",
    "https://techcrunch.com/?p=3196547",
    "https://techcrunch.com/?p=3196011",
@@ -2763,8 +2874,18 @@
   ]
  },
  "The Verge AI": {
-  "last_checked": 1796827768.1256201,
+  "last_checked": 1796986707.5304897,
   "seen": [
+   "https://www.theverge.com/?p=1054318",
+   "https://www.theverge.com/?p=1054113",
+   "https://www.theverge.com/?p=1054033",
+   "https://www.theverge.com/?p=1053977",
+   "https://www.theverge.com/?p=1053594",
+   "https://www.theverge.com/?p=1049441",
+   "https://www.theverge.com/?p=1053553",
+   "https://www.theverge.com/?p=1053443",
+   "https://www.theverge.com/?p=1052926",
+   "https://www.theverge.com/?p=1052977",
    "https://www.theverge.com/?p=1052532",
    "https://www.theverge.com/?p=1052708",
    "https://www.theverge.com/?p=1052360",
