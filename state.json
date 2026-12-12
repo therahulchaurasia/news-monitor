@@ -65,6 +65,7 @@
  },
  "Google DeepMind": {
   "seen": [
+   "https://deepmind.google/blog/canos-pst-and-canos-switch-easing-power-grid-congestion/",
    "https://deepmind.google/blog/accurate-robust-transcription-for-real-world-audio/",
    "https://deepmind.google/blog/alphafold-kinome-mapping-the-internal-wiring-of-the-cell/",
    "https://deepmind.google/blog/nano-banana-3-brings-precise-creative-control-to-your-images/",
@@ -186,6 +187,21 @@
  },
  "Hacker News (300+ points)": {
   "seen": [
+   "https://news.ycombinator.com/item?id=50858627",
+   "https://news.ycombinator.com/item?id=50857431",
+   "https://news.ycombinator.com/item?id=50857365",
+   "https://news.ycombinator.com/item?id=50856761",
+   "https://news.ycombinator.com/item?id=50856029",
+   "https://news.ycombinator.com/item?id=50855390",
+   "https://news.ycombinator.com/item?id=50854703",
+   "https://news.ycombinator.com/item?id=50852885",
+   "https://news.ycombinator.com/item?id=50852427",
+   "https://news.ycombinator.com/item?id=50852005",
+   "https://news.ycombinator.com/item?id=50851912",
+   "https://news.ycombinator.com/item?id=50850418",
+   "https://news.ycombinator.com/item?id=50850084",
+   "https://news.ycombinator.com/item?id=50847550",
+   "https://news.ycombinator.com/item?id=50843876",
    "https://news.ycombinator.com/item?id=50848787",
    "https://news.ycombinator.com/item?id=50847856",
    "https://news.ycombinator.com/item?id=50844197",
@@ -1188,6 +1204,8 @@
  },
  "OpenAI": {
   "seen": [
+   "https://openai.com/index/introducing-gpt-6-3-astra",
+   "https://openai.com/business/customer-stories/mozilla-firefox-security",
    "https://openai.com/index/investing-in-san-francisco-housing",
    "https://openai.com/index/honoring-human-rights-defenders",
    "https://openai.com/policies/au-privacy-information",
