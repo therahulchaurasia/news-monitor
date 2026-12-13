@@ -171,7 +171,7 @@
   ]
  },
  "Google Search Central": {
-  "last_checked": 1797104169.8241653,
+  "last_checked": 1797206110.3460016,
   "seen": [
    "2026-12-09-Generative-AI-performance-data-and-platform-properties-in-the-Search-Console-API",
    "2026-12-01-How-to-be-heard-within-the-AI-search-conversation",
@@ -187,6 +187,15 @@
  },
  "Hacker News (300+ points)": {
   "seen": [
+   "https://news.ycombinator.com/item?id=50876802",
+   "https://news.ycombinator.com/item?id=50875995",
+   "https://news.ycombinator.com/item?id=50875702",
+   "https://news.ycombinator.com/item?id=50874752",
+   "https://news.ycombinator.com/item?id=50873078",
+   "https://news.ycombinator.com/item?id=50872798",
+   "https://news.ycombinator.com/item?id=50871407",
+   "https://news.ycombinator.com/item?id=50869724",
+   "https://news.ycombinator.com/item?id=50869171",
    "https://news.ycombinator.com/item?id=50870672",
    "https://news.ycombinator.com/item?id=50870018",
    "https://news.ycombinator.com/item?id=50867875",
@@ -275,7 +284,7 @@
   ]
  },
  "Hugging Face Blog": {
-  "last_checked": 1797104169.8241653,
+  "last_checked": 1797206110.3460016,
   "seen": [
    "https://huggingface.co/blog/training-swarms-part-2",
    "https://huggingface.co/blog/hf-s3ream",
@@ -2684,7 +2693,7 @@
   ]
  },
  "Search Engine Journal": {
-  "last_checked": 1797104169.8241653,
+  "last_checked": 1797206110.3460016,
   "seen": [
    "https://www.searchenginejournal.com/seo-pulse-googles-year-in-search-a-fast-spam-update-ai-slop-signals/601109/",
    "https://www.searchenginejournal.com/google-expands-ucp-checkout-youtube-ads-ecommerce-platforms/601252/",
@@ -2729,8 +2738,9 @@
   ]
  },
  "Search Engine Land": {
-  "last_checked": 1797104169.8241653,
+  "last_checked": 1797206110.3460016,
   "seen": [
+   "CBMiWEFVX3lxTE1oeU41OC0xMXdDcjh3SVkwbHVseWpjMUk0S05DMVV1LWRBa0xpdWgtbzMyN2RzZkJJQU5yRnFwd3JDOUhZNi1iNzAwS1JWeHFhT21qUE9hYXU",
    "CBMiqwFBVV95cUxORFVNa1pCSXZOSVhEUUxsTzA2cEtSWU9TQ1VkYi10NVFBcVhzY0tKUEpfQ2lERkc0NjhpTVNTdmY4NjI2R1V4a0hVSzN4NUdVNmR6cVFhWVdRalpjNXM0SUZuWmpKUlY4WEJycENNVzJRdFBjUUdNMzhGaUlNRktuRlZkb0g0bVBMS00zNUt3dnZVOHNCS1J1WXhJVVpSYUZmdGFadEkydkFFNGc",
    "CBMipwFBVV95cUxPbjFDV3JZOEdTYXBKcGdraWZ2cmR5STh6d2k2emRxOUJsQnNIUkNROHlPcUlKN2hJY1ZicE44Y1Ntcks1RFNMMWt6MGRxOU5xdEtJSGVoWUVGZ3pzMXVLREZVbVk0V0tVd1k5RkQ2dW9ydVVBMm1JSWRQWWF4QXNIZWxpOW9ibVJsQlFTd3k0ZlNJMkVRQUNES0JZRTFnTkpXbDlpNXd4dw",
    "CBMiswFBVV95cUxNMktKN3hXbmpJdlA3Wk84N1BPLWtfdjF3NGROaUk3cDhVeURwZFJWNWhtalI4dUVSTm9UUEg1T2VlYlNkUXhFNEtZRmNKNTcwVkNmYmtNS08wMFYycjAyNU0tUXkyam9tb09RUVdKbDdtdlBFc3NDTHdqYmNqN2FOcXRBeGZ5cWl6d2UteWtPRkhJTTZTWlNJMnA2S3RnSVlvRy1nXzBzQzV1bXB0YmNkajc4Yw",
@@ -2809,8 +2819,9 @@
   ]
  },
  "Search Engine Roundtable": {
-  "last_checked": 1797104169.8241653,
+  "last_checked": 1797206110.3460016,
   "seen": [
+   "https://www.seroundtable.com/google-removes-seasonal-holidays-doodle-42750.html",
    "https://www.seroundtable.com/recap-12-11-2026-42745.html",
    "https://www.seroundtable.com/video-12-11-2026-42735.html",
    "https://www.seroundtable.com/google-pre-core-update-volatility-42744.html",
@@ -2848,8 +2859,11 @@
   ]
  },
  "Simon Willison": {
-  "last_checked": 1797104169.8241653,
+  "last_checked": 1797206110.3460016,
   "seen": [
+   "https://simonwillison.net/2026/Dec/13/astra-is-a-beast/",
+   "https://simonwillison.net/2026/Dec/12/sign-in-with-bluesky/",
+   "https://simonwillison.net/2026/Dec/12/datasette-auth-atproto/",
    "https://simonwillison.net/2026/Dec/11/adding-graphql-support-to-datasette/",
    "https://simonwillison.net/2026/Dec/11/gpt-63-astra/",
    "https://simonwillison.net/2026/Dec/11/datasette-graphql/",
@@ -2895,8 +2909,13 @@
   ]
  },
  "TechCrunch AI": {
-  "last_checked": 1797104169.8241653,
+  "last_checked": 1797206110.3460016,
   "seen": [
+   "https://techcrunch.com/?p=3198310",
+   "https://techcrunch.com/?p=3198302",
+   "https://techcrunch.com/?p=3197984",
+   "https://techcrunch.com/?p=3198282",
+   "https://techcrunch.com/?p=3198274",
    "https://techcrunch.com/?p=3198240",
    "https://techcrunch.com/?p=3198263",
    "https://techcrunch.com/?p=3198032",
@@ -2947,8 +2966,9 @@
   ]
  },
  "The Verge AI": {
-  "last_checked": 1797104169.8241653,
+  "last_checked": 1797206110.3460016,
   "seen": [
+   "https://www.theverge.com/?p=1055420",
    "https://www.theverge.com/?p=1055225",
    "https://www.theverge.com/?p=1055263",
    "https://www.theverge.com/?p=1055315",
