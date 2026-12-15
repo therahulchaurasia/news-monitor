@@ -36,6 +36,7 @@
  },
  "Google AI": {
   "seen": [
+   "https://blog.google/innovation-and-ai/models-and-research/google-labs/google-flow-agent-preview/",
    "https://blog.google/innovation-and-ai/models-and-research/google-deepmind/gemini-4-accelerating-science/",
    "https://blog.google/innovation-and-ai/technology/ai/ai-science-research-december-2026/",
    "https://blog.google/innovation-and-ai/technology/ai/ai-economy-atlas-december-2026/",
@@ -1267,6 +1268,8 @@
  },
  "OpenAI": {
   "seen": [
+   "https://openai.com/index/the-judgement-bubble",
+   "https://openai.com/index/dynamic-weird-machine-programming",
    "https://openai.com/business/customer-stories/meesho-code-review-codex",
    "https://openai.com/index/enterprise-ai-in-2027",
    "https://openai.com/index/norad-tracks-santa-2026",
