@@ -161,9 +161,16 @@ def send_telegram(text):
         "disable_web_page_preview": "true",
     }).encode()
     req = urllib.request.Request(f"https://api.telegram.org/bot{token}/sendMessage", data=data)
-    with urllib.request.urlopen(req, timeout=TIMEOUT) as resp:
-        if not json.load(resp).get("ok"):
-            raise RuntimeError("Telegram rejected the message")
+    for attempt in range(3):
+        try:
+            with urllib.request.urlopen(req, timeout=TIMEOUT) as resp:
+                if json.load(resp).get("ok"):
+                    return
+                raise RuntimeError("Telegram rejected the message")
+        except (OSError, RuntimeError):
+            if attempt == 2:
+                raise
+            time.sleep(5)
 
 
 def format_alerts(source_name, items):
@@ -229,8 +236,14 @@ def main():
                         item["gist"] = gist_from_page(item["link"])
                     except Exception as exc:
                         print(f"[gist] {name}: could not read {item['link']}: {exc}", file=sys.stderr)
-            for message in format_alerts(name, new_items[:MAX_ALERTS_PER_SOURCE]):
-                send_telegram(message)
+            try:
+                for message in format_alerts(name, new_items[:MAX_ALERTS_PER_SOURCE]):
+                    send_telegram(message)
+            except Exception as exc:
+                # leave these unseen so the next run tries again
+                print(f"[error] {name}: could not send alert: {exc}", file=sys.stderr)
+                failures.append(name)
+                continue
             entry["seen"] = ([i["id"] for i in new_items] + entry["seen"])[:keep]
             print(f"[new] {name}: {len(new_items)} new")
             changed = True
