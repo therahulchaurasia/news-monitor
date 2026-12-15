@@ -171,7 +171,7 @@
   ]
  },
  "Google Search Central": {
-  "last_checked": 1797206110.3460016,
+  "last_checked": 1797317730.7111423,
   "seen": [
    "2026-12-09-Generative-AI-performance-data-and-platform-properties-in-the-Search-Console-API",
    "2026-12-01-How-to-be-heard-within-the-AI-search-conversation",
@@ -187,6 +187,17 @@
  },
  "Hacker News (300+ points)": {
   "seen": [
+   "https://news.ycombinator.com/item?id=50899404",
+   "https://news.ycombinator.com/item?id=50895419",
+   "https://news.ycombinator.com/item?id=50895017",
+   "https://news.ycombinator.com/item?id=50894458",
+   "https://news.ycombinator.com/item?id=50894248",
+   "https://news.ycombinator.com/item?id=50893962",
+   "https://news.ycombinator.com/item?id=50893169",
+   "https://news.ycombinator.com/item?id=50892409",
+   "https://news.ycombinator.com/item?id=50890747",
+   "https://news.ycombinator.com/item?id=50889233",
+   "https://news.ycombinator.com/item?id=50888073",
    "https://news.ycombinator.com/item?id=50889013",
    "https://news.ycombinator.com/item?id=50888574",
    "https://news.ycombinator.com/item?id=50883914",
@@ -296,8 +307,9 @@
   ]
  },
  "Hugging Face Blog": {
-  "last_checked": 1797206110.3460016,
+  "last_checked": 1797317730.7111423,
   "seen": [
+   "https://huggingface.co/blog/ibm-research/programmatic-inference",
    "https://huggingface.co/blog/training-swarms-part-2",
    "https://huggingface.co/blog/hf-s3ream",
    "https://huggingface.co/blog/nvidia/open-data-behind-nemotron-models",
@@ -1243,6 +1255,13 @@
  },
  "OpenAI": {
   "seen": [
+   "https://openai.com/index/norad-tracks-santa-2026",
+   "https://openai.com/index/meet-skydive",
+   "https://openai.com/index/preserving-human-understanding",
+   "https://openai.com/index/is-insurance-the-answer",
+   "https://openai.com/business/customer-stories/mixi-codex",
+   "https://openai.com/business/customer-stories/coderabbit-design-production-codex",
+   "https://openai.com/business/customer-stories/ollive-ai-decisions-api",
    "https://openai.com/index/introducing-gpt-6-3-astra",
    "https://openai.com/business/customer-stories/mozilla-firefox-security",
    "https://openai.com/index/investing-in-san-francisco-housing",
@@ -2705,8 +2724,17 @@
   ]
  },
  "Search Engine Journal": {
-  "last_checked": 1797206110.3460016,
+  "last_checked": 1797317730.7111423,
   "seen": [
+   "https://www.searchenginejournal.com/ai-assistants-told-shoppers-to-wait-for-a-sale-lovesac-says/601613/",
+   "https://www.searchenginejournal.com/state-of-agentic-aeo-for-2027-whats-scaling-whats-stalling-recap/600026/",
+   "https://www.searchenginejournal.com/google-ai-mode-got-2027-ad-forecasts-mostly-right/601049/",
+   "https://www.searchenginejournal.com/vibe-coding-platforms-core-web-vitals/601593/",
+   "https://www.searchenginejournal.com/dark-traffic-test-ga4-claude-slack-vimeo/601568/",
+   "https://www.searchenginejournal.com/benefits-of-private-knowledge-graphs-for-seo/597203/",
+   "https://www.searchenginejournal.com/build-seo-ai-website-bluehost-spa/600658/",
+   "https://www.searchenginejournal.com/the-tracking-gaps-and-pitfalls-of-geo-ga4-missed-18-of-24-clicks-from-ai-assistants/599199/",
+   "https://www.searchenginejournal.com/woocommerce-vulnerability-may-lead-to-cross-site-scripting-exploit/601368/",
    "https://www.searchenginejournal.com/seo-pulse-googles-year-in-search-a-fast-spam-update-ai-slop-signals/601109/",
    "https://www.searchenginejournal.com/google-expands-ucp-checkout-youtube-ads-ecommerce-platforms/601252/",
    "https://www.searchenginejournal.com/publisher-traffic-during-googles-november-core-update-u-k-state-of-publishing-2026/600763/",
@@ -2750,8 +2778,19 @@
   ]
  },
  "Search Engine Land": {
-  "last_checked": 1797206110.3460016,
+  "last_checked": 1797317730.7111423,
   "seen": [
+   "CBMihgFBVV95cUxPR0JhVXFGY0FCdWhZV2ZpdGZ0X1RQbnBJYmpDZHNRVDBNUVg0SEx1YlpyX0h3am5MdnBQU0p0c050cURiX0pBSGdLWFZoTHFzU3ROZTVUTGFacFlSZ2Nud05xOE5EUUFVZXIxUnRxZ3VkbHNVNFRLN3VHWGo5bXJXLWlhTWNKdw",
+   "CBMipAFBVV95cUxQTENwZnFYbVM4dEhzZDJjQ3Q1d0pPRE43UWpqelhoYlhybWZkNnZSblNzUUFGYUsxVUVDbGtuVXhZb19RUDdsd041Z3RfZTRIYTNjNHA0cDdvOTJEQjM5Zkl4V3cyUGtoTTNxeWVya3VaOEJGbXlGbDNDTkNuY0Z2U1hGN19Xb1FWd1Y4Qzdwc2ZZclNJZ3FJNTEwdXdBMlhvaG9Fcw",
+   "CBMipAFBVV95cUxQWnNaeHc5RkpWQ2NLQnFjN3p0dnFNX25WR01TSlFSS090dHRRcGJ6U0ozWERWZTRIZnhraVItYmtzejJua3RmYVVQa0tMelFjRWpkbUc1VUVYUVZucXFoa1FrVWo4Q01fal9HOU80bFByVkhNQzNLRm9FeFh3ZVBwOWFhZVhqdGIxSk1ONEJzWmFac3l1YmVxYmVGb2trbTc2SjdCbA",
+   "CBMiggFBVV95cUxQOUZ0ejFDU0dXTElhTWVZRnFmallwUHBzSUVwUF9OaDZPTVBkak1YbUo4RkhRbEE1WWRvcDlleVR0QWUyU0F2NFQtU05lMzZRakZZb3k0cFdoa0tQSDBTaW44MWtpX3g4S0dQVU55b3BDT2NMZVpKSzEteXJVbzBXSzl3",
+   "CBMinAFBVV95cUxPNU9aTExYV2xuYTFac0E0d3VORDVqUE5qRlM1d09SdXo0dDlKdzZieHY1TWg4QlRRdVY0ZmhQaEMtZ3NZNWFibU4zb3QxOVUtb0tvc0wxNTZXQ2M2a21lLTBOQzBYbnNmaFhsZ2w3TjhoRGxzLXhBeHFHLTVUUG9tMkV0RkhtLVpjdTcyWXg3UnVSdDJnVUtpUHJ2Q1I",
+   "CBMigwFBVV95cUxNTVZlQ1Jrc0lxc3dWMzlqcGdNWkVKVzBJUThjR2pycFF1SU1XaW00VGpOa0g2VDRMb0tONUpaQWJmS3ZIcmlabDIzSDZUWE9EZEFlU245cUxzVnpkLUx0MmRtZjVsUDJaX1c5X24xTWFyS2h5eFJPZWpCeTdQVWdFbjU5OA",
+   "CBMijgFBVV95cUxQNzdMNmh6N1dsWVJnbTJrSnMzREcyRTV6di00UFNLRzB1dmloMmh3ZEpsb1ZEb2dBbF9ybXJwdzdaSmFOSF8wbWpyQ2lNXzVGem01Sk5zYjBrYTMyazhiX2hfVGlacnNVc0ZDTzJsVHJSblI1a1UtQUdnc0VSXzl3M1FMVnJuV0syOVJWMXJB",
+   "CBMinwFBVV95cUxQdXlTWUxtZlotN3otZXI2UVdnNU01RVlUTE9aYzRmOXZ0b2lZNDFLNnpsSFRkV01Hd0lJT0JOU2x1RUtmTUdVdThVajdRUkxBRlFOV1VrVVVFdXhwUlhOQ0ZRVHgxVWhRVnF3NTdNbkhobXZGV1AxcXZYVWt3MU1kXzJpT3FxdFVHdWNEb19sOXU3ek1RUUgxQ2owNmpjUlU",
+   "CBMigAFBVV95cUxNcllTQ21qQ1FvNFlQUlhwU0RqSDY4eDV3SEwyQ012TmNiRUllSzhHLW1ERXAxZU9GWXV5dGlIRWFQVVZETlUzMnVDdTM0X25tMkRid0ZncDBZZVdVTHpMVXVfQmhsTk4ycC11ZXVfQzVWU0FVTGxNTXctNE9ub1hPSg",
+   "CBMiuwFBVV95cUxNLUlGN1ZRTVpPcWF6MXdhQ1V0QlZNZjB6YU5qamlxU3kzQTlwclBtVkJjXzUtUk1pTHQwMFdMNHVVckdnNDJ1X3ZtNTdyXzVPelFORVF3R3p4UTJkVE42bzR2cV9WYVMxLTg2czA0RzVnM19Wa2QwZHpLYTcwSzZYQ1M1UUFtLVlaVEYwQkp0VHAxWU4xYTRpLWRvdDZhOGlDcXdEZTJNOUpJLUotWm1ITFBRTXNvaG1MdUs4",
+   "CBMi3wFBVV95cUxNeTF2VDZ1cFZPVFZhVUxURjE5Y2lDLVU3UzJqbS1GRWV3dXdIUUtMSFdHcGV4WDVPbUN4STctcHJMbFpQRy0tQklYaU1FVFkxclJCaTJONTdsbG8yVkpFVXlvSU1pQ0hRaVhCZEd3ZTd1b0k0d2ZzOHlSc29hMkFNUkx4RzhHMTJuTDZKdGNoLWNLcjZaQ2FtUDJjcWJhb2FJZU0tdFB5RmpLbXo3M3BIZHRVdC1FbVBnUGtBbWVVM1pGYUtTMURRbHE2SVo0QktMY0JybXQ0dkl4UF9KUmxN",
    "CBMiWEFVX3lxTE1oeU41OC0xMXdDcjh3SVkwbHVseWpjMUk0S05DMVV1LWRBa0xpdWgtbzMyN2RzZkJJQU5yRnFwd3JDOUhZNi1iNzAwS1JWeHFhT21qUE9hYXU",
    "CBMiqwFBVV95cUxORFVNa1pCSXZOSVhEUUxsTzA2cEtSWU9TQ1VkYi10NVFBcVhzY0tKUEpfQ2lERkc0NjhpTVNTdmY4NjI2R1V4a0hVSzN4NUdVNmR6cVFhWVdRalpjNXM0SUZuWmpKUlY4WEJycENNVzJRdFBjUUdNMzhGaUlNRktuRlZkb0g0bVBMS00zNUt3dnZVOHNCS1J1WXhJVVpSYUZmdGFadEkydkFFNGc",
    "CBMipwFBVV95cUxPbjFDV3JZOEdTYXBKcGdraWZ2cmR5STh6d2k2emRxOUJsQnNIUkNROHlPcUlKN2hJY1ZicE44Y1Ntcks1RFNMMWt6MGRxOU5xdEtJSGVoWUVGZ3pzMXVLREZVbVk0V0tVd1k5RkQ2dW9ydVVBMm1JSWRQWWF4QXNIZWxpOW9ibVJsQlFTd3k0ZlNJMkVRQUNES0JZRTFnTkpXbDlpNXd4dw",
@@ -2831,8 +2870,19 @@
   ]
  },
  "Search Engine Roundtable": {
-  "last_checked": 1797206110.3460016,
+  "last_checked": 1797317730.7111423,
   "seen": [
+   "https://www.seroundtable.com/google-job-search-spam-42762.html",
+   "https://www.seroundtable.com/google-merchant-center-automatic-image-improvements-42761.html",
+   "https://www.seroundtable.com/google-ads-updates-healthcare-policy-42760.html",
+   "https://www.seroundtable.com/recap-12-14-2026-42754.html",
+   "https://www.seroundtable.com/google-vs-serpapi-lawsuit-ammend-42756.html",
+   "https://www.seroundtable.com/google-programmatic-content-42749.html",
+   "https://www.seroundtable.com/google-ugc-fresh-data-program-updated-42752.html",
+   "https://www.seroundtable.com/google-ads-manage-call-reporting-updated-42751.html",
+   "https://www.seroundtable.com/google-ai-overview-link-parameters-42753.html",
+   "https://www.seroundtable.com/google-ai-mode-speaker-icon-42737.html",
+   "https://www.seroundtable.com/google-and-bing-new-years-42746.html",
    "https://www.seroundtable.com/google-removes-seasonal-holidays-doodle-42750.html",
    "https://www.seroundtable.com/recap-12-11-2026-42745.html",
    "https://www.seroundtable.com/video-12-11-2026-42735.html",
@@ -2871,8 +2921,12 @@
   ]
  },
  "Simon Willison": {
-  "last_checked": 1797206110.3460016,
+  "last_checked": 1797317730.7111423,
   "seen": [
+   "https://simonwillison.net/2026/Dec/14/refactoring-tables/",
+   "https://simonwillison.net/2026/Dec/14/sarah-drasner/",
+   "https://simonwillison.net/2026/Dec/14/sqlite-utils/",
+   "https://simonwillison.net/2026/Dec/13/shot-scraper-video/",
    "https://simonwillison.net/2026/Dec/13/astra-is-a-beast/",
    "https://simonwillison.net/2026/Dec/12/sign-in-with-bluesky/",
    "https://simonwillison.net/2026/Dec/12/datasette-auth-atproto/",
@@ -2921,8 +2975,14 @@
   ]
  },
  "TechCrunch AI": {
-  "last_checked": 1797206110.3460016,
+  "last_checked": 1797317730.7111423,
   "seen": [
+   "https://techcrunch.com/?p=3198614",
+   "https://techcrunch.com/?p=3198430",
+   "https://techcrunch.com/?p=3198446",
+   "https://techcrunch.com/?p=3198439",
+   "https://techcrunch.com/?p=3198218",
+   "https://techcrunch.com/?p=3198333",
    "https://techcrunch.com/?p=3198310",
    "https://techcrunch.com/?p=3198302",
    "https://techcrunch.com/?p=3197984",
@@ -2978,8 +3038,15 @@
   ]
  },
  "The Verge AI": {
-  "last_checked": 1797206110.3460016,
+  "last_checked": 1797317730.7111423,
   "seen": [
+   "https://www.theverge.com/?p=1055846",
+   "https://www.theverge.com/?p=1055610",
+   "https://www.theverge.com/?p=1055729",
+   "https://www.theverge.com/?p=1055800",
+   "https://www.theverge.com/?p=1055733",
+   "https://www.theverge.com/?p=1055677",
+   "https://www.theverge.com/?p=1049447",
    "https://www.theverge.com/?p=1055420",
    "https://www.theverge.com/?p=1055225",
    "https://www.theverge.com/?p=1055263",
