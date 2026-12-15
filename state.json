@@ -1,6 +1,7 @@
 {
  "Anthropic": {
   "seen": [
+   "https://www.anthropic.com/news/disrupting-deceptive-recruitment-russia",
    "https://www.anthropic.com/news/risk-report-updates",
    "https://www.anthropic.com/news/announcements",
    "https://www.anthropic.com/news/joint-statement-cryptography",
@@ -189,6 +190,8 @@
  },
  "Hacker News (300+ points)": {
   "seen": [
+   "https://news.ycombinator.com/item?id=50906571",
+   "https://news.ycombinator.com/item?id=50894420",
    "https://news.ycombinator.com/item?id=50903585",
    "https://news.ycombinator.com/item?id=50891222",
    "https://news.ycombinator.com/item?id=50895210",
