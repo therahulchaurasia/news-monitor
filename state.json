@@ -184,7 +184,7 @@
   ]
  },
  "Google Search Central": {
-  "last_checked": 1797402679.5912938,
+  "last_checked": 1797487286.185566,
   "seen": [
    "2026-12-09-Generative-AI-performance-data-and-platform-properties-in-the-Search-Console-API",
    "2026-12-01-How-to-be-heard-within-the-AI-search-conversation",
@@ -355,8 +355,10 @@
   ]
  },
  "Hugging Face Blog": {
-  "last_checked": 1797402679.5912938,
+  "last_checked": 1797487286.185566,
   "seen": [
+   "https://huggingface.co/blog/huggingface/hugging-face-memo-series-security",
+   "https://huggingface.co/blog/tokenizers-v1-release",
    "https://huggingface.co/blog/nvidia/nvidia-kumo-labs-tabular-language-prediction-model",
    "https://huggingface.co/blog/MultiverseComputingCAI/ash-on-a-real-robot-arm",
    "https://huggingface.co/blog/ibm-research/rad-tfm",
@@ -2783,8 +2785,20 @@
   ]
  },
  "Search Engine Journal": {
-  "last_checked": 1797402679.5912938,
+  "last_checked": 1797487286.185566,
   "seen": [
+   "https://www.searchenginejournal.com/google-rank-trackers-hit-a-sign-in-wall-after-30-results/601921/",
+   "https://www.searchenginejournal.com/google-ads-rolls-out-new-search-insights-report/601886/",
+   "https://www.searchenginejournal.com/google-january-2027-core-update/601905/",
+   "https://www.searchenginejournal.com/alchemer-launches-iris-an-ai-native-customer-experience-platform-spn/601599/",
+   "https://www.searchenginejournal.com/google-ads-accounts-can-be-over-optimized-4-signs-efficiency-is-costing-you-growth/598151/",
+   "https://www.searchenginejournal.com/integrated-marketing-starts-with-one-market-story-most-teams-skip-it/597441/",
+   "https://www.searchenginejournal.com/google-december-2026-core-update-rollout/601825/",
+   "https://www.searchenginejournal.com/google-ai-overviews-linked-product-pages-ahead-of-lists-in-64-searches/601815/",
+   "https://www.searchenginejournal.com/googles-quality-rater-guidelines-update-is-not-minor-as-claimed-4-changes-compared/601673/",
+   "https://www.searchenginejournal.com/google-verified-bot-traffic-share-2026/601714/",
+   "https://www.searchenginejournal.com/ai-seo-tip-google-ai-search-likes-fresh-evergreen-content/601771/",
+   "https://www.searchenginejournal.com/dont-turn-off-paid-media-on-dec-26-a-q5-playbook-for-post-holiday-sales/601300/",
    "https://www.searchenginejournal.com/chatgpt-business-hub-agents-publish-automatically/601707/",
    "https://www.searchenginejournal.com/google-ads-adds-ai-max-filters-a-final-url-suffix-banner/601690/",
    "https://www.searchenginejournal.com/google-merchant-center-automatic-image-improvements/601677/",
@@ -2946,8 +2960,19 @@
   ]
  },
  "Search Engine Roundtable": {
-  "last_checked": 1797402679.5912938,
+  "last_checked": 1797487286.185566,
   "seen": [
+   "https://www.seroundtable.com/google-preannounces-january-2027-core-update-42786.html",
+   "https://www.seroundtable.com/google-search-login-30-results-42783.html",
+   "https://www.seroundtable.com/google-december-2026-core-update-42666.html",
+   "https://www.seroundtable.com/recap-12-16-2026-42779.html",
+   "https://www.seroundtable.com/google-ads-ai-mode-overviews-brazil-mexico-42781.html",
+   "https://www.seroundtable.com/google-smartass-42770.html",
+   "https://www.seroundtable.com/google-ads-callouts-site-names-urls-42775.html",
+   "https://www.seroundtable.com/google-merchant-center-auto-short-titles-feature-42771.html",
+   "https://www.seroundtable.com/google-confirms-improving-quality-of-ai-overviews-42776.html",
+   "https://www.seroundtable.com/google-download-original-images-metadata-42769.html",
+   "https://www.seroundtable.com/google-analytics-search-console-generative-ai-report-live-42777.html",
    "https://www.seroundtable.com/bing-webmaster-tools-temporary-ai-preferences-42774.html",
    "https://www.seroundtable.com/google-ads-rolls-out-four-ai-max-updates-42773.html",
    "https://www.seroundtable.com/insights-for-google-search-profiles-42772.html",
@@ -3006,8 +3031,12 @@
   ]
  },
  "Simon Willison": {
-  "last_checked": 1797402679.5912938,
+  "last_checked": 1797487286.185566,
   "seen": [
+   "https://simonwillison.net/2026/Dec/16/datasette-enrichments/",
+   "https://simonwillison.net/2026/Dec/16/datasette-enrichments/",
+   "https://simonwillison.net/2026/Dec/16/xkcd-3338-internet-friends/",
+   "https://simonwillison.net/2026/Dec/16/sighting-420517649/",
    "https://simonwillison.net/2026/Dec/16/datasette/",
    "https://simonwillison.net/2026/Dec/15/fly-sprites-datasette-agent/",
    "https://simonwillison.net/2026/Dec/15/datasette-agent-sandbox-sprites/",
@@ -3066,8 +3095,21 @@
   ]
  },
  "TechCrunch AI": {
-  "last_checked": 1797402679.5912938,
+  "last_checked": 1797487286.185566,
   "seen": [
+   "https://techcrunch.com/?p=3199837",
+   "https://techcrunch.com/?p=3200114",
+   "https://techcrunch.com/?p=3200117",
+   "https://techcrunch.com/?p=3199841",
+   "https://techcrunch.com/?p=3199892",
+   "https://techcrunch.com/?p=3186475",
+   "https://techcrunch.com/?p=3199861",
+   "https://techcrunch.com/?p=3199744",
+   "https://techcrunch.com/?p=3199710",
+   "https://techcrunch.com/?p=3199719",
+   "https://techcrunch.com/?p=3199606",
+   "https://techcrunch.com/?p=3199490",
+   "https://techcrunch.com/?p=3199471",
    "https://techcrunch.com/?p=3198325",
    "https://techcrunch.com/?p=3199338",
    "https://techcrunch.com/?p=3199281",
@@ -3141,8 +3183,15 @@
   ]
  },
  "The Verge AI": {
-  "last_checked": 1797402679.5912938,
+  "last_checked": 1797487286.185566,
   "seen": [
+   "https://www.theverge.com/?p=1057612",
+   "https://www.theverge.com/?p=1057620",
+   "https://www.theverge.com/?p=1057321",
+   "https://www.theverge.com/?p=1057449",
+   "https://www.theverge.com/?p=1057364",
+   "https://www.theverge.com/?p=1056919",
+   "https://www.theverge.com/?p=1054844",
    "https://www.theverge.com/?p=1057060",
    "https://www.theverge.com/?p=1056950",
    "https://www.theverge.com/?p=1056752",
