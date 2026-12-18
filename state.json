@@ -205,6 +205,8 @@
  },
  "Hacker News (300+ points)": {
   "seen": [
+   "https://news.ycombinator.com/item?id=50951711",
+   "https://news.ycombinator.com/item?id=50950472",
    "https://news.ycombinator.com/item?id=50946561",
    "https://news.ycombinator.com/item?id=50953208",
    "https://news.ycombinator.com/item?id=50955002",
@@ -1355,6 +1357,7 @@
  },
  "OpenAI": {
   "seen": [
+   "https://openai.com/index/faster-inference-with-etched",
    "https://openai.com/index/human-oversight-of-ai-research",
    "https://openai.com/index/how-we-built-intelligent-ui",
    "https://openai.com/index/market-beyond-your-means",
