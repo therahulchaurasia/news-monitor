@@ -76,6 +76,7 @@
  },
  "Google DeepMind": {
   "seen": [
+   "https://deepmind.google/blog/introducing-gemini-helium/",
    "https://deepmind.google/blog/introducing-gemini-live-duplex-1-and-gemini-live-1/",
    "https://deepmind.google/blog/advancing-frontier-cyber-defense-with-gemini-titanium/",
    "https://deepmind.google/blog/gemini-decision-2-a-frontier-decision-model/",
@@ -203,6 +204,7 @@
  },
  "Hacker News (300+ points)": {
   "seen": [
+   "https://news.ycombinator.com/item?id=50948647",
    "https://news.ycombinator.com/item?id=50951237",
    "https://news.ycombinator.com/item?id=50950000",
    "https://news.ycombinator.com/item?id=50950460",
