@@ -1,6 +1,7 @@
 {
  "Anthropic": {
   "seen": [
+   "https://www.anthropic.com/news/expanding-safeguards-ai-research",
    "https://www.anthropic.com/news/model-hardware-standard-arm",
    "https://www.anthropic.com/news/policy-principles-embedded-evaluators",
    "https://www.anthropic.com/news/disrupting-deceptive-recruitment-russia",
@@ -205,6 +206,7 @@
  },
  "Hacker News (300+ points)": {
   "seen": [
+   "https://news.ycombinator.com/item?id=50957517",
    "https://news.ycombinator.com/item?id=50955223",
    "https://news.ycombinator.com/item?id=50951711",
    "https://news.ycombinator.com/item?id=50950472",
