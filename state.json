@@ -87,6 +87,7 @@
  },
  "Google AI": {
   "seen": [
+   "https://blog.google/innovation-and-ai/technology/ai/google-ai-tips-2026/",
    "https://blog.google/innovation-and-ai/technology/ai/2026-google-year-in-review/",
    "https://blog.google/products-and-platforms/products/search/google-finance-ios-app/",
    "https://blog.google/innovation-and-ai/technology/health/embeddinggemma-biomed/",
@@ -998,6 +999,8 @@
  },
  "OpenAI": {
   "seen": [
+   "https://openai.com/index/introducing-gpt-6-2-cyber",
+   "https://openai.com/business/learn/firmware-vulnerability-research-with-codex",
    "https://openai.com/index/voyager",
    "https://openai.com/index/gpt-ada-physics",
    "https://openai.com/index/next-generation-game-development",
