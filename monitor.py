@@ -4,10 +4,17 @@ Reads sources.yaml, remembers what it has seen in state.json.
 The first time a source is checked, its current posts are recorded
 without alerting, so you only hear about posts published after that.
 
+Fast sources alert instantly. Daily sources are queued and sent as one
+digest a day (after DIGEST_TIME_UTC), which is also saved to digests/.
+
 Env vars: TELEGRAM_BOT_TOKEN, TELEGRAM_CHAT_ID (read from .env locally).
 Set DRY_RUN=1 to print alerts instead of sending them.
+Set DIGEST=1 to send the digest now, whatever the time or whether one
+was already sent today.
 """
 
+import calendar
+import datetime as dt
 import gzip
 import html
 import json
@@ -32,6 +39,13 @@ MAX_ALERTS_PER_SOURCE = 40    # cap per run, avoids floods if a site reshuffles
 GIST_LENGTH = 220           # characters of description shown under each link
 USER_AGENT = "Mozilla/5.0 (compatible; news-monitor/1.0)"
 TIMEOUT = 30
+
+DIGEST_TIME_UTC = (5, 30)     # 11:00 India time
+DIGEST_PER_SOURCE = 3
+DIGEST_TOTAL = 10
+DIGEST_DIR = ROOT / "digests"
+PENDING = "_digest_pending"   # state.json keys starting with _ are not sources
+LAST_SENT = "_digest_last_sent"
 
 
 def load_env_file():
@@ -124,8 +138,10 @@ def items_from_feed(source):
         # skip untitled items and category pages Google News sometimes lists
         if not item_id or not title or title.endswith(" Archives"):
             continue
+        stamp = entry.get("published_parsed") or entry.get("updated_parsed")
         items.append({"id": item_id, "title": title, "link": link,
-                      "gist": make_gist(entry.get("summary", ""), title)})
+                      "gist": make_gist(entry.get("summary", ""), title),
+                      "published": calendar.timegm(stamp) if stamp else None})
     return items
 
 
@@ -173,6 +189,14 @@ def send_telegram(text):
             time.sleep(5)
 
 
+def visible_length(text):
+    """Telegram's 4096-character limit counts the text after HTML tags are removed."""
+    return len(html.unescape(re.sub(r"<[^>]+>", "", text)))
+
+
+MESSAGE_LIMIT = 3900  # a little under Telegram's 4096
+
+
 def format_alerts(source_name, items):
     """Build Telegram messages, splitting before the 4096-character limit."""
     header = f"🆕 <b>{html.escape(source_name)}</b>"
@@ -183,7 +207,7 @@ def format_alerts(source_name, items):
         block = f'• <a href="{link}">{title}</a>' if link else f"• {title}"
         if item.get("gist"):
             block += f"\n   <i>{html.escape(item['gist'])}</i>"
-        if len(current) + len(block) + 2 > 3800:
+        if visible_length(current) + visible_length(block) + 2 > MESSAGE_LIMIT:
             messages.append(current)
             current = header + " (cont.)"
         current += "\n\n" + block
@@ -191,10 +215,111 @@ def format_alerts(source_name, items):
     return messages
 
 
+def pick_digest(pending, keywords):
+    """At most DIGEST_PER_SOURCE per source and DIGEST_TOTAL overall:
+    items matching a keyword first, then the newest."""
+    keywords = [k.lower() for k in keywords]
+
+    def rank(item):
+        text = f"{item['title']} {item.get('gist', '')}".lower()
+        hit = any(k in text for k in keywords)
+        return (not hit, -(item.get("published") or item.get("found_at") or 0))
+
+    picked, per_source = [], {}
+    for item in sorted(pending, key=rank):
+        if per_source.get(item["source"], 0) >= DIGEST_PER_SOURCE:
+            continue
+        per_source[item["source"]] = per_source.get(item["source"], 0) + 1
+        picked.append(item)
+        if len(picked) == DIGEST_TOTAL:
+            break
+    return picked
+
+
+def group_by_source(items, source_order):
+    groups = {}
+    for item in items:
+        groups.setdefault(item["source"], []).append(item)
+    order = {name: i for i, name in enumerate(source_order)}
+    return sorted(groups.items(), key=lambda kv: order.get(kv[0], len(order)))
+
+
+def format_digest(groups, day):
+    """One Telegram message, split only if it passes the length limit."""
+    header = f"📰 <b>Daily digest, {day:%d %b %Y}</b>"
+    messages, current = [], header
+    for source, items in groups:
+        source_header = f"<b>{html.escape(source)}</b>"
+        current += "\n\n" + source_header
+        for item in items:
+            title = html.escape(item["title"])
+            link = html.escape(item["link"], quote=True)
+            block = f'• <a href="{link}">{title}</a>' if link else f"• {title}"
+            if item.get("gist"):
+                block += f"\n   <i>{html.escape(item['gist'])}</i>"
+            if visible_length(current) + visible_length(block) + 1 > MESSAGE_LIMIT:
+                messages.append(current)
+                current = f"{header} (cont.)\n\n{source_header}"
+            current += "\n" + block
+    messages.append(current)
+    return messages
+
+
+def digest_markdown(groups, day):
+    def clean(text):
+        return text.replace("[", "(").replace("]", ")")
+    lines = [f"# Daily digest, {day:%Y-%m-%d}", ""]
+    for source, items in groups:
+        lines += [f"## {source}", ""]
+        for item in items:
+            line = f"- [{clean(item['title'])}]({item['link']})"
+            if item.get("gist"):
+                line += f": {item['gist']}"
+            lines.append(line)
+        lines.append("")
+    return "\n".join(lines)
+
+
+def maybe_send_digest(state, sources, keywords):
+    """Send the daily digest once per UTC day, after DIGEST_TIME_UTC.
+    Returns True if state changed."""
+    now = dt.datetime.now(dt.timezone.utc)
+    today = now.date().isoformat()
+    forced = bool(os.environ.get("DIGEST"))
+    due = (now.hour, now.minute) >= DIGEST_TIME_UTC and state.get(LAST_SENT) != today
+    if not (forced or due):
+        return False
+
+    pending = state.get(PENDING, [])
+    if not pending:
+        print("[digest] nothing queued, no digest today")
+        state[LAST_SENT] = today
+        return True
+
+    picked = pick_digest(pending, keywords)
+    groups = group_by_source(picked, [s["name"] for s in sources])
+    try:
+        for message in format_digest(groups, now.date()):
+            send_telegram(message)
+    except Exception as exc:
+        # keep the queue so the next run tries again
+        print(f"[error] digest: could not send: {exc}", file=sys.stderr)
+        return False
+
+    DIGEST_DIR.mkdir(exist_ok=True)
+    (DIGEST_DIR / f"{today}.md").write_text(digest_markdown(groups, now.date()), encoding="utf-8")
+    print(f"[digest] sent {len(picked)} of {len(pending)} queued items, saved digests/{today}.md")
+    state[PENDING] = []
+    state[LAST_SENT] = today
+    return True
+
+
 def main():
     sys.stdout.reconfigure(encoding="utf-8")  # Windows consoles choke on emoji
     load_env_file()
-    sources = yaml.safe_load(SOURCES_FILE.read_text(encoding="utf-8"))["sources"]
+    config = yaml.safe_load(SOURCES_FILE.read_text(encoding="utf-8"))
+    sources = config["sources"]
+    keywords = config.get("digest_keywords") or []
     state = json.loads(STATE_FILE.read_text(encoding="utf-8")) if STATE_FILE.exists() else {}
     now = time.time()
     changed = False
@@ -236,16 +361,24 @@ def main():
                         item["gist"] = gist_from_page(item["link"])
                     except Exception as exc:
                         print(f"[gist] {name}: could not read {item['link']}: {exc}", file=sys.stderr)
-            try:
-                for message in format_alerts(name, new_items[:MAX_ALERTS_PER_SOURCE]):
-                    send_telegram(message)
-            except Exception as exc:
-                # leave these unseen so the next run tries again
-                print(f"[error] {name}: could not send alert: {exc}", file=sys.stderr)
-                failures.append(name)
-                continue
+            if source.get("speed") == "daily":
+                queue = state.setdefault(PENDING, [])
+                for item in new_items[:MAX_ALERTS_PER_SOURCE]:
+                    queue.append({"source": name, "title": item["title"], "link": item["link"],
+                                  "gist": item.get("gist", ""), "published": item.get("published"),
+                                  "found_at": now})
+                print(f"[queued] {name}: {len(new_items)} new, held for the daily digest")
+            else:
+                try:
+                    for message in format_alerts(name, new_items[:MAX_ALERTS_PER_SOURCE]):
+                        send_telegram(message)
+                except Exception as exc:
+                    # leave these unseen so the next run tries again
+                    print(f"[error] {name}: could not send alert: {exc}", file=sys.stderr)
+                    failures.append(name)
+                    continue
+                print(f"[new] {name}: {len(new_items)} new")
             entry["seen"] = ([i["id"] for i in new_items] + entry["seen"])[:keep]
-            print(f"[new] {name}: {len(new_items)} new")
             changed = True
         else:
             print(f"[ok] {name}: nothing new")
@@ -253,6 +386,9 @@ def main():
         if source.get("speed") == "daily":
             entry["last_checked"] = now
             changed = True
+
+    if maybe_send_digest(state, sources, keywords):
+        changed = True
 
     if changed:
         STATE_FILE.write_text(json.dumps(state, indent=1, sort_keys=True) + "\n", encoding="utf-8")

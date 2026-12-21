@@ -4,7 +4,15 @@ on:
   schedule:
     # every 15 min, offset from :00 because GitHub is busiest on the hour
     - cron: "7,22,37,52 * * * *"
+    # daily digest at 11:00 India time. Any run after this time also sends it
+    # if it hasn't gone out today, so a late or skipped cron is covered.
+    - cron: "30 5 * * *"
   workflow_dispatch: # "Run workflow" button for manual runs
+    inputs:
+      digest:
+        description: "Send the daily digest now"
+        type: boolean
+        default: false
 
 permissions:
   contents: write # to save state.json back to the repo
@@ -32,12 +40,14 @@ jobs:
         env:
           TELEGRAM_BOT_TOKEN: ${{ secrets.TELEGRAM_BOT_TOKEN }}
           TELEGRAM_CHAT_ID: ${{ secrets.TELEGRAM_CHAT_ID }}
+          DIGEST: ${{ inputs.digest && '1' || '' }}
 
       - name: Save state
         run: |
           git config user.name "github-actions[bot]"
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
           git add state.json
+          if [ -d digests ]; then git add digests; fi
           if git diff --cached --quiet; then
             echo "no changes"
           else

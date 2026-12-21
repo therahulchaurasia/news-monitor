@@ -4,9 +4,30 @@
 # url:   the feed or page address
 # type:  feed  = RSS/Atom feed (best, most sites have one)
 #        page  = a normal web page; alerts when new links matching `match` appear
-# speed: fast  = checked every ~15 minutes
-#        daily = checked once a day
+# speed: fast  = checked every ~15 minutes, each new post sent to Telegram straight away
+#        daily = checked once a day; new posts are held for the daily digest
 # match: (page only) the start of article links, e.g. /news/
+#
+# Daily digest: one Telegram message a day at 11:00 India time (05:30 UTC),
+# also saved as digests/YYYY-MM-DD.md. It picks at most 3 posts per site and
+# 10 in total: posts whose title or summary contains a word below come first,
+# then the newest. Posts not picked are dropped, not carried to the next day.
+
+digest_keywords:
+  - core update
+  - AI Overviews
+  - AI Mode
+  - Search Console
+  - Claude
+  - Anthropic
+  - Gemini
+  - GPT
+  - OpenAI
+  - launch
+  - release
+  - agent
+  - design
+  - Figma
 
 sources:
   # ---- fast: official AI lab announcements ----
@@ -31,9 +52,9 @@ sources:
     type: feed
     speed: fast
 
-  # every story the moment it reaches 300 points
-  - name: Hacker News (300+ points)
-    url: https://hnrss.org/newest?points=300
+  # every story the moment it reaches 500 points
+  - name: Hacker News (500+ points)
+    url: https://hnrss.org/newest?points=500
     type: feed
     speed: fast
 

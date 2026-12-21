@@ -4,8 +4,12 @@ Get new posts from AI, tech and SEO sites sent to your Telegram, with a short
 summary under each link. It runs for free on GitHub, so it keeps working when
 your computer is off. No AI is used, so it costs nothing to run.
 
-- **Fast sites** (e.g. OpenAI, Anthropic, Google, Hacker News) are checked every 15 minutes.
-- **Daily sites** (e.g. TechCrunch, The Verge, SEO blogs) are checked once a day.
+- **Fast sites** (e.g. OpenAI, Anthropic, Google, Hacker News) are checked every 15 minutes,
+  and each new post is sent to Telegram straight away.
+- **Daily sites** (e.g. TechCrunch, The Verge, SEO blogs) are checked once a day. Their new
+  posts are not sent one by one. They go into **one daily digest** at 11:00 India time
+  (05:30 UTC): at most 3 posts per site and 10 in total, with posts matching your
+  keywords first. The digest is also saved as `digests/YYYY-MM-DD.md` in the repo.
 - The first check of a site only records what is already there, so you don't get flooded with old posts.
 
 **Time needed:** about 30 minutes. **Cost:** free. No credit card needed.
@@ -43,7 +47,7 @@ your computer is off. No AI is used, so it costs nothing to run.
    ```
    gh repo clone therahulchaurasia/news-monitor
    cd news-monitor
-   rm -rf .git state.json
+   rm -rf .git state.json digests
    git init -b main
    ```
 
@@ -196,7 +200,7 @@ changes**). Each site looks like:
   - name: OpenAI                      # shown in the alert, must be unique
     url: https://openai.com/news/rss.xml
     type: feed                        # feed = RSS/Atom; page = normal web page
-    speed: fast                       # fast = every 15 min; daily = once a day
+    speed: fast                       # fast = every 15 min, instant alert; daily = into the digest
 ```
 
 For a site with no RSS feed, use `type: page` and `match:` with the start of its
@@ -208,6 +212,14 @@ article links, e.g.:
     match: /news/
     speed: fast
 ```
+
+**Digest keywords:** the `digest_keywords:` list at the top of `sources.yaml`
+decides which daily posts make the digest first. A post matches if its title or
+summary contains the word (not case-sensitive; `agent` also matches "agents").
+Posts not picked for the digest are dropped, not saved for the next day.
+
+**Changing the digest time:** edit `DIGEST_TIME_UTC` in `monitor.py` (UTC hours
+and minutes) and the `"30 5 * * *"` line in `.github/workflows/monitor.yml`.
 
 **Finding a site's feed:** try `/feed`, `/rss`, `/rss.xml` or `/feed.xml` on the
 site, or ask Claude to find and test it.
@@ -223,8 +235,12 @@ https://news.google.com/rss/search?q=site:example.com+when:7d&hl=en-US&gl=US&cei
 ## Day-to-day
 
 - **Run a check now:** repo → **Actions** → **news monitor** → **Run workflow**.
-- **Too many alerts:** remove busy sites, move them to `daily`, or raise the
-  Hacker News bar (`points=300` → `points=500` in its URL).
+- **Send the digest now:** same button, tick **Send the daily digest now**. This
+  sends whatever is queued, even if today's digest already went out.
+- **Too many alerts:** move busy sites from `fast` to `daily`, remove them, or
+  raise the Hacker News bar (e.g. `points=500` → `points=800` in its URL).
+- **Digest too long or too short:** change `DIGEST_PER_SOURCE` and `DIGEST_TOTAL`
+  near the top of `monitor.py`.
 - **A site stopped working:** the run log shows `[error] SiteName: ...`. The other
   sites keep working.
 - **Alerts suddenly come only ~twice a day:** your cron-job.org token probably
@@ -247,7 +263,9 @@ https://news.google.com/rss/search?q=site:example.com+when:7d&hl=en-US&gl=US&cei
   from the site's own description. No AI is used.
 - `.github/workflows/monitor.yml`: the GitHub job that runs `monitor.py` and saves
   `state.json` back to the repo.
-- `sources.yaml`: your site list.
+- `sources.yaml`: your site list and digest keywords.
+- `digests/`: one markdown file per day with that day's digest, handy for
+  reading the news in other tools (or another Claude session).
 - `.env`: your token and chat ID, **only on your computer**, never uploaded.
 
 **Testing locally without sending anything:**
