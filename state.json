@@ -190,7 +190,7 @@
   ]
  },
  "Google Search Central": {
-  "last_checked": 1797742887.5101857,
+  "last_checked": 1797828426.0167723,
   "seen": [
    "2026-12-09-Generative-AI-performance-data-and-platform-properties-in-the-Search-Console-API",
    "2026-12-01-How-to-be-heard-within-the-AI-search-conversation",
@@ -206,6 +206,8 @@
  },
  "Hacker News (300+ points)": {
   "seen": [
+   "https://news.ycombinator.com/item?id=50983734",
+   "https://news.ycombinator.com/item?id=50983657",
    "https://news.ycombinator.com/item?id=50983207",
    "https://news.ycombinator.com/item?id=50980867",
    "https://news.ycombinator.com/item?id=50977627",
@@ -438,7 +440,7 @@
   ]
  },
  "Hugging Face Blog": {
-  "last_checked": 1797742887.5101857,
+  "last_checked": 1797828426.0167723,
   "seen": [
    "https://huggingface.co/blog/qwen4-harness-adapters",
    "https://huggingface.co/blog/nvidia/nemotron-transcribe-arabic-prompts",
@@ -2428,8 +2430,9 @@
   ]
  },
  "Search Engine Journal": {
-  "last_checked": 1797742887.5101857,
+  "last_checked": 1797828426.0167723,
   "seen": [
+   "https://www.searchenginejournal.com/google-cloud-markdown-llms-txt-ai-crawlers/602331/",
    "https://www.searchenginejournal.com/seo-pulse-two-core-updates-rank-check-wall-ga4-ai-report/602061/",
    "https://www.searchenginejournal.com/us-state-of-publishing-nov-2026-search-isnt-dead-yet/601746/",
    "https://www.searchenginejournal.com/google-bing-chatgpt-count-ai-visibility-3-different-ways-none-show-the-prompt/600603/",
@@ -2510,8 +2513,9 @@
   ]
  },
  "Search Engine Land": {
-  "last_checked": 1797742887.5101857,
+  "last_checked": 1797828426.0167723,
   "seen": [
+   "CBMiW0FVX3lxTE80TGhRcDdmTjJ0UTVzM1lYZTNwdXg2QTF3T1Ryc24xc2k3ak5aVTFiZGtIb2pwQlZnbzQzZGcxbS03SUF3S0lfay1TWENycWpJWmJjaEQ4dUw3TFU",
    "CBMiXkFVX3lxTE9RNjZ0R0N6WThRd2NWaTdienE2aEMzUENQTmxNTWR2eUtYMm9weHl5bXdFZFV5QlQ0a3JCMnNERWhGTXhOMWpscDc3WFFwSTRtWlQwcFBiaWJQVU5jOXc",
    "CBMitgFBVV95cUxOVWg2MlBQQ0d3T3ZWQ0FMd0ZZVzFzbVB6eXNwWWtWTVBBZGlWTG55d0hKei1wNFd1cTVhTVNyeFJtUXlKdEd4cG92STZza3VYcjlITkhUc1MtcDd3S3BRSjZsXzNVRG9pVDRpdTNrNUt0OVBjS2xmaTJ1RWtGR3RHMk9YdzRUdTc3UEVVTDVGUEJwdEZVcjRlQ1plWGNhTlIwbUMtSjhQbWtHSnlJMGFFWTNFNzV5QQ",
    "CBMilwFBVV95cUxNanhlRVFKWEl0VWpqT1JiSVQ3cE9zQ2RiZmVHUVV6Nk14LUlUTmpTd0lDNnRYQjdmUW9SZmlHM1lPVkVXTDgwTDdNR2hJeU10d3JYTWFCMUk1cVVaY2tqWXpnWmN2WmxINm0xQk8zY29XcjVnR001Q3o5UFNJVC1UTElCano3aVROby1Hb3VTYTFEbURxd0hR",
@@ -2644,8 +2648,9 @@
   ]
  },
  "Search Engine Roundtable": {
-  "last_checked": 1797742887.5101857,
+  "last_checked": 1797828426.0167723,
   "seen": [
+   "https://www.seroundtable.com/google-far-fewer-people-click-through-to-see-the-source-42804.html",
    "https://www.seroundtable.com/google-ai-mode-gemini-helium-42798.html",
    "https://www.seroundtable.com/google-search-christmas-porcelain-keepsake-42796.html",
    "https://www.seroundtable.com/recap-12-18-2026-42793.html",
@@ -2733,8 +2738,9 @@
   ]
  },
  "Simon Willison": {
-  "last_checked": 1797742887.5101857,
+  "last_checked": 1797828426.0167723,
   "seen": [
+   "https://simonwillison.net/2026/Dec/20/datasette-lite-web-component/",
    "https://simonwillison.net/2026/Dec/19/datasette-io/",
    "https://simonwillison.net/2026/Dec/19/maciej-ceglowski/",
    "https://simonwillison.net/2026/Dec/18/search-open-data-portals/",
@@ -2811,8 +2817,13 @@
   ]
  },
  "TechCrunch AI": {
-  "last_checked": 1797742887.5101857,
+  "last_checked": 1797828426.0167723,
   "seen": [
+   "https://techcrunch.com/?p=3201732",
+   "https://techcrunch.com/?p=3201818",
+   "https://techcrunch.com/?p=3201807",
+   "https://techcrunch.com/?p=3201781",
+   "https://techcrunch.com/?p=3201327",
    "https://techcrunch.com/?p=3201744",
    "https://techcrunch.com/?p=3201736",
    "https://techcrunch.com/?p=3201166",
@@ -2920,8 +2931,10 @@
   ]
  },
  "The Verge AI": {
-  "last_checked": 1797742887.5101857,
+  "last_checked": 1797828426.0167723,
   "seen": [
+   "https://www.theverge.com/?p=1060034",
+   "https://www.theverge.com/?p=1059950",
    "https://www.theverge.com/?p=1059120",
    "https://www.theverge.com/?p=1059453",
    "https://www.theverge.com/?p=1059462",
