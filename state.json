@@ -190,7 +190,7 @@
   ]
  },
  "Google Search Central": {
-  "last_checked": 0,
+  "last_checked": 1797858518.6232848,
   "seen": [
    "2026-12-09-Generative-AI-performance-data-and-platform-properties-in-the-Search-Console-API",
    "2026-12-01-How-to-be-heard-within-the-AI-search-conversation",
@@ -443,7 +443,7 @@
   ]
  },
  "Hugging Face Blog": {
-  "last_checked": 0,
+  "last_checked": 1797858518.6232848,
   "seen": [
    "https://huggingface.co/blog/qwen4-harness-adapters",
    "https://huggingface.co/blog/nvidia/nemotron-transcribe-arabic-prompts",
@@ -2433,8 +2433,9 @@
   ]
  },
  "Search Engine Journal": {
-  "last_checked": 0,
+  "last_checked": 1797858518.6232848,
   "seen": [
+   "https://www.searchenginejournal.com/20-seo-experts-offer-their-advice-for-2027/601797/",
    "https://www.searchenginejournal.com/google-cloud-markdown-llms-txt-ai-crawlers/602331/",
    "https://www.searchenginejournal.com/seo-pulse-two-core-updates-rank-check-wall-ga4-ai-report/602061/",
    "https://www.searchenginejournal.com/us-state-of-publishing-nov-2026-search-isnt-dead-yet/601746/",
@@ -2516,7 +2517,7 @@
   ]
  },
  "Search Engine Land": {
-  "last_checked": 0,
+  "last_checked": 1797858518.6232848,
   "seen": [
    "CBMiW0FVX3lxTE80TGhRcDdmTjJ0UTVzM1lYZTNwdXg2QTF3T1Ryc24xc2k3ak5aVTFiZGtIb2pwQlZnbzQzZGcxbS03SUF3S0lfay1TWENycWpJWmJjaEQ4dUw3TFU",
    "CBMiXkFVX3lxTE9RNjZ0R0N6WThRd2NWaTdienE2aEMzUENQTmxNTWR2eUtYMm9weHl5bXdFZFV5QlQ0a3JCMnNERWhGTXhOMWpscDc3WFFwSTRtWlQwcFBiaWJQVU5jOXc",
@@ -2651,8 +2652,10 @@
   ]
  },
  "Search Engine Roundtable": {
-  "last_checked": 0,
+  "last_checked": 1797858518.6232848,
   "seen": [
+   "https://www.seroundtable.com/google-age-restricted-businesses-require-storefronts-42797.html",
+   "https://www.seroundtable.com/commerce-audiences-policy-update-42800.html",
    "https://www.seroundtable.com/google-far-fewer-people-click-through-to-see-the-source-42804.html",
    "https://www.seroundtable.com/google-ai-mode-gemini-helium-42798.html",
    "https://www.seroundtable.com/google-search-christmas-porcelain-keepsake-42796.html",
@@ -2741,7 +2744,7 @@
   ]
  },
  "Simon Willison": {
-  "last_checked": 0,
+  "last_checked": 1797858518.6232848,
   "seen": [
    "https://simonwillison.net/2026/Dec/20/datasette-lite-web-component/",
    "https://simonwillison.net/2026/Dec/19/datasette-io/",
@@ -2820,7 +2823,7 @@
   ]
  },
  "TechCrunch AI": {
-  "last_checked": 0,
+  "last_checked": 1797858518.6232848,
   "seen": [
    "https://techcrunch.com/?p=3201732",
    "https://techcrunch.com/?p=3201818",
@@ -2934,8 +2937,9 @@
   ]
  },
  "The Verge AI": {
-  "last_checked": 0,
+  "last_checked": 1797858518.6232848,
   "seen": [
+   "https://www.theverge.com/?p=1056947",
    "https://www.theverge.com/?p=1060034",
    "https://www.theverge.com/?p=1059950",
    "https://www.theverge.com/?p=1059120",
@@ -3003,5 +3007,7 @@
    "https://www.theverge.com/?post_type=vm_package&p=1051634",
    "https://www.theverge.com/?p=1051811"
   ]
- }
+ },
+ "_digest_last_sent": "2026-12-21",
+ "_digest_pending": []
 }
