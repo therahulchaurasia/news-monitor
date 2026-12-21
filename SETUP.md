@@ -216,6 +216,7 @@ article links, e.g.:
 **Digest keywords:** the `digest_keywords:` list at the top of `sources.yaml`
 decides which daily posts make the digest first. A post matches if its title or
 summary contains the word (not case-sensitive; `agent` also matches "agents").
+Keywords of 2 letters or fewer (like `PR`) only match as whole words.
 Posts not picked for the digest are dropped, not saved for the next day.
 
 **Changing the digest time:** edit `DIGEST_TIME_UTC` in `monitor.py` (UTC hours

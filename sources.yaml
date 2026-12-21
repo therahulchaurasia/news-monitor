@@ -28,6 +28,16 @@ digest_keywords:
   - agent
   - design
   - Figma
+  - drama
+  - outage
+  - leaked
+  - PR              # 2 letters or fewer: whole word only
+  - pull request
+  - banned
+  - lawsuit
+  - open source
+  - system card
+  - benchmark
 
 sources:
   # ---- fast: official AI lab announcements ----
@@ -49,6 +59,17 @@ sources:
 
   - name: Google AI
     url: https://blog.google/technology/ai/rss/
+    type: feed
+    speed: fast
+
+  # ---- fast: outages (only worth posting about within minutes) ----
+  - name: OpenAI status
+    url: https://status.openai.com/history.rss
+    type: feed
+    speed: fast
+
+  - name: Anthropic status
+    url: https://status.claude.com/history.rss
     type: feed
     speed: fast
 
@@ -99,5 +120,17 @@ sources:
 
   - name: Search Engine Journal
     url: https://www.searchenginejournal.com/feed/
+    type: feed
+    speed: daily
+
+  # ---- daily: launches and what developers are starring ----
+  - name: Product Hunt
+    url: https://www.producthunt.com/feed
+    type: feed
+    speed: daily
+
+  # unofficial community feed (github.com/mshibanami/GitHubTrendingRSS); GitHub has none
+  - name: GitHub trending
+    url: https://mshibanami.github.io/GitHubTrendingRSS/daily/all.xml
     type: feed
     speed: daily

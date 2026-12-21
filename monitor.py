@@ -89,6 +89,7 @@ def make_gist(summary, title):
     if hn and "Article URL:" in text:
         return f"{hn.group(1)} points · {hn.group(2)} comments"
     text = re.sub(r"The post .* appeared first on .*$", "", text).strip()  # WordPress footer
+    text = re.sub(r"\s*Discussion\s*\|\s*Link\s*$", "", text)             # Product Hunt footer
     if text.lower().startswith(title.lower()):
         text = text[len(title):].lstrip(" .:-–—")
     # Google News descriptions just repeat the title and source name
@@ -218,11 +219,13 @@ def format_alerts(source_name, items):
 def pick_digest(pending, keywords):
     """At most DIGEST_PER_SOURCE per source and DIGEST_TOTAL overall:
     items matching a keyword first, then the newest."""
-    keywords = [k.lower() for k in keywords]
+    # short keywords like "PR" must be whole words, or they'd match "product", "price"...
+    patterns = [re.compile(rf"\b{re.escape(k)}\b" if len(k) <= 2 else re.escape(k), re.I)
+                for k in keywords]
 
     def rank(item):
-        text = f"{item['title']} {item.get('gist', '')}".lower()
-        hit = any(k in text for k in keywords)
+        text = f"{item['title']} {item.get('gist', '')}"
+        hit = any(p.search(text) for p in patterns)
         return (not hit, -(item.get("published") or item.get("found_at") or 0))
 
     picked, per_source = [], {}
