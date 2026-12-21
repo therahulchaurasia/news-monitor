@@ -22,6 +22,7 @@ import os
 import re
 import sys
 import time
+import urllib.error
 import urllib.parse
 import urllib.request
 from pathlib import Path
@@ -60,8 +61,19 @@ def load_env_file():
 
 def fetch(url):
     req = urllib.request.Request(url, headers={"User-Agent": USER_AGENT})
-    with urllib.request.urlopen(req, timeout=TIMEOUT) as resp:
-        body = resp.read()
+    for attempt in range(2):
+        try:
+            with urllib.request.urlopen(req, timeout=TIMEOUT) as resp:
+                body = resp.read()
+            break
+        except urllib.error.HTTPError as exc:
+            # retry brief server hiccups (502, 503...), not blocks like 403 or 404
+            if exc.code < 500 or attempt == 1:
+                raise
+        except OSError:
+            if attempt == 1:
+                raise
+        time.sleep(10)
     # some servers gzip the body without saying so
     if body[:2] == b"\x1f\x8b":
         body = gzip.decompress(body)
