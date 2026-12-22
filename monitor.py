@@ -34,7 +34,6 @@ ROOT = Path(__file__).parent
 STATE_FILE = ROOT / "state.json"
 SOURCES_FILE = ROOT / "sources.yaml"
 
-DAILY_INTERVAL = 23.5 * 3600  # a bit under 24h so schedule jitter doesn't skip a day
 MAX_SEEN = 500                # ids remembered per source
 MAX_ALERTS_PER_SOURCE = 40    # cap per run, avoids floods if a site reshuffles
 GIST_LENGTH = 220           # characters of description shown under each link
@@ -295,34 +294,39 @@ def digest_markdown(groups, day):
     return "\n".join(lines)
 
 
-def maybe_send_digest(state, sources, keywords):
-    """Send the daily digest once per UTC day, after DIGEST_TIME_UTC.
-    Returns True if state changed."""
+def digest_due(state):
+    """True once per UTC day after DIGEST_TIME_UTC (or always with DIGEST=1).
+    Stays true until a digest has actually been sent, so a failed send retries."""
+    now = dt.datetime.now(dt.timezone.utc)
+    if os.environ.get("DIGEST"):
+        return True
+    return (now.hour, now.minute) >= DIGEST_TIME_UTC and state.get(LAST_SENT) != now.date().isoformat()
+
+
+def send_digest(state, sources, keywords):
+    """Send the queued posts as one digest and save it to digests/. Returns True if sent."""
     now = dt.datetime.now(dt.timezone.utc)
     today = now.date().isoformat()
-    forced = bool(os.environ.get("DIGEST"))
-    due = (now.hour, now.minute) >= DIGEST_TIME_UTC and state.get(LAST_SENT) != today
-    if not (forced or due):
-        return False
-
     pending = state.get(PENDING, [])
-    if not pending:
-        print("[digest] nothing queued, no digest today")
-        state[LAST_SENT] = today
-        return True
-
     picked = pick_digest(pending, keywords)
     groups = group_by_source(picked, [s["name"] for s in sources])
+    if picked:
+        messages = format_digest(groups, now.date())
+        markdown = digest_markdown(groups, now.date())
+    else:
+        # say so, so a quiet day doesn't look like a broken monitor
+        messages = [f"📰 <b>Daily digest, {now.date():%d %b %Y}</b>\n\nNothing new from the daily sources today."]
+        markdown = f"# Daily digest, {today}\n\nNothing new from the daily sources today.\n"
     try:
-        for message in format_digest(groups, now.date()):
+        for message in messages:
             send_telegram(message)
     except Exception as exc:
-        # keep the queue so the next run tries again
+        # keep the queue and don't mark it sent, so the next run tries again
         print(f"[error] digest: could not send: {exc}", file=sys.stderr)
         return False
 
     DIGEST_DIR.mkdir(exist_ok=True)
-    (DIGEST_DIR / f"{today}.md").write_text(digest_markdown(groups, now.date()), encoding="utf-8")
+    (DIGEST_DIR / f"{today}.md").write_text(markdown, encoding="utf-8")
     print(f"[digest] sent {len(picked)} of {len(pending)} queued items, saved digests/{today}.md")
     state[PENDING] = []
     state[LAST_SENT] = today
@@ -339,12 +343,17 @@ def main():
     now = time.time()
     changed = False
     failures = []
+    checked = 0
+    # daily sources are fetched only right before the digest, so it always
+    # reflects a fresh check, whenever the sources were added
+    due = digest_due(state)
 
     for source in sources:
         name = source["name"]
         entry = state.get(name)
-        if source.get("speed") == "daily" and entry and now - entry.get("last_checked", 0) < DAILY_INTERVAL:
+        if source.get("speed") == "daily" and not due:
             continue
+        checked += 1
 
         try:
             getter = items_from_page if source.get("type") == "page" else items_from_feed
@@ -402,13 +411,13 @@ def main():
             entry["last_checked"] = now
             changed = True
 
-    if maybe_send_digest(state, sources, keywords):
+    if due and send_digest(state, sources, keywords):
         changed = True
 
     if changed:
         STATE_FILE.write_text(json.dumps(state, indent=1, sort_keys=True) + "\n", encoding="utf-8")
 
-    if failures and len(failures) == len(sources):
+    if failures and len(failures) == checked:
         sys.exit("every source failed, check network or sources.yaml")
 
 

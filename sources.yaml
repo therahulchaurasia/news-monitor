@@ -5,7 +5,7 @@
 # type:  feed  = RSS/Atom feed (best, most sites have one)
 #        page  = a normal web page; alerts when new links matching `match` appear
 # speed: fast  = checked every ~15 minutes, each new post sent to Telegram straight away
-#        daily = checked once a day; new posts are held for the daily digest
+#        daily = checked once a day, just before the digest (11:00 India time), and sent in it
 # match: (page only) the start of article links, e.g. /news/
 #
 # Daily digest: one Telegram message a day at 11:00 India time (05:30 UTC),

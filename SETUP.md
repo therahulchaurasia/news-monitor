@@ -6,7 +6,7 @@ your computer is off. No AI is used, so it costs nothing to run.
 
 - **Fast sites** (e.g. OpenAI, Anthropic, Google, Hacker News) are checked every 15 minutes,
   and each new post is sent to Telegram straight away.
-- **Daily sites** (e.g. TechCrunch, The Verge, SEO blogs) are checked once a day. Their new
+- **Daily sites** (e.g. TechCrunch, The Verge, SEO blogs) are checked once a day, just before the digest. Their new
   posts are not sent one by one. They go into **one daily digest** at 11:00 India time
   (05:30 UTC): at most 3 posts per site and 10 in total, with posts matching your
   keywords first. The digest is also saved as `digests/YYYY-MM-DD.md` in the repo.
