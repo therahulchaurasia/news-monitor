@@ -69,8 +69,17 @@
   ]
  },
  "GitHub trending": {
-  "last_checked": 1797864778.260945,
+  "last_checked": 1797929645.5186238,
   "seen": [
+   "https://github.com/HKUDS/Vibe-Trading",
+   "https://github.com/NVIDIA/garak",
+   "https://github.com/scenario-labs/skills",
+   "https://github.com/affaan-m/ECC",
+   "https://github.com/HuskerMinion/techo5",
+   "https://github.com/anomalyco/rune",
+   "https://github.com/deepseek-ai/3FS",
+   "https://github.com/ZhuLinsen/daily_stock_analysis",
+   "https://github.com/MengTo/Skills",
    "https://github.com/google/GNM",
    "https://github.com/HiveForensics-AI/knolo-core",
    "https://github.com/Leonxlnx/cinetic",
@@ -240,7 +249,7 @@
   ]
  },
  "Google Search Central": {
-  "last_checked": 1797858518.6232848,
+  "last_checked": 1797929645.5186238,
   "seen": [
    "2026-12-09-Generative-AI-performance-data-and-platform-properties-in-the-Search-Console-API",
    "2026-12-01-How-to-be-heard-within-the-AI-search-conversation",
@@ -503,8 +512,10 @@
   ]
  },
  "Hugging Face Blog": {
-  "last_checked": 1797858518.6232848,
+  "last_checked": 1797929645.5186238,
   "seen": [
+   "https://huggingface.co/blog/LiquidAI/lfm3-dflash2",
+   "https://huggingface.co/blog/nvidia/from-prompt-to-action-agentic-control-of-microduck",
    "https://huggingface.co/blog/qwen4-harness-adapters",
    "https://huggingface.co/blog/nvidia/nemotron-transcribe-arabic-prompts",
    "https://huggingface.co/blog/allenai/molmo3-vllm",
@@ -1002,9 +1013,7 @@
    "https://huggingface.co/blog/improve_parquet_dedupe",
    "https://huggingface.co/blog/leaderboard-finbench",
    "https://huggingface.co/blog/chinese-ai-expansion",
-   "https://huggingface.co/blog/benczechmark",
-   "https://huggingface.co/blog/vertex-colored-to-textured-mesh",
-   "https://huggingface.co/blog/llama32"
+   "https://huggingface.co/blog/benczechmark"
   ]
  },
  "OpenAI": {
@@ -2604,8 +2613,39 @@
   ]
  },
  "Product Hunt": {
-  "last_checked": 1797864778.260945,
+  "last_checked": 1797929645.5186238,
   "seen": [
+   "tag:www.producthunt.com,2005:Post/1376100",
+   "tag:www.producthunt.com,2005:Post/1367133",
+   "tag:www.producthunt.com,2005:Post/1375382",
+   "tag:www.producthunt.com,2005:Post/1375417",
+   "tag:www.producthunt.com,2005:Post/1363459",
+   "tag:www.producthunt.com,2005:Post/1375252",
+   "tag:www.producthunt.com,2005:Post/1369684",
+   "tag:www.producthunt.com,2005:Post/1354824",
+   "tag:www.producthunt.com,2005:Post/1363015",
+   "tag:www.producthunt.com,2005:Post/1376158",
+   "tag:www.producthunt.com,2005:Post/1375891",
+   "tag:www.producthunt.com,2005:Post/1360361",
+   "tag:www.producthunt.com,2005:Post/1375017",
+   "tag:www.producthunt.com,2005:Post/1360673",
+   "tag:www.producthunt.com,2005:Post/1374917",
+   "tag:www.producthunt.com,2005:Post/1374681",
+   "tag:www.producthunt.com,2005:Post/1369939",
+   "tag:www.producthunt.com,2005:Post/1368526",
+   "tag:www.producthunt.com,2005:Post/1368118",
+   "tag:www.producthunt.com,2005:Post/1108974",
+   "tag:www.producthunt.com,2005:Post/1369050",
+   "tag:www.producthunt.com,2005:Post/1374482",
+   "tag:www.producthunt.com,2005:Post/1374189",
+   "tag:www.producthunt.com,2005:Post/1375804",
+   "tag:www.producthunt.com,2005:Post/1375483",
+   "tag:www.producthunt.com,2005:Post/1372260",
+   "tag:www.producthunt.com,2005:Post/1375701",
+   "tag:www.producthunt.com,2005:Post/1375102",
+   "tag:www.producthunt.com,2005:Post/1368425",
+   "tag:www.producthunt.com,2005:Post/1351325",
+   "tag:www.producthunt.com,2005:Post/1372108",
    "tag:www.producthunt.com,2005:Post/1363286",
    "tag:www.producthunt.com,2005:Post/1349448",
    "tag:www.producthunt.com,2005:Post/1373303",
@@ -2659,8 +2699,13 @@
   ]
  },
  "Search Engine Journal": {
-  "last_checked": 1797858518.6232848,
+  "last_checked": 1797929645.5186238,
   "seen": [
+   "https://www.searchenginejournal.com/traffic-drop-or-market-dip-google-analytics-ai-adds-trends-data/602564/",
+   "https://www.searchenginejournal.com/google-says-some-ai-overviews-can-reflect-the-webs-slant/602547/",
+   "https://www.searchenginejournal.com/your-direct-traffic-may-be-mostly-link-clicks-googles-mueller-says/602541/",
+   "https://www.searchenginejournal.com/wordpress-seo/site-launch-checklist/",
+   "https://www.searchenginejournal.com/smart-bidding-needs-clean-conversion-data-6-checks-before-you-switch/597982/",
    "https://www.searchenginejournal.com/20-seo-experts-offer-their-advice-for-2027/601797/",
    "https://www.searchenginejournal.com/google-cloud-markdown-llms-txt-ai-crawlers/602331/",
    "https://www.searchenginejournal.com/seo-pulse-two-core-updates-rank-check-wall-ga4-ai-report/602061/",
@@ -2743,8 +2788,12 @@
   ]
  },
  "Search Engine Land": {
-  "last_checked": 1797858518.6232848,
+  "last_checked": 1797929645.5186238,
   "seen": [
+   "CBMihgFBVV95cUxNUnkzRnlPb1J1SEpYWk96eUxEeFVZUXZET19lZG91VUxyQjBOYklUUmpVb3Roa3ZrZG91LXhkU1hsaDVJX3dqMFZlMGpPa3h0emx0TnZWV0k4YTZUWkdTN3RtWnQ5eUZNYmZjUWNxWWh4WmpnZVdyWWJOYy1hQ1FaMjVnN0h2QQ",
+   "CBMipAFBVV95cUxQd2N6ZzlCM0c1YzZqWjVqYVJhSlZxdUQ1NmdONTJTRGxXVlhlTV8zdzNqRk1CLWJMMmF6WkxoWXNINHRBX2lzMm93dDdRTmxuczdJTWFjOGdENDQxR21ITXBaVDdpTDVFUTZHeVh6RDVpYklxZXNOcXFFWmh1TnNGTjc1MnFjcDg3SzBURGV2dzRaZ2VESzBSeVBjamgxYWw3THpsYg",
+   "CBMib0FVX3lxTE9TSWR2NTA3cXdQcnk5bXNwQ0NfVWkzbFBLZWF1QnRmTGNfNEttNzA2SEF4cFdCbUZma2VlUmZuSTBMdjg1RDhmS1BBZjdvcV9FaUV2djQ5VVNKNUZXSGt4dUo0YUVhMmlSWS1la0pydw",
+   "CBMihgFBVV95cUxQS0tUUzdRQkt3SkVpeDFWRWxRd2hLOWlvVDNlM01RSHRtZmxqVnNZTlUxWkx2dDlUUnhmTzZZRGVtc2hYZXBzeUZRLTVPWTkweWxuZVA1Z1hNTHZpSk0wcE1JWFVIY01QZVQwRzB4WEJVUTROUlF2MWU4RHNiaGFhR0M3MWJ6dw",
    "CBMiW0FVX3lxTE80TGhRcDdmTjJ0UTVzM1lYZTNwdXg2QTF3T1Ryc24xc2k3ak5aVTFiZGtIb2pwQlZnbzQzZGcxbS03SUF3S0lfay1TWENycWpJWmJjaEQ4dUw3TFU",
    "CBMiXkFVX3lxTE9RNjZ0R0N6WThRd2NWaTdienE2aEMzUENQTmxNTWR2eUtYMm9weHl5bXdFZFV5QlQ0a3JCMnNERWhGTXhOMWpscDc3WFFwSTRtWlQwcFBiaWJQVU5jOXc",
    "CBMitgFBVV95cUxOVWg2MlBQQ0d3T3ZWQ0FMd0ZZVzFzbVB6eXNwWWtWTVBBZGlWTG55d0hKei1wNFd1cTVhTVNyeFJtUXlKdEd4cG92STZza3VYcjlITkhUc1MtcDd3S3BRSjZsXzNVRG9pVDRpdTNrNUt0OVBjS2xmaTJ1RWtGR3RHMk9YdzRUdTc3UEVVTDVGUEJwdEZVcjRlQ1plWGNhTlIwbUMtSjhQbWtHSnlJMGFFWTNFNzV5QQ",
@@ -2878,8 +2927,16 @@
   ]
  },
  "Search Engine Roundtable": {
-  "last_checked": 1797858518.6232848,
+  "last_checked": 1797929645.5186238,
   "seen": [
+   "https://www.seroundtable.com/openai-ad-policy-no-ads-sensitive-health-legal-or-financial-issues-42817.html",
+   "https://www.seroundtable.com/google-trends-now-in-ask-advisor-42814.html",
+   "https://www.seroundtable.com/google-santa-tracker-christmas-42812.html",
+   "https://www.seroundtable.com/recap-12-21-2026-42807.html",
+   "https://www.seroundtable.com/google-markdown-files-llms-txt-42805.html",
+   "https://www.seroundtable.com/google-racist-ai-overview-42806.html",
+   "https://www.seroundtable.com/google-ai-mode-previous-threads-42808.html",
+   "https://www.seroundtable.com/google-search-console-filters-out-spammy-404-pages-42795.html",
    "https://www.seroundtable.com/google-age-restricted-businesses-require-storefronts-42797.html",
    "https://www.seroundtable.com/commerce-audiences-policy-update-42800.html",
    "https://www.seroundtable.com/google-far-fewer-people-click-through-to-see-the-source-42804.html",
@@ -2970,8 +3027,11 @@
   ]
  },
  "Simon Willison": {
-  "last_checked": 1797858518.6232848,
+  "last_checked": 1797929645.5186238,
   "seen": [
+   "https://simonwillison.net/2026/Dec/21/artificial-analysis/",
+   "https://simonwillison.net/2026/Dec/21/claude-5-6/",
+   "https://simonwillison.net/2026/Dec/21/datasette-files/",
    "https://simonwillison.net/2026/Dec/20/datasette-lite-web-component/",
    "https://simonwillison.net/2026/Dec/19/datasette-io/",
    "https://simonwillison.net/2026/Dec/19/maciej-ceglowski/",
@@ -3049,8 +3109,19 @@
   ]
  },
  "TechCrunch AI": {
-  "last_checked": 1797858518.6232848,
+  "last_checked": 1797929645.5186238,
   "seen": [
+   "https://techcrunch.com/?p=3201977",
+   "https://techcrunch.com/?p=3202086",
+   "https://techcrunch.com/?p=3202041",
+   "https://techcrunch.com/?p=3201963",
+   "https://techcrunch.com/?p=3202001",
+   "https://techcrunch.com/?p=3201974",
+   "https://techcrunch.com/?p=3201973",
+   "https://techcrunch.com/?p=3201163",
+   "https://techcrunch.com/?p=3201927",
+   "https://techcrunch.com/?p=3201831",
+   "https://techcrunch.com/?p=3201834",
    "https://techcrunch.com/?p=3201732",
    "https://techcrunch.com/?p=3201818",
    "https://techcrunch.com/?p=3201807",
@@ -3163,8 +3234,12 @@
   ]
  },
  "The Verge AI": {
-  "last_checked": 1797858518.6232848,
+  "last_checked": 1797929645.5186238,
   "seen": [
+   "https://www.theverge.com/?p=1060680",
+   "https://www.theverge.com/?p=1060317",
+   "https://www.theverge.com/?p=1059554",
+   "https://www.theverge.com/?p=1060096",
    "https://www.theverge.com/?p=1056947",
    "https://www.theverge.com/?p=1060034",
    "https://www.theverge.com/?p=1059950",
