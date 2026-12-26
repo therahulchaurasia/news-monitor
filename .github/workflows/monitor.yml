@@ -10,7 +10,7 @@ on:
   workflow_dispatch: # "Run workflow" button for manual runs
     inputs:
       digest:
-        description: "Send the daily digest now"
+        description: "Send both daily digests (AI and SEO) now"
         type: boolean
         default: false
 
@@ -40,6 +40,7 @@ jobs:
         env:
           TELEGRAM_BOT_TOKEN: ${{ secrets.TELEGRAM_BOT_TOKEN }}
           TELEGRAM_CHAT_ID: ${{ secrets.TELEGRAM_CHAT_ID }}
+          TELEGRAM_CHAT_ID_SEO: ${{ secrets.TELEGRAM_CHAT_ID_SEO }}
           DIGEST: ${{ inputs.digest && '1' || '' }}
 
       - name: Save state

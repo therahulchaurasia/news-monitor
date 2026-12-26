@@ -4,12 +4,21 @@ Get new posts from AI, tech and SEO sites sent to your Telegram, with a short
 summary under each link. It runs for free on GitHub, so it keeps working when
 your computer is off. No AI is used, so it costs nothing to run.
 
-- **Fast sites** (e.g. OpenAI, Anthropic, Google, Hacker News) are checked every 15 minutes,
-  and each new post is sent to Telegram straight away.
-- **Daily sites** (e.g. TechCrunch, The Verge, SEO blogs) are checked once a day, just before the digest. Their new
-  posts are not sent one by one. They go into **one daily digest** at 11:00 India time
-  (05:30 UTC): at most 3 posts per site and 10 in total, with posts matching your
-  keywords first. The digest is also saved as `digests/YYYY-MM-DD.md` in the repo.
+- **Two Telegram chats:** an **AI** chat (AI and tech news) and an optional **SEO**
+  chat (SEO and AI-search news). Each site is assigned to one of them.
+- **Fast sites** (e.g. OpenAI, Anthropic, Google, Hacker News, Google's ranking-update
+  dashboard) send each new post straight away.
+- **Daily sites** (e.g. TechCrunch, Product Hunt, SEO blogs) don't send posts one by
+  one. Their posts go into **one digest per chat** at 11:00 India time (05:30 UTC),
+  with posts matching your keywords first. AI digest: up to 3 posts per site, 10 in
+  total. SEO digest: up to 5 per site, 15 in total. Digests are also saved as
+  `digests/YYYY-MM-DD-ai.md` and `digests/YYYY-MM-DD-seo.md` in the repo.
+- **Urgent SEO news** (titles with "core update", "spam update" or "ranking update")
+  skips the digest and is sent at once.
+- **Posting reminders:** "Pick today's post." at 12:00 and "Post ready? Queue it in
+  Buffer." at 18:00 India time, to the AI chat. Change or remove them under
+  `REMINDERS` near the top of `monitor.py`.
+- Every site is checked every 15 minutes.
 - The first check of a site only records what is already there, so you don't get flooded with old posts.
 
 **Time needed:** about 30 minutes. **Cost:** free. No credit card needed.
@@ -89,7 +98,7 @@ TELEGRAM_BOT_TOKEN=paste-your-token-here
 Run this in the `news-monitor` folder. It reads the token from `.env` and never
 prints it:
 ```
-python -c "import json,urllib.request;t=[l.split('=',1)[1].strip() for l in open('.env') if l.startswith('TELEGRAM_BOT_TOKEN=')][0];r=json.load(urllib.request.urlopen(f'https://api.telegram.org/bot{t}/getUpdates'));[print('chat id:',u['message']['chat']['id']) for u in r['result'] if 'message' in u]"
+python -c "import json,urllib.request;t=[l.split('=',1)[1].strip() for l in open('.env') if l.startswith('TELEGRAM_BOT_TOKEN=')][0];r=json.load(urllib.request.urlopen(f'https://api.telegram.org/bot{t}/getUpdates'));[print('chat id:',c['id'],c.get('type'),c.get('title','')) for u in r['result'] for k in ('message','channel_post','my_chat_member') if k in u for c in [u[k]['chat']]]"
 ```
 - You should see `chat id: 123456789`. Add it to `.env` as a second line:
   ```
@@ -110,6 +119,23 @@ grep '^TELEGRAM_CHAT_ID='   .env | cut -d= -f2- | tr -d '\r\n' | gh secret set T
 gh secret list
 ```
 `gh secret list` should show both names.
+
+### Optional: a separate SEO chat 🔐
+
+Without this, SEO posts go to your main chat marked **[SEO]**.
+
+1. In Telegram, create a **new channel** (☰ menu → **New Channel**). Name it e.g.
+   `SEO News`, make it **Private**. (A group works too.)
+2. Open the channel → its name at the top → **Administrators** → **Add Admin** →
+   search your bot's username → add it. It only needs **Post Messages**.
+3. Post any message in the channel, e.g. `hi`.
+4. Run the chat-ID command from Step 2 again. Look for the line with your channel's
+   name. Its id starts with `-100`.
+5. Add it to `.env` as `TELEGRAM_CHAT_ID_SEO=-100...`, then store it in GitHub:
+   ```
+   grep '^TELEGRAM_CHAT_ID_SEO=' .env | cut -d= -f2- | tr -d '\r\n' | gh secret set TELEGRAM_CHAT_ID_SEO
+   ```
+   The next check sends SEO posts to the new channel.
 
 ---
 
@@ -200,7 +226,8 @@ changes**). Each site looks like:
   - name: OpenAI                      # shown in the alert, must be unique
     url: https://openai.com/news/rss.xml
     type: feed                        # feed = RSS/Atom; page = normal web page
-    speed: fast                       # fast = every 15 min, instant alert; daily = into the digest
+    speed: fast                       # fast = instant alert; daily = into the digest
+    channel: ai                       # ai or seo; leave out for ai
 ```
 
 For a site with no RSS feed, use `type: page` and `match:` with the start of its
@@ -213,10 +240,11 @@ article links, e.g.:
     speed: fast
 ```
 
-**Digest keywords:** the `digest_keywords:` list at the top of `sources.yaml`
-decides which daily posts make the digest first. A post matches if its title or
-summary contains the word (not case-sensitive; `agent` also matches "agents").
-Keywords of 2 letters or fewer (like `PR`) only match as whole words.
+**Digest keywords:** the `digest_keywords:` lists at the top of `sources.yaml`
+(one under `ai:`, one under `seo:`) decide which daily posts make each digest
+first. A post matches if its title or summary contains the word (not
+case-sensitive; `agent` also matches "agents"). Keywords of 3 letters or fewer
+(like `PR`, `GPT`, `GEO`) only match as whole words.
 Posts not picked for the digest are dropped, not saved for the next day.
 
 **Changing the digest time:** edit `DIGEST_TIME_UTC` in `monitor.py` (UTC hours
@@ -236,12 +264,12 @@ https://news.google.com/rss/search?q=site:example.com+when:7d&hl=en-US&gl=US&cei
 ## Day-to-day
 
 - **Run a check now:** repo → **Actions** → **news monitor** → **Run workflow**.
-- **Send the digest now:** same button, tick **Send the daily digest now**. This
-  sends whatever is queued, even if today's digest already went out.
+- **Send the digests now:** same button, tick **Send both daily digests (AI and
+  SEO) now**. This sends whatever is queued, even if today's digests already went out.
 - **Too many alerts:** move busy sites from `fast` to `daily`, remove them, or
   raise the Hacker News bar (e.g. `points=500` → `points=800` in its URL).
-- **Digest too long or too short:** change `DIGEST_PER_SOURCE` and `DIGEST_TOTAL`
-  near the top of `monitor.py`.
+- **Digest too long or too short:** change `per_source` and `total` under
+  `CHANNELS` near the top of `monitor.py`.
 - **A site stopped working:** the run log shows `[error] SiteName: ...`. The other
   sites keep working.
 - **Alerts suddenly come only ~twice a day:** your cron-job.org token probably
@@ -265,7 +293,7 @@ https://news.google.com/rss/search?q=site:example.com+when:7d&hl=en-US&gl=US&cei
 - `.github/workflows/monitor.yml`: the GitHub job that runs `monitor.py` and saves
   `state.json` back to the repo.
 - `sources.yaml`: your site list and digest keywords.
-- `digests/`: one markdown file per day with that day's digest, handy for
+- `digests/`: one markdown file per chat per day with that day's digest, handy for
   reading the news in other tools (or another Claude session).
 - `.env`: your token and chat ID, **only on your computer**, never uploaded.
 

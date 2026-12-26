@@ -4,40 +4,65 @@
 # url:   the feed or page address
 # type:  feed  = RSS/Atom feed (best, most sites have one)
 #        page  = a normal web page; alerts when new links matching `match` appear
-# speed: fast  = checked every ~15 minutes, each new post sent to Telegram straight away
-#        daily = checked once a day, just before the digest (11:00 India time), and sent in it
-# match: (page only) the start of article links, e.g. /news/
+# speed:   fast  = each new post sent to Telegram straight away
+#          daily = new posts are held for that channel's daily digest
+# channel: ai or seo (leave it out for ai). Each channel has its own Telegram chat.
+# match:   (page only) the start of article links, e.g. /news/
 #
-# Daily digest: one Telegram message a day at 11:00 India time (05:30 UTC),
-# also saved as digests/YYYY-MM-DD.md. It picks at most 3 posts per site and
-# 10 in total: posts whose title or summary contains a word below come first,
-# then the newest. Posts not picked are dropped, not carried to the next day.
+# Every source is checked every ~15 minutes.
+#
+# Daily digests: one per channel at 11:00 India time (05:30 UTC), also saved as
+# digests/YYYY-MM-DD-ai.md and digests/YYYY-MM-DD-seo.md.
+#   AI:  at most 3 posts per site, 10 in total
+#   SEO: at most 5 posts per site, 15 in total
+# Posts whose title or summary contains one of that channel's keywords come
+# first, then the newest. Posts not picked are dropped, not carried over.
+# Keywords of 3 letters or fewer (PR, GPT, GEO) only match whole words.
+#
+# Urgent SEO: daily SEO posts with "core update", "spam update" or
+# "ranking update" in the title are sent at once instead of waiting.
 
 digest_keywords:
-  - core update
-  - AI Overviews
-  - AI Mode
-  - Search Console
-  - Claude
-  - Anthropic
-  - Gemini
-  - GPT
-  - OpenAI
-  - launch
-  - release
-  - agent
-  - design
-  - Figma
-  - drama
-  - outage
-  - leaked
-  - PR              # 2 letters or fewer: whole word only
-  - pull request
-  - banned
-  - lawsuit
-  - open source
-  - system card
-  - benchmark
+  ai:
+    - Claude
+    - Anthropic
+    - Gemini
+    - GPT
+    - ChatGPT
+    - OpenAI
+    - launch
+    - release
+    - agent
+    - design
+    - Figma
+    - drama
+    - outage
+    - leaked
+    - PR
+    - pull request
+    - banned
+    - lawsuit
+    - open source
+    - system card
+    - benchmark
+  seo:
+    - core update
+    - spam update
+    - AI Overviews
+    - AI Mode
+    - Search Console
+    - Google Business Profile
+    - local
+    - Bing
+    - Copilot
+    - citation
+    - AEO
+    - GEO
+    - schema
+    - structured data
+    - llms.txt
+    - ChatGPT search
+    - Perplexity
 
 sources:
   # ---- fast: official AI lab announcements ----
@@ -101,24 +126,41 @@ sources:
     type: feed
     speed: daily
 
-  # ---- daily: SEO / AEO ----
+  # ---- SEO / AEO (sent to the SEO chat) ----
+  # Google's official ranking-update and incident notices
+  - name: Google Search Status
+    channel: seo
+    url: https://status.search.google.com/en/feed.atom
+    type: feed
+    speed: fast
+
+  - name: Bing Webmaster Blog
+    channel: seo
+    url: https://blogs.bing.com/webmaster/feed
+    type: feed
+    speed: daily
+
   - name: Google Search Central
+    channel: seo
     url: https://developers.google.com/search/blog/feed.xml
     type: feed
     speed: daily
 
   # their own feed blocks scripts, so this reads it via Google News (runs a few hours behind)
   - name: Search Engine Land
+    channel: seo
     url: https://news.google.com/rss/search?q=site:searchengineland.com+when:7d&hl=en-US&gl=US&ceid=US:en
     type: feed
     speed: daily
 
   - name: Search Engine Roundtable
+    channel: seo
     url: https://www.seroundtable.com/index.xml
     type: feed
     speed: daily
 
   - name: Search Engine Journal
+    channel: seo
     url: https://www.searchenginejournal.com/feed/
     type: feed
     speed: daily
