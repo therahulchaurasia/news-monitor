@@ -3408,6 +3408,7 @@
  },
  "TechCrunch AI": {
   "seen": [
+   "https://techcrunch.com/?p=3203707",
    "https://techcrunch.com/?p=3203703",
    "https://techcrunch.com/?p=3203654",
    "https://techcrunch.com/?p=3203542",
@@ -3783,6 +3784,14 @@
     "published": 1798309512,
     "source": "TechCrunch AI",
     "title": "Study finds AI chatbots abandon safe medical advice when users push back"
+   },
+   {
+    "found_at": 1798320672.4921799,
+    "gist": "vEen before a $6.3 billion hack prompted Binance to pause withdrawals for several days this fall, North Korean hackers had reportedly compromised the computers of at least five workers at the crypto exchange.",
+    "link": "https://techcrunch.com/2026/12/26/north-korean-crypto-hacks-are-reportedly-powered-by-ai-and-social-engineering/",
+    "published": 1798320632,
+    "source": "TechCrunch AI",
+    "title": "North Korean crypto hacks are reportedly powered by AI and social engineering"
    }
   ],
   "seo": []
