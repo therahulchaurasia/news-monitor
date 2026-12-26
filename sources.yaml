@@ -8,6 +8,7 @@
 #          daily = new posts are held for that channel's daily digest
 # channel: ai or seo (leave it out for ai). Each channel has its own Telegram chat.
 # match:   (page only) the start of article links, e.g. /news/
+# pattern: (page only) instead of match, a regex the link's path must fit
 #
 # Every source is checked every ~15 minutes.
 #
@@ -71,10 +72,12 @@ sources:
     type: feed
     speed: fast
 
+  # model launches live at the top level (/claude-opus-5-6-and-sonnet-5-6),
+  # other posts under /news/ and /features/
   - name: Anthropic
     url: https://www.anthropic.com/news
     type: page
-    match: /news/
+    pattern: ^/(news/|features/)?[a-z0-9-]+/?$
     speed: fast
 
   - name: Google DeepMind
@@ -84,6 +87,12 @@ sources:
 
   - name: Google AI
     url: https://blog.google/technology/ai/rss/
+    type: feed
+    speed: fast
+
+  # Gemini launches often skip the Google AI feed
+  - name: Google Gemini
+    url: https://blog.google/products/gemini/rss/
     type: feed
     speed: fast
 

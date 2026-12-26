@@ -128,14 +128,26 @@ def make_gist(summary, title):
 _site_defaults = {}
 
 
-def page_description(url):
+def page_meta(url):
+    """The headline and short description a page gives to search engines and social sites."""
     body = fetch(url).decode("utf-8", "replace")
+    found = {}
     for tag in re.findall(r"<meta\b[^>]*>", body, re.I):
-        if re.search(r'(?:name|property)\s*=\s*"(?:og:)?description"', tag, re.I):
-            content = re.search(r'content\s*=\s*"([^"]*)"', tag, re.I)
-            if content:
-                return " ".join(html.unescape(content.group(1)).split())
-    return ""
+        kind = re.search(r'(?:name|property)\s*=\s*"(?:og:)?(description|title)"', tag, re.I)
+        content = re.search(r'content\s*=\s*"([^"]*)"', tag, re.I)
+        if kind and content:
+            found.setdefault(kind.group(1).lower(), " ".join(html.unescape(content.group(1)).split()))
+    if "title" not in found:
+        title = re.search(r"<title[^>]*>([^<]*)</title>", body, re.I)
+        if title:
+            found["title"] = " ".join(html.unescape(title.group(1)).split())
+    # drop a trailing site name: "Introducing X \ Anthropic", "X | Site"
+    found["title"] = re.sub(r"\s+[|\\–—]\s+[^|\\–—]{2,40}$", "", found.get("title", ""))
+    return found.get("title", ""), found.get("description", "")
+
+
+def page_description(url):
+    return page_meta(url)[1]
 
 
 def gist_from_page(url):
@@ -174,13 +186,22 @@ def items_from_feed(source):
 
 
 def items_from_page(source):
+    """Article links on a normal web page. `pattern` (a regex on the link's path)
+    or `match` (the start of the path) decides which links count as articles."""
     body = fetch(source["url"]).decode("utf-8", "replace")
     prefix = source.get("match", "/")
+    pattern = re.compile(source["pattern"]) if source.get("pattern") else None
     items, seen = [], set()
     for href in re.findall(r'href="([^"#?]+)"', body):
         absolute = urllib.parse.urljoin(source["url"], href)
-        path = urllib.parse.urlparse(absolute).path
-        if not path.startswith(prefix) or path.rstrip("/") == prefix.rstrip("/"):
+        parts = urllib.parse.urlparse(absolute)
+        path = parts.path
+        if parts.netloc != urllib.parse.urlparse(source["url"]).netloc:
+            continue
+        if pattern:
+            if not pattern.search(path):
+                continue
+        elif not path.startswith(prefix) or path.rstrip("/") == prefix.rstrip("/"):
             continue
         if absolute in seen:
             continue
@@ -189,7 +210,8 @@ def items_from_page(source):
         title = slug.replace("-", " ").capitalize()
         items.append({"id": absolute, "title": title, "link": absolute})
     if not items:
-        raise ValueError(f"no links matching {prefix!r} found, page layout may have changed")
+        rule = source.get("pattern") or prefix
+        raise ValueError(f"no links matching {rule!r} found, page layout may have changed")
     return items
 
 
@@ -443,6 +465,14 @@ def main():
             continue
 
         for item in new_items:
+            # page sources only know the link, so read the article for its headline too
+            if source.get("type") == "page" and item["link"]:
+                try:
+                    title, _ = page_meta(item["link"])
+                    if title:
+                        item["title"] = title
+                except Exception as exc:
+                    print(f"[gist] {name}: could not read {item['link']}: {exc}", file=sys.stderr)
             # Google News links only redirect, so their pages have nothing to read
             if not item.get("gist") and item["link"] and "news.google.com" not in item["link"]:
                 try:

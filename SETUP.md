@@ -239,6 +239,9 @@ article links, e.g.:
     match: /news/
     speed: fast
 ```
+If a site's articles live under several paths, use `pattern:` (a regex on the
+link's path) instead of `match:`, e.g. `pattern: ^/(news/|features/)?[a-z0-9-]+/?$`.
+For `page` sites the alert uses the article's own headline.
 
 **Digest keywords:** the `digest_keywords:` lists at the top of `sources.yaml`
 (one under `ai:`, one under `seo:`) decide which daily posts make each digest
