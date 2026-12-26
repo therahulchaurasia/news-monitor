@@ -68,9 +68,29 @@
    "https://status.claude.com/incidents/9ftx658xtd5z"
   ]
  },
- "GitHub trending": {
-  "last_checked": 1798263072.5434442,
+ "Bing Webmaster Blog": {
   "seen": [
+   "urn:bingblogs:post:3475",
+   "urn:bingblogs:post:3452",
+   "urn:bingblogs:post:3451",
+   "urn:bingblogs:post:3450",
+   "urn:bingblogs:post:3449",
+   "urn:bingblogs:post:3445",
+   "urn:bingblogs:post:3444",
+   "urn:bingblogs:post:3440",
+   "urn:bingblogs:post:3439",
+   "urn:bingblogs:post:3435"
+  ]
+ },
+ "GitHub trending": {
+  "seen": [
+   "https://github.com/ccch1mneyyy/dsh-Go",
+   "https://github.com/mlflow/mlflow",
+   "https://github.com/Gamer92000/echo-dot-assist",
+   "https://github.com/ccch1mneyyy/dsh-TUI",
+   "https://github.com/armanlife/arman-vpn-client",
+   "https://github.com/thesysdev/openui",
+   "https://github.com/0x0funky/agent-sprite-forge",
    "https://github.com/google-gemini/demolab",
    "https://github.com/stablyai/orca",
    "https://github.com/kalil0321/reverse-api-engineer",
@@ -282,6 +302,11 @@
    "2026-10-06-New-learning-paths:-curated-YouTube-playlists-for-Search-fundamentals-and-Technical-SEO",
    "2026-09-24-Announcing-web-multimodal-Search-performance-reporting-in-Search-Console",
    "2026-09-16-Search-Central-Live-Deep-Dive-Europe-2026:-Meet-the-community-speakers"
+  ]
+ },
+ "Google Search Status": {
+  "seen": [
+   "tag:status.search.google.com,2026:feed:AXrqxXXdtSjj3672ux7X.S1iBgavSZebL6YX8KdwE"
   ]
  },
  "Hacker News (500+ points)": {
@@ -2683,8 +2708,16 @@
   ]
  },
  "Product Hunt": {
-  "last_checked": 1798263072.5434442,
   "seen": [
+   "tag:www.producthunt.com,2005:Post/1363725",
+   "tag:www.producthunt.com,2005:Post/1382296",
+   "tag:www.producthunt.com,2005:Post/1293188",
+   "tag:www.producthunt.com,2005:Post/1382806",
+   "tag:www.producthunt.com,2005:Post/1379473",
+   "tag:www.producthunt.com,2005:Post/1377989",
+   "tag:www.producthunt.com,2005:Post/1375472",
+   "tag:www.producthunt.com,2005:Post/1381680",
+   "tag:www.producthunt.com,2005:Post/1379261",
    "tag:www.producthunt.com,2005:Post/1381025",
    "tag:www.producthunt.com,2005:Post/1380796",
    "tag:www.producthunt.com,2005:Post/1368903",
@@ -3564,7 +3597,140 @@
    "https://www.theverge.com/?p=1051811"
   ]
  },
- "_digest_last_sent": "2026-12-26",
- "_digest_pending": [],
+ "_digest_last_sent_ai": "2026-12-26",
+ "_digest_last_sent_seo": "2026-12-26",
+ "_digest_pending": {
+  "ai": [
+   {
+    "found_at": 1798285432.0976896,
+    "gist": "Design, spec and hand off to code without leaving ChatGPT",
+    "link": "https://www.producthunt.com/products/figma",
+    "published": 1797357340,
+    "source": "Product Hunt",
+    "title": "Figma for ChatGPT"
+   },
+   {
+    "found_at": 1798285432.0976896,
+    "gist": "Make a 60-second video with voice and music in one chat",
+    "link": "https://www.producthunt.com/products/google-flow",
+    "published": 1798202399,
+    "source": "Product Hunt",
+    "title": "Google Flow Agent"
+   },
+   {
+    "found_at": 1798285432.0976896,
+    "gist": "the agentic IDE that gets better every time you use it",
+    "link": "https://www.producthunt.com/products/thinkrail",
+    "published": 1793010499,
+    "source": "Product Hunt",
+    "title": "ThinkRail"
+   },
+   {
+    "found_at": 1798285432.0976896,
+    "gist": "Give AI coding agents the power of Google Stitch",
+    "link": "https://www.producthunt.com/products/stitch-by-google",
+    "published": 1798228132,
+    "source": "Product Hunt",
+    "title": "Google Stitch Skills"
+   },
+   {
+    "found_at": 1798285432.0976896,
+    "gist": "Race against drivers trained by leading AI models",
+    "link": "https://www.producthunt.com/products/vercel",
+    "published": 1798054932,
+    "source": "Product Hunt",
+    "title": "Vercel Racing Club"
+   },
+   {
+    "found_at": 1798285432.0976896,
+    "gist": "One open-source memory for Claude, ChatGPT and Cursor",
+    "link": "https://www.producthunt.com/products/second-brain-cloudflare",
+    "published": 1797999972,
+    "source": "Product Hunt",
+    "title": "Second Brain for AI 4.2"
+   },
+   {
+    "found_at": 1798285432.0976896,
+    "gist": "OpenAI's security model for exploits, patches and binaries",
+    "link": "https://www.producthunt.com/products/openai",
+    "published": 1797886269,
+    "source": "Product Hunt",
+    "title": "GPT-6.2 Cyber"
+   },
+   {
+    "found_at": 1798285432.0976896,
+    "gist": "Open-source 3D CAD for you and your coding agent",
+    "link": "https://www.producthunt.com/products/solidcraft",
+    "published": 1798172319,
+    "source": "Product Hunt",
+    "title": "SolidCraft"
+   },
+   {
+    "found_at": 1798285432.0976896,
+    "gist": "Free Open Source observability for you and your agents",
+    "link": "https://www.producthunt.com/products/polylane",
+    "published": 1798044635,
+    "source": "Product Hunt",
+    "title": "Loglane"
+   },
+   {
+    "found_at": 1798285432.0976896,
+    "gist": "dsh-go \u2014 DeepSeek Harness Claude Code Codex Antigravity\u7b49Agent\u88c5\u8fdb\u53e3\u888b\uff1a\u624b\u673a\u672c\u673a\u8fd0\u884c\uff0c\u4e5f\u80fd\u9065\u63a7\u4f60\u7684\u7535\u8111\u3002 https://go.chimneys.ai English \u00b7 \u7b80\u4f53\u4e2d\u6587 \u00b7 \u65e5\u672c\u8a9e \u00b7 \u0420\u0443\u0441\u0441\u043a\u0438\u0439 \u00b7 \ud55c\uad6d\uc5b4 \u00b7 Espa\u00f1ol A community client for DeepSeek Harness and other coding agents\u2026",
+    "link": "https://github.com/ccch1mneyyy/dsh-Go",
+    "published": null,
+    "source": "GitHub trending",
+    "title": "ccch1mneyyy/dsh-Go"
+   },
+   {
+    "found_at": 1798285432.0976896,
+    "gist": "The open source AI engineering platform for agents, LLMs, and ML models. MLflow enables teams of all sizes to debug, evaluate, monitor, and optimize production-quality AI applications while controlling costs and\u2026",
+    "link": "https://github.com/mlflow/mlflow",
+    "published": null,
+    "source": "GitHub trending",
+    "title": "mlflow/mlflow"
+   },
+   {
+    "found_at": 1798285432.0976896,
+    "gist": "Turn Amazon Echos (Echo Dot 3, Echo Dot 2, Echo 2) into local Home Assistant voice satellites. Keeps Amazon's mic processing and wake word engine, replaces Alexa with a small C daemon speaking ESPHome or Wyoming\u2026",
+    "link": "https://github.com/Gamer92000/echo-dot-assist",
+    "published": null,
+    "source": "GitHub trending",
+    "title": "Gamer92000/echo-dot-assist"
+   },
+   {
+    "found_at": 1798285432.0976896,
+    "gist": "DSH's officially top-recommended TUI plugin \u2014 high performance, low overhead, cute pixel whale, smooth mouse interaction. One-command install via npm. / DSH \u5b98\u65b9\u9996\u63a8\u7684 TUI \u63d2\u4ef6\uff0c\u9ad8\u6027\u80fd\u4f4e\u5360\u7528\uff0c\u53ef\u7231\u50cf\u7d20\u9cb8\u9c7c\uff0c\u6d41\u7545\u9f20\u6807\u4ea4\u4e92\uff0cnpm \u4e00\u952e\u5b89\u88c5\u2026",
+    "link": "https://github.com/ccch1mneyyy/dsh-TUI",
+    "published": null,
+    "source": "GitHub trending",
+    "title": "ccch1mneyyy/dsh-TUI"
+   },
+   {
+    "found_at": 1798285432.0976896,
+    "gist": "Unofficial Firefox VPN client for Android, Windows, macOS, and Linux. Works with your Mozilla account. https://t.me/ArmanVPNClient \ud83c\uddfa\ud83c\uddf8 English / \ud83c\udde8\ud83c\uddf3 \u7b80\u4f53\u4e2d\u6587 / \ud83c\uddf7\ud83c\uddfa \u0420\u0443\u0441\u0441\u043a\u0438\u0439 / \ud83c\uddee\ud83c\uddf7 \u0641\u0627\u0631\u0633\u06cc Arman VPN Unofficial project. Arman VPN is\u2026",
+    "link": "https://github.com/armanlife/arman-vpn-client",
+    "published": null,
+    "source": "GitHub trending",
+    "title": "armanlife/arman-vpn-client"
+   },
+   {
+    "found_at": 1798285432.0976896,
+    "gist": "The Open Standard for Generative UI https://www.openui.com OpenUI - The Open Standard for Generative UI OpenUI is a full-stack, framework-agnostic Generative UI framework built around a compact, streaming-first\u2026",
+    "link": "https://github.com/thesysdev/openui",
+    "published": null,
+    "source": "GitHub trending",
+    "title": "thesysdev/openui"
+   },
+   {
+    "found_at": 1798285432.0976896,
+    "gist": "Agent skills that turn a request into 2D game art: characters, moves, maps, and now whole games you can play in the browser. Agent Sprite Forge Languages: English | \u7e41\u9ad4\u4e2d\u6587 | \u7b80\u4f53\u4e2d\u6587 | \u65e5\u672c\u8a9e | \ud55c\uad6d\uc5b4 Agent skills that turn a\u2026",
+    "link": "https://github.com/0x0funky/agent-sprite-forge",
+    "published": null,
+    "source": "GitHub trending",
+    "title": "0x0funky/agent-sprite-forge"
+   }
+  ],
+  "seo": []
+ },
  "_reminder_noon": "2026-12-26"
 }
