@@ -346,6 +346,7 @@
  },
  "Hacker News (500+ points)": {
   "seen": [
+   "https://news.ycombinator.com/item?id=51061881",
    "https://news.ycombinator.com/item?id=51053147",
    "https://news.ycombinator.com/item?id=51054158",
    "https://news.ycombinator.com/item?id=51050196",
@@ -3405,8 +3406,8 @@
   ]
  },
  "TechCrunch AI": {
-  "last_checked": 1798263072.5434442,
   "seen": [
+   "https://techcrunch.com/?p=3203703",
    "https://techcrunch.com/?p=3203654",
    "https://techcrunch.com/?p=3203542",
    "https://techcrunch.com/?p=3203041",
@@ -3773,6 +3774,14 @@
     "published": 1798189047,
     "source": "Simon Willison",
     "title": "datasette-sparklines 0.1"
+   },
+   {
+    "found_at": 1798309875.6235335,
+    "gist": "While AI chatbots can offer solid medical advice when first asked, they will often abandon that advice in the face of user resistance, according to a new study.",
+    "link": "https://techcrunch.com/2026/12/26/study-finds-ai-chatbots-abandon-safe-medical-advice-when-users-push-back/",
+    "published": 1798309512,
+    "source": "TechCrunch AI",
+    "title": "Study finds AI chatbots abandon safe medical advice when users push back"
    }
   ],
   "seo": []
