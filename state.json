@@ -69,8 +69,19 @@
   ]
  },
  "GitHub trending": {
-  "last_checked": 1798176674.218541,
+  "last_checked": 1798263072.5434442,
   "seen": [
+   "https://github.com/google-gemini/demolab",
+   "https://github.com/stablyai/orca",
+   "https://github.com/kalil0321/reverse-api-engineer",
+   "https://github.com/f/prompts.chat",
+   "https://github.com/BerriAI/litellm",
+   "https://github.com/anthropics/skills",
+   "https://github.com/pingdotgg/t3code",
+   "https://github.com/anthropics/sandbox-runtime",
+   "https://github.com/pydantic/monty",
+   "https://github.com/Thysrael/Horizon",
+   "https://github.com/x119/OpenIHU",
    "https://github.com/NVIDIA/NOCA",
    "https://github.com/google/skills",
    "https://github.com/alibaba/open-code-review",
@@ -259,7 +270,7 @@
   ]
  },
  "Google Search Central": {
-  "last_checked": 1798176674.218541,
+  "last_checked": 1798263072.5434442,
   "seen": [
    "2026-12-09-Generative-AI-performance-data-and-platform-properties-in-the-Search-Console-API",
    "2026-12-01-How-to-be-heard-within-the-AI-search-conversation",
@@ -566,7 +577,7 @@
   ]
  },
  "Hugging Face Blog": {
-  "last_checked": 1798176674.218541,
+  "last_checked": 1798263072.5434442,
   "seen": [
    "https://huggingface.co/blog/LiquidAI/lfm3-dflash2",
    "https://huggingface.co/blog/nvidia/from-prompt-to-action-agentic-control-of-microduck",
@@ -2672,8 +2683,23 @@
   ]
  },
  "Product Hunt": {
-  "last_checked": 1798176674.218541,
+  "last_checked": 1798263072.5434442,
   "seen": [
+   "tag:www.producthunt.com,2005:Post/1381025",
+   "tag:www.producthunt.com,2005:Post/1380796",
+   "tag:www.producthunt.com,2005:Post/1368903",
+   "tag:www.producthunt.com,2005:Post/1361145",
+   "tag:www.producthunt.com,2005:Post/1363400",
+   "tag:www.producthunt.com,2005:Post/1365815",
+   "tag:www.producthunt.com,2005:Post/1349498",
+   "tag:www.producthunt.com,2005:Post/1374987",
+   "tag:www.producthunt.com,2005:Post/1381071",
+   "tag:www.producthunt.com,2005:Post/1381362",
+   "tag:www.producthunt.com,2005:Post/1380511",
+   "tag:www.producthunt.com,2005:Post/1381637",
+   "tag:www.producthunt.com,2005:Post/1381076",
+   "tag:www.producthunt.com,2005:Post/1360262",
+   "tag:www.producthunt.com,2005:Post/1378677",
    "tag:www.producthunt.com,2005:Post/1379387",
    "tag:www.producthunt.com,2005:Post/1379516",
    "tag:www.producthunt.com,2005:Post/1379819",
@@ -2813,8 +2839,9 @@
   ]
  },
  "Search Engine Journal": {
-  "last_checked": 1798176674.218541,
+  "last_checked": 1798263072.5434442,
   "seen": [
+   "https://www.searchenginejournal.com/google-christmas-wish-list-2026/602044/",
    "https://www.searchenginejournal.com/openai-explains-how-chatgpt-search-ranks-web-results/603007/",
    "https://www.searchenginejournal.com/asked-about-backlinks-googles-mueller-points-to-page-value-tools/603001/",
    "https://www.searchenginejournal.com/google-research-uses-tuples-to-evaluate-sources-in-ai-answers/602992/",
@@ -2926,7 +2953,7 @@
   ]
  },
  "Search Engine Land": {
-  "last_checked": 1798176674.218541,
+  "last_checked": 1798263072.5434442,
   "seen": [
    "CBMikgFBVV95cUxNNUY4dHVyZ184Z0RZODViUFYxbnBqVFAxcVBPNHVsR3ZGQjd5UjliOV9wdmlvLUhpU1VkdUJlNnNOb3p5U0RTdlVlUmF3VW5yQ21Mbi16UjA1VkR0UjdUN2RibkluTmxPRExzQUdubklfWC10NVNhelo1bUJDYnpnQm5hWWxQWEF2Z3VpcXhPWE04dw",
    "CBMijwFBVV95cUxOREVwQnp6VWhVd0dsN3pEejgwMkFuS0hGM1k4RVIwdGZoZGxCMkFramkzT2R1NE9Mak9YODhLbzNyLU1sSzBhek5rNWVYQjhiaGhxb1BkRllRQllkNDV4UldaZWZzeEIxWTJEeUdnT3pUWDZZUVNnZ3hDYzZ3N05XOWV3dTByVDgxWUdTT0FHcw",
@@ -3082,8 +3109,15 @@
   ]
  },
  "Search Engine Roundtable": {
-  "last_checked": 1798176674.218541,
+  "last_checked": 1798263072.5434442,
   "seen": [
+   "https://www.seroundtable.com/recap-12-25-2026-42858.html",
+   "https://www.seroundtable.com/video-12-25-2026-42849.html",
+   "https://www.seroundtable.com/google-john-mueller-working-on-christmas-42855.html",
+   "https://www.seroundtable.com/google-discover-feed-selling-survery-41387.html",
+   "https://www.seroundtable.com/bing-dotted-underlines-search-snippets-41635.html",
+   "https://www.seroundtable.com/bing-continue-exploring-42212.html",
+   "https://www.seroundtable.com/bing-testing-underlined-search-descriptions-41579.html",
    "https://www.seroundtable.com/google-search-console-mcp-going-away-42854.html",
    "https://www.seroundtable.com/recap-12-24-2026-42846.html",
    "https://www.seroundtable.com/openai-chatgpt-search-ranks-web-results-42844.html",
@@ -3208,8 +3242,11 @@
   ]
  },
  "Simon Willison": {
-  "last_checked": 1798176674.218541,
+  "last_checked": 1798263072.5434442,
   "seen": [
+   "https://simonwillison.net/2026/Dec/26/sholto-douglas/",
+   "https://simonwillison.net/2026/Dec/25/pelican-brass-band/",
+   "https://simonwillison.net/2026/Dec/25/building-datasette-plugins/",
    "https://simonwillison.net/2026/Dec/24/dbshare-town/",
    "https://simonwillison.net/2026/Dec/23/datasette-edit/",
    "https://simonwillison.net/2026/Dec/23/boris-cherny/",
@@ -3298,8 +3335,9 @@
   ]
  },
  "TechCrunch AI": {
-  "last_checked": 1798176674.218541,
+  "last_checked": 1798263072.5434442,
   "seen": [
+   "https://techcrunch.com/?p=3203654",
    "https://techcrunch.com/?p=3203542",
    "https://techcrunch.com/?p=3203041",
    "https://techcrunch.com/?p=3203144",
@@ -3436,8 +3474,9 @@
   ]
  },
  "The Verge AI": {
-  "last_checked": 1798176674.218541,
+  "last_checked": 1798263072.5434442,
   "seen": [
+   "https://www.theverge.com/?p=1057707",
    "https://www.theverge.com/?p=1062692",
    "https://www.theverge.com/?p=1062683",
    "https://www.theverge.com/?p=1058124",
@@ -3525,6 +3564,6 @@
    "https://www.theverge.com/?p=1051811"
   ]
  },
- "_digest_last_sent": "2026-12-25",
+ "_digest_last_sent": "2026-12-26",
  "_digest_pending": []
 }
