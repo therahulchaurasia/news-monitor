@@ -3311,8 +3311,8 @@
   ]
  },
  "Simon Willison": {
-  "last_checked": 1798263072.5434442,
   "seen": [
+   "https://simonwillison.net/2026/Dec/25/datasette-sparklines/",
    "https://simonwillison.net/2026/Dec/26/sholto-douglas/",
    "https://simonwillison.net/2026/Dec/25/pelican-brass-band/",
    "https://simonwillison.net/2026/Dec/25/building-datasette-plugins/",
@@ -3764,6 +3764,14 @@
     "published": null,
     "source": "GitHub trending",
     "title": "0x0funky/agent-sprite-forge"
+   },
+   {
+    "found_at": 1798291877.4627879,
+    "gist": "Release: datasette-sparklines 0.1 The plugin I built while recording this video . Tags: datasette",
+    "link": "https://simonwillison.net/2026/Dec/25/datasette-sparklines/",
+    "published": 1798189047,
+    "source": "Simon Willison",
+    "title": "datasette-sparklines 0.1"
    }
   ],
   "seo": []
