@@ -2757,6 +2757,17 @@
  },
  "Product Hunt": {
   "seen": [
+   "tag:www.producthunt.com,2005:Post/1363354",
+   "tag:www.producthunt.com,2005:Post/1384887",
+   "tag:www.producthunt.com,2005:Post/1384790",
+   "tag:www.producthunt.com,2005:Post/1383496",
+   "tag:www.producthunt.com,2005:Post/1383461",
+   "tag:www.producthunt.com,2005:Post/1384126",
+   "tag:www.producthunt.com,2005:Post/1380003",
+   "tag:www.producthunt.com,2005:Post/1383495",
+   "tag:www.producthunt.com,2005:Post/1383478",
+   "tag:www.producthunt.com,2005:Post/1384281",
+   "tag:www.producthunt.com,2005:Post/1384116",
    "tag:www.producthunt.com,2005:Post/1343153",
    "tag:www.producthunt.com,2005:Post/1363725",
    "tag:www.producthunt.com,2005:Post/1382296",
@@ -3722,6 +3733,94 @@
     "published": 1796378739,
     "source": "Product Hunt",
     "title": "Product Hunt Wrapped 2026"
+   },
+   {
+    "found_at": 1798359354.0310178,
+    "gist": "Canva's rebuilt AI studio for image, video and audio",
+    "link": "https://www.producthunt.com/products/canva",
+    "published": 1797345636,
+    "source": "Product Hunt",
+    "title": "Canva Dream Lab"
+   },
+   {
+    "found_at": 1798359354.0310178,
+    "gist": "Walk into Hacker News and hear the comments out loud",
+    "link": "https://www.producthunt.com/products/tower-of-hn",
+    "published": 1798351025,
+    "source": "Product Hunt",
+    "title": "Tower of HN"
+   },
+   {
+    "found_at": 1798359354.0310178,
+    "gist": "A 26 MB headless browser written from scratch in Blood",
+    "link": "https://www.producthunt.com/products/blood-browser",
+    "published": 1798344814,
+    "source": "Product Hunt",
+    "title": "Blood Browser"
+   },
+   {
+    "found_at": 1798359354.0310178,
+    "gist": "",
+    "link": "https://www.producthunt.com/products/reverse-api-engineer",
+    "published": 1798274519,
+    "source": "Product Hunt",
+    "title": "Reverse API Engineer"
+   },
+   {
+    "found_at": 1798359354.0310178,
+    "gist": "Create realistic AI voices from a simple text description",
+    "link": "https://www.producthunt.com/products/elevenlabs-academy",
+    "published": 1798273062,
+    "source": "Product Hunt",
+    "title": "ElevenLabs Voice Design v4"
+   },
+   {
+    "found_at": 1798359354.0310178,
+    "gist": "Everyday things, cut in half. A new chart every day.",
+    "link": "https://www.producthunt.com/products/whatthefuck-in",
+    "published": 1798303588,
+    "source": "Product Hunt",
+    "title": "whatthefuck.in"
+   },
+   {
+    "found_at": 1798359354.0310178,
+    "gist": "Tencent's cost-efficient 220B model, 1M context, with vision",
+    "link": "https://www.producthunt.com/products/hunyuan-a13b",
+    "published": 1798089421,
+    "source": "Product Hunt",
+    "title": "Hy4.1-flash"
+   },
+   {
+    "found_at": 1798359354.0310178,
+    "gist": "Run all your coding agents from one open source app",
+    "link": "https://www.producthunt.com/products/t3-code",
+    "published": 1798274515,
+    "source": "Product Hunt",
+    "title": "T3 Code v0.1.18"
+   },
+   {
+    "found_at": 1798359354.0310178,
+    "gist": "Watch a small robot learn to walk, live in your browser",
+    "link": "https://www.producthunt.com/products/kineforge-walker",
+    "published": 1798274021,
+    "source": "Product Hunt",
+    "title": "KineForge Walker"
+   },
+   {
+    "found_at": 1798359354.0310178,
+    "gist": "",
+    "link": "https://www.producthunt.com/products/learning-loop-lab",
+    "published": 1798309731,
+    "source": "Product Hunt",
+    "title": "Learning Loop Lab"
+   },
+   {
+    "found_at": 1798359354.0310178,
+    "gist": "",
+    "link": "https://www.producthunt.com/products/traversal-remote-desktop",
+    "published": 1798303143,
+    "source": "Product Hunt",
+    "title": "Traversal: Remote Desktop"
    }
   ],
   "seo": []
