@@ -3550,8 +3550,8 @@
   ]
  },
  "Search Engine Roundtable": {
-  "last_checked": 1798263072.5434442,
   "seen": [
+   "https://www.seroundtable.com/reports-google-business-profile-suspensions-42863.html",
    "https://www.seroundtable.com/recap-12-25-2026-42858.html",
    "https://www.seroundtable.com/video-12-25-2026-42849.html",
    "https://www.seroundtable.com/google-john-mueller-working-on-christmas-42855.html",
@@ -4248,7 +4248,16 @@
     "title": "Asia-Pacific ends 2026 on high cyber alert"
    }
   ],
-  "seo": []
+  "seo": [
+   {
+    "found_at": 1798399871.3788328,
+    "gist": "I am hearing reports of a large spike in the number of businesses receiving suspension notices for their Google Business Profiles. This seems to have started around December 23rd and continued through the Christmas\u2026",
+    "link": "https://www.seroundtable.com/reports-google-business-profile-suspensions-42863.html",
+    "published": 1798395840,
+    "source": "Search Engine Roundtable",
+    "title": "Reports Of Spike In Google Business Profile Suspensions Over Christmas"
+   }
+  ]
  },
  "_reminder_noon": "2026-12-27",
  "_reminder_six": "2026-12-27"
