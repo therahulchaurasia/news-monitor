@@ -3781,6 +3781,7 @@
  },
  "TechCrunch AI": {
   "seen": [
+   "https://techcrunch.com/?p=3203733",
    "https://techcrunch.com/?p=3203724",
    "https://techcrunch.com/?p=3203711",
    "https://techcrunch.com/?p=3203707",
@@ -4256,6 +4257,14 @@
     "published": 1798399942,
     "source": "TechCrunch AI",
     "title": "Google says it\u2019s adding guardrails to prevent Gemini from weakening cryptography"
+   },
+   {
+    "found_at": 1798409752.8936334,
+    "gist": "A message sent on behalf of President Donald Trump reportedly warned congressional Republicans that new chip export controls \u201ccould end up, literally, in World War III.\"",
+    "link": "https://techcrunch.com/2026/12/27/trump-warns-republicans-that-chip-export-bill-would-make-attack-on-taiwan-inevitable/",
+    "published": 1798409700,
+    "source": "TechCrunch AI",
+    "title": "Trump warns Republicans that chip export bill would make attack on Taiwan \u2018inevitable\u2019"
    }
   ],
   "seo": [
