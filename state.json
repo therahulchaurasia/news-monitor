@@ -95,6 +95,14 @@
  },
  "GitHub trending": {
   "seen": [
+   "https://github.com/google/or-tools",
+   "https://github.com/anthropics/claude-code-action",
+   "https://github.com/future-agi/future-agi",
+   "https://github.com/sergebulaev/linkedin-skills",
+   "https://github.com/meta/astryx",
+   "https://github.com/RxinnotRstar/Rxinns-video-museum",
+   "https://github.com/opendatalab/MinerU",
+   "https://github.com/agegr/pi-web",
    "https://github.com/ccch1mneyyy/dsh-Go",
    "https://github.com/mlflow/mlflow",
    "https://github.com/Gamer92000/echo-dot-assist",
@@ -3641,7 +3649,72 @@
  "_digest_last_sent_ai": "2026-12-27",
  "_digest_last_sent_seo": "2026-12-27",
  "_digest_pending": {
-  "ai": [],
+  "ai": [
+   {
+    "found_at": 1798355753.7262514,
+    "gist": "Google's Operations Research tools: https://developers.google.com/optimization/ OR-Tools - Google Optimization Tools Google's software suite for combinatorial optimization. Table of Contents About OR-Tools Codemap\u2026",
+    "link": "https://github.com/google/or-tools",
+    "published": null,
+    "source": "GitHub trending",
+    "title": "google/or-tools"
+   },
+   {
+    "found_at": 1798355753.7262514,
+    "gist": "Claude Code Action A general-purpose Claude Code action for GitHub PRs and issues that can answer questions and implement code changes. This action intelligently detects when to activate based on your workflow\u2026",
+    "link": "https://github.com/anthropics/claude-code-action",
+    "published": null,
+    "source": "GitHub trending",
+    "title": "anthropics/claude-code-action"
+   },
+   {
+    "found_at": 1798355753.7262514,
+    "gist": "Open-source, end-to-end platform for evaluating, observing, and improving LLM and AI agent applications. Tracing \u00b7 Evals \u00b7 Simulations \u00b7 Datasets \u00b7 Gateway \u00b7 Guardrails. Self-hostable. Apache 2.0. https://futureagi.com\u2026",
+    "link": "https://github.com/future-agi/future-agi",
+    "published": null,
+    "source": "GitHub trending",
+    "title": "future-agi/future-agi"
+   },
+   {
+    "found_at": 1798355753.7262514,
+    "gist": "Claude skills for LinkedIn. 12 Claude Code and Codex skills that write human-sounding LinkedIn posts, craft comments that get noticed, analyze your feed, and build a publishing cadence, all from your terminal. Content\u2026",
+    "link": "https://github.com/sergebulaev/linkedin-skills",
+    "published": null,
+    "source": "GitHub trending",
+    "title": "sergebulaev/linkedin-skills"
+   },
+   {
+    "found_at": 1798355753.7262514,
+    "gist": "An open source design system that's fully customizable and agent ready http://astryx.atmeta.com Astryx An open source design system that's fully customizable and built for how we build now: by people and the agents\u2026",
+    "link": "https://github.com/meta/astryx",
+    "published": null,
+    "source": "GitHub trending",
+    "title": "meta/astryx"
+   },
+   {
+    "found_at": 1798355753.7262514,
+    "gist": "\u6536\u5f55\u67d0\u4e9b\u5947\u602a\u7684\u89c6\u9891\u3002 \u5982\u679c\u60a8\u60a3\u6709\u5149\u654f\u6027\u766b\u75eb\u6216\u5fc3\u810f\u75c5\u7b49\u4e0d\u53ef\u906d\u53d7\u60ca\u5413\u7684\u75be\u75c5\uff0c\u8bf7\u4e0d\u8981\u70b9\u51fb\u91cc\u9762\u7684\u4efb\u4f55\u89c6\u9891\u3002 Rxinns\u7684\u89c6\u9891\u535a\u7269\u9986\uff08\u5efa\u8bbe\u4e2d\uff09 \u672c\u4ed3\u5e93\u521b\u5efa\u4e8e2021-5-20\u3002 \u8fd9\u662f\u4ec0\u4e48\uff1f \u8fd9\u662f\u4e00\u4e2a\u4ed3\u5e93\uff0c\u7528\u4e8e\u6536\u5f55\u67d0\u4e9b\u201c\u5931\u4f20\u7684\u89c6\u9891\u201d\u3002\u539f\u4f5c\u8005\u7684\u89c6\u9891\u8fd8\u5b58\u6d3b\u7684\u4e0d\u7b97\u5931\u4f20\uff08\u4f8b\u5982\u5f71\u6d41\u4e4b\u4e3b\uff09\uff0c\u4e0d\u6536\u5f55\u3002 \u6536\u5f55\u6807\u51c6\uff08\u9700\u8981\u540c\u65f6\u6ee1\u8db3\uff09\uff1a \u5728\u4e92\u8054\u7f51\u706b\u8fc7\uff0c\u4ee5\u81f3\u4e8e\u6210\u4e3a\u4e86\u6897\u7684\u4eba\u6216\u4e8b\u7269\uff08\u4f8b\u5982\u4e1c\u5317\u5f80\u4e8b\u3001\u5c9b\u5e02\u8001\u516b\u3001\u5b59\u7b11\u5ddd\uff09 \u56e0\u4e3a\u79cd\u79cd\u539f\u56e0\uff0c\u96be\u4ee5\u5728\u4e92\u8054\u7f51\u4e0a\u8f7b\u6613\u89c1\u5230\u2026",
+    "link": "https://github.com/RxinnotRstar/Rxinns-video-museum",
+    "published": null,
+    "source": "GitHub trending",
+    "title": "RxinnotRstar/Rxinns-video-museum"
+   },
+   {
+    "found_at": 1798355753.7262514,
+    "gist": "Transforms complex documents like PDFs and Office docs into LLM-ready markdown/JSON for your Agentic workflows. https://opendatalab.github.io/MinerU/ name: mineru description: Prefer MinerU to read and parse PDFs and\u2026",
+    "link": "https://github.com/opendatalab/MinerU",
+    "published": null,
+    "source": "GitHub trending",
+    "title": "opendatalab/MinerU"
+   },
+   {
+    "found_at": 1798355753.7262514,
+    "gist": "Web UI for the pi coding agent https://agegr.github.io/pi-web/ Pi Web \u4e2d\u6587\u6587\u6863 | \u65e5\u672c\u8a9e | \u0420\u0443\u0441\u0441\u043a\u0438\u0439 Local browser UI for the pi coding agent . Pi Web uses the same local configuration and session files as pi, so you can browse\u2026",
+    "link": "https://github.com/agegr/pi-web",
+    "published": null,
+    "source": "GitHub trending",
+    "title": "agegr/pi-web"
+   }
+  ],
   "seo": []
  },
  "_reminder_noon": "2026-12-27",
