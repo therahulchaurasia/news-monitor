@@ -3342,6 +3342,8 @@
  },
  "Simon Willison": {
   "seen": [
+   "https://simonwillison.net/2026/Dec/27/endings-and-beginnings/",
+   "https://simonwillison.net/2026/Dec/27/hn-51072289/",
    "https://simonwillison.net/2026/Dec/25/datasette-sparklines/",
    "https://simonwillison.net/2026/Dec/26/sholto-douglas/",
    "https://simonwillison.net/2026/Dec/25/pelican-brass-band/",
@@ -3867,6 +3869,22 @@
     "published": null,
     "source": "GitHub trending",
     "title": "NVIDIA/warp"
+   },
+   {
+    "found_at": 1798373765.6421578,
+    "gist": "Armin Ronacher's end-of-year review of the current state of agentic engineering and what needs to come next. There's a lot to think about in this one. I share Armin's concern that the people who have opted out of this\u2026",
+    "link": "https://simonwillison.net/2026/Dec/27/endings-and-beginnings/",
+    "published": 1798372444,
+    "source": "Simon Willison",
+    "title": "Endings and Beginnings"
+   },
+   {
+    "found_at": 1798373765.6421578,
+    "gist": "My comment on You Can't Force People to Fix Things: An Interview with Colin Percival \u2014 Hacker News. Since I started leaning hard into coding agents, I have noticed that my tolerance for technical debt has gone WAY down\u2026",
+    "link": "https://simonwillison.net/2026/Dec/27/hn-51072289/",
+    "published": 1798365956,
+    "source": "Simon Willison",
+    "title": "You Can't Force People to Fix Things: An Interview with Colin Percival"
    }
   ],
   "seo": []
