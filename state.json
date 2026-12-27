@@ -3342,6 +3342,7 @@
  },
  "Simon Willison": {
   "seen": [
+   "https://simonwillison.net/2026/Dec/27/git-repos-static/",
    "https://simonwillison.net/2026/Dec/27/endings-and-beginnings/",
    "https://simonwillison.net/2026/Dec/27/hn-51072289/",
    "https://simonwillison.net/2026/Dec/25/datasette-sparklines/",
@@ -3885,6 +3886,14 @@
     "published": 1798365956,
     "source": "Simon Willison",
     "title": "You Can't Force People to Fix Things: An Interview with Colin Percival"
+   },
+   {
+    "found_at": 1798375552.9627082,
+    "gist": "Lovely piece of work by Alex Chan, who migrated their public projects from GitHub to their own static hosting by taking advantage of Git's \" dumb protocol \", which supports serving a read-only copy of a repository using\u2026",
+    "link": "https://simonwillison.net/2026/Dec/27/git-repos-static/",
+    "published": 1798374325,
+    "source": "Simon Willison",
+    "title": "Publishing Git repos with a static site generator"
    }
   ],
   "seo": []
