@@ -95,6 +95,11 @@
  },
  "GitHub trending": {
   "seen": [
+   "https://github.com/Panniantong/Agent-Reach",
+   "https://github.com/openai/whisper",
+   "https://github.com/HeyPuter/everything",
+   "https://github.com/lusor-ai/lusor",
+   "https://github.com/NVIDIA/warp",
    "https://github.com/google/or-tools",
    "https://github.com/anthropics/claude-code-action",
    "https://github.com/future-agi/future-agi",
@@ -3821,6 +3826,46 @@
     "published": 1798303143,
     "source": "Product Hunt",
     "title": "Traversal: Remote Desktop"
+   },
+   {
+    "found_at": 1798370152.579994,
+    "gist": "Give your AI agent eyes to see the entire internet. Read & search Twitter, Reddit, YouTube, GitHub, Bilibili, XiaoHongShu \u2014 one CLI, zero API fees. https://agent-reach.ai \ud83d\udc41\ufe0f Agent Reach \u8ba9\u4f60\u7684 AI \u8bfb\u61c2\u5c0f\u7ea2\u4e66\u3001B\u7ad9\u3001YouTube\u3001Reddit \u2014\u2014\u2026",
+    "link": "https://github.com/Panniantong/Agent-Reach",
+    "published": null,
+    "source": "GitHub trending",
+    "title": "Panniantong/Agent-Reach"
+   },
+   {
+    "found_at": 1798370152.579994,
+    "gist": "Robust Speech Recognition via Large-Scale Weak Supervision Whisper [Blog] [Paper] [Model card] [Colab example] Whisper is a general-purpose speech recognition model. It is trained on a large dataset of diverse audio and\u2026",
+    "link": "https://github.com/openai/whisper",
+    "published": null,
+    "source": "GitHub trending",
+    "title": "openai/whisper"
+   },
+   {
+    "found_at": 1798370152.579994,
+    "gist": "We're rebuilding and open-sourcing the world\u2019s software from scratch. The world\u2019s software. Rebuilt, and open-sourced. English \u00b7 \u7b80\u4f53\u4e2d\u6587 \u00b7 Espa\u00f1ol \u00b7 \u65e5\u672c\u8a9e The Everything Project is an effort to rebuild and open-source the\u2026",
+    "link": "https://github.com/HeyPuter/everything",
+    "published": null,
+    "source": "GitHub trending",
+    "title": "HeyPuter/everything"
+   },
+   {
+    "found_at": 1798370152.579994,
+    "gist": "Bring agents to mobile. Deploy real iPhones and Android devices in the cloud at scale. https://lusor.ai Deutsch | English | Espa\u00f1ol | Fran\u00e7ais | \u65e5\u672c\u8a9e | \ud55c\uad6d\uc5b4 | Portugu\u00eas | \u0420\u0443\u0441\u0441\u043a\u0438\u0439 | \u4e2d\u6587 Drive real iPhone and Android apps\u2026",
+    "link": "https://github.com/lusor-ai/lusor",
+    "published": null,
+    "source": "GitHub trending",
+    "title": "lusor-ai/lusor"
+   },
+   {
+    "found_at": 1798370152.579994,
+    "gist": "A Python framework for GPU-accelerated simulation, robotics, and machine learning. https://nvidia.github.io/warp/stable/ NVIDIA Warp Documentation | Changelog Warp is a Python framework for GPU-accelerated simulation\u2026",
+    "link": "https://github.com/NVIDIA/warp",
+    "published": null,
+    "source": "GitHub trending",
+    "title": "NVIDIA/warp"
    }
   ],
   "seo": []
