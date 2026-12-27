@@ -3780,6 +3780,7 @@
  },
  "TechCrunch AI": {
   "seen": [
+   "https://techcrunch.com/?p=3203724",
    "https://techcrunch.com/?p=3203711",
    "https://techcrunch.com/?p=3203707",
    "https://techcrunch.com/?p=3203703",
@@ -4246,6 +4247,14 @@
     "published": 1798390800,
     "source": "TechCrunch AI",
     "title": "Asia-Pacific ends 2026 on high cyber alert"
+   },
+   {
+    "found_at": 1798400751.7889068,
+    "gist": "It can be a fraught decision for tech companies to restrict AI model capabilities in the name of safety.",
+    "link": "https://techcrunch.com/2026/12/27/google-says-its-adding-guardrails-to-prevent-gemini-from-weakening-cryptography/",
+    "published": 1798399942,
+    "source": "TechCrunch AI",
+    "title": "Google says it\u2019s adding guardrails to prevent Gemini from weakening cryptography"
    }
   ],
   "seo": [
