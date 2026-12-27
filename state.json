@@ -3779,6 +3779,7 @@
  },
  "TechCrunch AI": {
   "seen": [
+   "https://techcrunch.com/?p=3203711",
    "https://techcrunch.com/?p=3203707",
    "https://techcrunch.com/?p=3203703",
    "https://techcrunch.com/?p=3203654",
@@ -4238,6 +4239,14 @@
     "published": 1798374325,
     "source": "Simon Willison",
     "title": "Publishing Git repos with a static site generator"
+   },
+   {
+    "found_at": 1798392676.184651,
+    "gist": "Asia ends 2026 on high cyber alert as a suspected AI-assisted attack hits China\u2019s payment sector and a string of data breaches puts millions of people\u2019s personal information at risk across the region.",
+    "link": "https://techcrunch.com/2026/12/27/asia-pacific-ends-2026-on-high-cyber-alert/",
+    "published": 1798390800,
+    "source": "TechCrunch AI",
+    "title": "Asia-Pacific ends 2026 on high cyber alert"
    }
   ],
   "seo": []
