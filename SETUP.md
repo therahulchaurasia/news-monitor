@@ -10,8 +10,8 @@ your computer is off. No AI is used, so it costs nothing to run.
   dashboard) send each new post straight away.
 - **Daily sites** (e.g. TechCrunch, Product Hunt, SEO blogs) don't send posts one by
   one. Their posts go into **one digest per chat** at 11:00 India time (05:30 UTC),
-  with posts matching your keywords first. AI digest: up to 3 posts per site, 10 in
-  total. SEO digest: up to 5 per site, 15 in total. Digests are also saved as
+  with every new post included: keyword matches first, then the rest by site. The
+  first 10 show a summary; the rest are listed under "Also new today". Digests are also saved as
   `digests/YYYY-MM-DD-ai.md` and `digests/YYYY-MM-DD-seo.md` in the repo.
 - **Urgent SEO news** (titles with "core update", "spam update" or "ranking update")
   skips the digest and is sent at once.
@@ -248,7 +248,8 @@ For `page` sites the alert uses the article's own headline.
 first. A post matches if its title or summary contains the word (not
 case-sensitive; `agent` also matches "agents"). Keywords of 3 letters or fewer
 (like `PR`, `GPT`, `GEO`) only match as whole words.
-Posts not picked for the digest are dropped, not saved for the next day.
+**Mostly off-topic sites:** add `only_if:` with a keyword list to a site, and only
+its posts whose title or summary matches one are kept (see Ramp in `sources.yaml`).
 
 **Changing the digest time:** edit `DIGEST_TIME_UTC` in `monitor.py` (UTC hours
 and minutes) and the `"30 5 * * *"` line in `.github/workflows/monitor.yml`.
@@ -271,8 +272,10 @@ https://news.google.com/rss/search?q=site:example.com+when:7d&hl=en-US&gl=US&cei
   SEO) now**. This sends whatever is queued, even if today's digests already went out.
 - **Too many alerts:** move busy sites from `fast` to `daily`, remove them, or
   raise the Hacker News bar (e.g. `points=500` → `points=800` in its URL).
-- **Digest too long or too short:** change `per_source` and `total` under
-  `CHANNELS` near the top of `monitor.py`.
+- **Digest too long:** move noisy sites out, or give them an `only_if:` list.
+  `DIGEST_FULL` in `monitor.py` sets how many posts get a summary (default 10).
+- **A site answers "too many requests" (HTTP 429):** it's skipped for an hour
+  automatically (`[skip]` in the log). Nothing to do.
 - **A site stopped working:** the run log shows `[error] SiteName: ...`. The other
   sites keep working.
 - **Alerts suddenly come only ~twice a day:** your cron-job.org token probably

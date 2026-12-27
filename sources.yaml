@@ -9,15 +9,16 @@
 # channel: ai or seo (leave it out for ai). Each channel has its own Telegram chat.
 # match:   (page only) the start of article links, e.g. /news/
 # pattern: (page only) instead of match, a regex the link's path must fit
+# only_if: optional keyword list; only posts whose title or summary matches
+#          one are kept (for mostly off-topic sites like Ramp)
 #
 # Every source is checked every ~15 minutes.
 #
 # Daily digests: one per channel at 11:00 India time (05:30 UTC), also saved as
 # digests/YYYY-MM-DD-ai.md and digests/YYYY-MM-DD-seo.md.
-#   AI:  at most 3 posts per site, 10 in total
-#   SEO: at most 5 posts per site, 15 in total
-# Posts whose title or summary contains one of that channel's keywords come
-# first, then the newest. Posts not picked are dropped, not carried over.
+# Every new post is included. Posts whose title or summary contains one of
+# that channel's keywords come first, then the rest grouped by site. The first
+# 10 show a summary; the others are listed under "Also new today".
 # Keywords of 3 letters or fewer (PR, GPT, GEO) only match whole words.
 #
 # Urgent SEO: daily SEO posts with "core update", "spam update" or
@@ -64,6 +65,14 @@ digest_keywords:
     - llms.txt
     - ChatGPT search
     - Perplexity
+    - "2026"
+    - "2027"
+    - year in review
+    - recap
+    - predictions
+    - trends
+    - study
+    - data
 
 sources:
   # ---- fast: official AI lab announcements ----
@@ -175,6 +184,38 @@ sources:
     speed: daily
 
   # ---- daily: launches and what developers are starring ----
+  # ---- AEO / AI-search research (no RSS feeds, read from their blog pages) ----
+  - name: Jam blog
+    channel: seo
+    url: https://www.spreadjam.com/blogs
+    type: page
+    match: /blogs/
+    speed: daily
+
+  - name: Graphite research
+    channel: seo
+    url: https://graphite.io/research
+    type: page
+    match: /research/
+    speed: daily
+
+  - name: Profound blog
+    channel: seo
+    url: https://www.tryprofound.com/blog
+    type: page
+    match: /blog/
+    speed: daily
+
+  # mostly finance; keep only marketing / AI-search experiments
+  - name: Ramp blog
+    channel: seo
+    url: https://ramp.com/blog
+    type: page
+    match: /blog/
+    speed: daily
+    only_if: [AEO, SEO, AI search, answer engine, ChatGPT, Perplexity, AI Overviews,
+              LLM, experiment, growth, marketing, traffic, citation]
+
   - name: Product Hunt
     url: https://www.producthunt.com/feed
     type: feed

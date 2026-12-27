@@ -49,11 +49,15 @@ DIGEST_DIR = ROOT / "digests"
 PENDING = "_digest_pending"   # state.json keys starting with _ are not sources
 LAST_SENT = "_digest_last_sent"
 
-# digest size per channel; SEO gets more room because it's read closely
+# every queued post goes into the digest; the first DIGEST_FULL get their
+# summary, the rest are listed as title and link under "Also new today"
 CHANNELS = {
-    "ai": {"label": "AI", "per_source": 3, "total": 10},
-    "seo": {"label": "SEO", "per_source": 5, "total": 15},
+    "ai": {"label": "AI"},
+    "seo": {"label": "SEO"},
 }
+DIGEST_FULL = 10
+BACKOFF = "_backoff"          # sources that said "too many requests", and until when
+BACKOFF_SECONDS = 3600
 # SEO posts with these in the title are sent at once instead of waiting
 URGENT_SEO = ["core update", "spam update", "ranking update"]
 
@@ -284,63 +288,81 @@ def keyword_patterns(keywords):
             for k in keywords]
 
 
-def pick_digest(pending, keywords, per_source, total):
-    """At most per_source posts per source and total overall:
-    posts matching a keyword first, then the newest."""
+def order_digest(pending, keywords, source_order):
+    """Every queued post: keyword matches first (newest first), then the rest
+    grouped by source in sources.yaml order (newest first within a source)."""
     patterns = keyword_patterns(keywords)
-
-    def rank(item):
-        text = f"{item['title']} {item.get('gist', '')}"
-        hit = any(p.search(text) for p in patterns)
-        return (not hit, -(item.get("published") or item.get("found_at") or 0))
-
-    picked, counts = [], {}
-    for item in sorted(pending, key=rank):
-        if counts.get(item["source"], 0) >= per_source:
-            continue
-        counts[item["source"]] = counts.get(item["source"], 0) + 1
-        picked.append(item)
-        if len(picked) == total:
-            break
-    return picked
-
-
-def group_by_source(items, source_order):
-    groups = {}
-    for item in items:
-        groups.setdefault(item["source"], []).append(item)
     order = {name: i for i, name in enumerate(source_order)}
-    return sorted(groups.items(), key=lambda kv: order.get(kv[0], len(order)))
+
+    def newest(item):
+        return -(item.get("published") or item.get("found_at") or 0)
+
+    def is_match(item):
+        text = f"{item['title']} {item.get('gist', '')}"
+        return any(p.search(text) for p in patterns)
+
+    matches = sorted((i for i in pending if is_match(i)), key=newest)
+    rest = sorted((i for i in pending if not is_match(i)),
+                  key=lambda i: (order.get(i["source"], len(order)), newest(i)))
+    return matches + rest
 
 
-def format_digest(groups, title):
-    """One Telegram message, split only if it passes the length limit."""
+def group_by_source(items):
+    """Consecutive runs of the same source, keeping the given order."""
+    groups = []
+    for item in items:
+        if groups and groups[-1][0] == item["source"]:
+            groups[-1][1].append(item)
+        else:
+            groups.append((item["source"], [item]))
+    return groups
+
+
+def format_digest(items, title):
+    """The first DIGEST_FULL posts with summaries, the rest as title and link.
+    Split into several messages if it passes Telegram's length limit."""
     header = f"📰 <b>{html.escape(title)}</b>"
     messages, current = [], header
-    for source, items in groups:
-        source_header = f"<b>{html.escape(source)}</b>"
-        current += "\n\n" + source_header
-        for item in items:
+
+    def add(text, heading):
+        nonlocal current
+        if visible_length(current) + visible_length(text) + 1 > MESSAGE_LIMIT:
+            messages.append(current)
+            current = f"{header} (cont.)\n\n{heading}"
+        current += "\n" + text
+
+    full, short = items[:DIGEST_FULL], items[DIGEST_FULL:]
+    for source, group in group_by_source(full):
+        heading = f"<b>{html.escape(source)}</b>"
+        current += "\n\n" + heading
+        for item in group:
             name = html.escape(item["title"])
             link = html.escape(item["link"], quote=True)
             block = f'• <a href="{link}">{name}</a>' if link else f"• {name}"
             if item.get("gist"):
                 block += f"\n   <i>{html.escape(item['gist'])}</i>"
-            if visible_length(current) + visible_length(block) + 1 > MESSAGE_LIMIT:
-                messages.append(current)
-                current = f"{header} (cont.)\n\n{source_header}"
-            current += "\n" + block
+            add(block, heading)
+    if short:
+        current += f"\n\n➕ <b>Also new today ({len(short)})</b>"
+        for source, group in group_by_source(short):
+            heading = f"<i>{html.escape(source)}</i>"
+            current += "\n\n" + heading
+            for item in group:
+                name = html.escape(item["title"])
+                link = html.escape(item["link"], quote=True)
+                add(f'• <a href="{link}">{name}</a>' if link else f"• {name}", heading)
     messages.append(current)
     return messages
 
 
-def digest_markdown(groups, title):
+def digest_markdown(items, title):
+    """The saved copy keeps every summary."""
     def clean(text):
         return text.replace("[", "(").replace("]", ")")
     lines = [f"# {title}", ""]
-    for source, items in groups:
+    for source, group in group_by_source(items):
         lines += [f"## {source}", ""]
-        for item in items:
+        for item in group:
             line = f"- [{clean(item['title'])}]({item['link']})"
             if item.get("gist"):
                 line += f": {item['gist']}"
@@ -362,12 +384,11 @@ def send_digest(state, channel, sources, keywords):
     now = dt.datetime.now(dt.timezone.utc)
     today = now.date().isoformat()
     queue = state.setdefault(PENDING, {}).get(channel, [])
-    picked = pick_digest(queue, keywords, cfg["per_source"], cfg["total"])
-    groups = group_by_source(picked, [s["name"] for s in sources])
+    picked = order_digest(queue, keywords, [s["name"] for s in sources])
     title = f"{cfg['label']} digest, {now.date():%d %b %Y}"
     if picked:
-        messages = format_digest(groups, title)
-        markdown = digest_markdown(groups, title)
+        messages = format_digest(picked, title)
+        markdown = digest_markdown(picked, title)
     else:
         # say so, so a quiet day doesn't look like a broken monitor
         messages = [f"📰 <b>{title}</b>\n\nNothing new today."]
@@ -382,7 +403,7 @@ def send_digest(state, channel, sources, keywords):
     DIGEST_DIR.mkdir(exist_ok=True)
     path = DIGEST_DIR / f"{today}-{channel}.md"
     path.write_text(markdown, encoding="utf-8")
-    print(f"[digest] {channel}: sent {len(picked)} of {len(queue)} queued posts, saved digests/{path.name}")
+    print(f"[digest] {channel}: sent {len(picked)} posts in {len(messages)} message(s), saved digests/{path.name}")
     state[PENDING][channel] = []
     state[f"{LAST_SENT}_{channel}"] = today
     return True
@@ -440,13 +461,26 @@ def main():
         channel = source.get("channel", "ai")
         entry = state.get(name)
 
+        backoff = state.setdefault(BACKOFF, {})
+        if backoff.get(name, 0) > now:
+            print(f"[skip] {name}: rate-limited, next try after "
+                  f"{dt.datetime.fromtimestamp(backoff[name], dt.timezone.utc):%H:%M} UTC")
+            continue
         try:
             getter = items_from_page if source.get("type") == "page" else items_from_feed
             items = getter(source)
         except Exception as exc:
-            print(f"[error] {name}: {exc}", file=sys.stderr)
-            failures.append(name)
+            if getattr(exc, "code", None) == 429:
+                # "too many requests": leave the site alone for an hour
+                backoff[name] = now + BACKOFF_SECONDS
+                changed = True
+                print(f"[skip] {name}: HTTP 429 too many requests, pausing 1 hour", file=sys.stderr)
+            else:
+                print(f"[error] {name}: {exc}", file=sys.stderr)
+                failures.append(name)
             continue
+        if backoff.pop(name, None) is not None:
+            changed = True
 
         # remember at least everything currently listed, or old posts beyond
         # the cap would look new on the next run
@@ -480,12 +514,22 @@ def main():
                 except Exception as exc:
                     print(f"[gist] {name}: could not read {item['link']}: {exc}", file=sys.stderr)
 
-        instant, queued = new_items, []
+        # sources with only_if keep just the posts matching one of its keywords
+        if source.get("only_if"):
+            only = keyword_patterns(source["only_if"])
+            kept = [i for i in new_items
+                    if any(p.search(f"{i['title']} {i.get('gist', '')}") for p in only)]
+            if len(kept) < len(new_items):
+                print(f"[filter] {name}: skipped {len(new_items) - len(kept)} off-topic posts")
+        else:
+            kept = new_items
+
+        instant, queued = kept, []
         if source.get("speed") == "daily":
             # daily posts wait for the digest, except urgent SEO news
-            instant = [i for i in new_items
+            instant = [i for i in kept
                        if channel == "seo" and any(p.search(i["title"]) for p in urgent)]
-            queued = [i for i in new_items if i not in instant]
+            queued = [i for i in kept if i not in instant]
 
         if instant:
             try:
