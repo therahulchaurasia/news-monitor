@@ -392,6 +392,7 @@
  },
  "Hacker News (500+ points)": {
   "seen": [
+   "https://news.ycombinator.com/item?id=51072336",
    "https://news.ycombinator.com/item?id=51080837",
    "https://news.ycombinator.com/item?id=51075712",
    "https://news.ycombinator.com/item?id=51072023",
@@ -2831,6 +2832,18 @@
  },
  "Product Hunt": {
   "seen": [
+   "tag:www.producthunt.com,2005:Post/1386770",
+   "tag:www.producthunt.com,2005:Post/1369796",
+   "tag:www.producthunt.com,2005:Post/1259002",
+   "tag:www.producthunt.com,2005:Post/1375497",
+   "tag:www.producthunt.com,2005:Post/1376384",
+   "tag:www.producthunt.com,2005:Post/1385486",
+   "tag:www.producthunt.com,2005:Post/1386100",
+   "tag:www.producthunt.com,2005:Post/1386818",
+   "tag:www.producthunt.com,2005:Post/1386062",
+   "tag:www.producthunt.com,2005:Post/1386334",
+   "tag:www.producthunt.com,2005:Post/1367567",
+   "tag:www.producthunt.com,2005:Post/1369654",
    "tag:www.producthunt.com,2005:Post/1363354",
    "tag:www.producthunt.com,2005:Post/1384887",
    "tag:www.producthunt.com,2005:Post/1384790",
@@ -4021,7 +4034,104 @@
  "_digest_last_sent_ai": "2026-12-28",
  "_digest_last_sent_seo": "2026-12-28",
  "_digest_pending": {
-  "ai": [],
+  "ai": [
+   {
+    "found_at": 1798444899.1325896,
+    "gist": "",
+    "link": "https://www.producthunt.com/products/zigzag-28f0d01e-cc3f-4e24-86c9-e98fb61b37df",
+    "published": 1798438797,
+    "source": "Product Hunt",
+    "title": "ZigZag"
+   },
+   {
+    "found_at": 1798444899.1325896,
+    "gist": "A whiteboard with an AI teacher that won\u2019t think for you",
+    "link": "https://www.producthunt.com/products/notclass",
+    "published": 1797603543,
+    "source": "Product Hunt",
+    "title": "NotClass"
+   },
+   {
+    "found_at": 1798444899.1325896,
+    "gist": "Write, edit, format and distribute books in your voice",
+    "link": "https://www.producthunt.com/products/aiwritebook",
+    "published": 1790154692,
+    "source": "Product Hunt",
+    "title": "AIWriteBook"
+   },
+   {
+    "found_at": 1798444899.1325896,
+    "gist": "Autonomous agents that continually improve your software",
+    "link": "https://www.producthunt.com/products/polylane",
+    "published": 1797887789,
+    "source": "Product Hunt",
+    "title": "Lanes by Polylane"
+   },
+   {
+    "found_at": 1798444899.1325896,
+    "gist": "Client calls to tasks to invoices, nothing goes unbilled",
+    "link": "https://www.producthunt.com/products/conjuro",
+    "published": 1797931733,
+    "source": "Product Hunt",
+    "title": "Conjuro"
+   },
+   {
+    "found_at": 1798444899.1325896,
+    "gist": "",
+    "link": "https://www.producthunt.com/products/visiongrep",
+    "published": 1798375886,
+    "source": "Product Hunt",
+    "title": "visiongrep"
+   },
+   {
+    "found_at": 1798444899.1325896,
+    "gist": "Let Claude sign in to websites and keep working for you",
+    "link": "https://www.producthunt.com/products/claude",
+    "published": 1798398647,
+    "source": "Product Hunt",
+    "title": "Claude Saved Logins"
+   },
+   {
+    "found_at": 1798444899.1325896,
+    "gist": "",
+    "link": "https://www.producthunt.com/products/willow-voice",
+    "published": 1798440573,
+    "source": "Product Hunt",
+    "title": "Willow Notetaker for iOS"
+   },
+   {
+    "found_at": 1798444899.1325896,
+    "gist": "Let your Claude projects talk to each other",
+    "link": "https://www.producthunt.com/products/claude",
+    "published": 1798396908,
+    "source": "Product Hunt",
+    "title": "Claude Cross-Project Messaging"
+   },
+   {
+    "found_at": 1798444899.1325896,
+    "gist": "A macOS app for managing your beats and loops",
+    "link": "https://www.producthunt.com/products/grind-4",
+    "published": 1798411327,
+    "source": "Product Hunt",
+    "title": "Grind"
+   },
+   {
+    "found_at": 1798444899.1325896,
+    "gist": "Stress-test your store checkout with AI agents before launch",
+    "link": "https://www.producthunt.com/products/gordon-world-model",
+    "published": 1797518672,
+    "source": "Product Hunt",
+    "title": "World Model for Agentic Commerce"
+   },
+   {
+    "found_at": 1798444899.1325896,
+    "gist": "From neural nets to production AI in 542 free lessons",
+    "link": "https://www.producthunt.com/products/ai-engineering-from-scratch",
+    "published": 1797597692,
+    "source": "Product Hunt",
+    "title": "AI Engineering from Scratch"
+   }
+  ],
   "seo": [
    {
     "found_at": 1798436751.7923925,
