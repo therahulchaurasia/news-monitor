@@ -3826,6 +3826,7 @@
  },
  "TechCrunch AI": {
   "seen": [
+   "https://techcrunch.com/?p=3202321",
    "https://techcrunch.com/?p=3203733",
    "https://techcrunch.com/?p=3203724",
    "https://techcrunch.com/?p=3203711",
@@ -4203,6 +4204,14 @@
     "published": 1798470790,
     "source": "The Verge AI",
     "title": "Trump refuses to sign tougher AI export control bill \u2014 but will let it become law"
+   },
+   {
+    "found_at": 1798490760.6459353,
+    "gist": "As OpenAI and Anthropic expand into new markets, a venture capitalist and two tech executives share five lessons for AI startup founders looking to stay competitive and succeed in 2027.",
+    "link": "https://techcrunch.com/2026/12/28/when-openai-ships-your-roadmap-5-lessons-for-ai-founders-in-2027/",
+    "published": 1798489981,
+    "source": "TechCrunch AI",
+    "title": "When OpenAI ships your roadmap: 5 lessons for AI founders in 2027"
    }
   ],
   "seo": [
