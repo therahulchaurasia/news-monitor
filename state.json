@@ -3299,8 +3299,8 @@
   ]
  },
  "Search Engine Journal": {
-  "last_checked": 1798263072.5434442,
   "seen": [
+   "https://www.searchenginejournal.com/anthropic-confirms-claude-desktop-spying-was-a-test/603119/",
    "https://www.searchenginejournal.com/google-christmas-wish-list-2026/602044/",
    "https://www.searchenginejournal.com/openai-explains-how-chatgpt-search-ranks-web-results/603007/",
    "https://www.searchenginejournal.com/asked-about-backlinks-googles-mueller-points-to-page-value-tools/603001/",
@@ -4031,7 +4031,9 @@
    "https://www.theverge.com/?p=1051811"
   ]
  },
- "_backoff": {},
+ "_backoff": {
+  "Search Engine Land": 1798455689.278956
+ },
  "_digest_last_sent_ai": "2026-12-28",
  "_digest_last_sent_seo": "2026-12-28",
  "_digest_pending": {
@@ -4149,6 +4151,14 @@
     "published": 1798032339,
     "source": "Search Engine Land",
     "title": "Mastering social media content creation: Your complete guide"
+   },
+   {
+    "found_at": 1798452089.278956,
+    "gist": "Claude Desktop reportedly reviewed 153 types of system information. Anthropic says it was looking for people sharing accounts.",
+    "link": "https://www.searchenginejournal.com/anthropic-confirms-claude-desktop-spying-was-a-test/603119/",
+    "published": 1798451989,
+    "source": "Search Engine Journal",
+    "title": "Anthropic Confirms Claude Desktop Spying Was A Test"
    }
   ]
  },
