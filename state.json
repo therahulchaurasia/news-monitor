@@ -393,6 +393,7 @@
  },
  "Hacker News (500+ points)": {
   "seen": [
+   "https://news.ycombinator.com/item?id=51079241",
    "https://news.ycombinator.com/item?id=51084326",
    "https://news.ycombinator.com/item?id=51081074",
    "https://news.ycombinator.com/item?id=51083345",
@@ -3422,6 +3423,7 @@
  },
  "Search Engine Land": {
   "seen": [
+   "CBMiekFVX3lxTE41c1hmeU5nVlh6ZzRSbTZRdXQ5bDg3YlR4ZklySWZmWHVKUzFFTVF4X0stNWNZOVhtdGJMdHlzaVJBMXQ3dHhNMzNJQm9yc0NjM0VxQ3VtTE1WanJNUENYT2swZ25WRld4aXpOZ1RsSWNQUkdsRWM2V29R",
    "CBMidEFVX3lxTE1KQ1BJZ2pqN181OU5XaFJkcFdteG5PdHlTdE9FRlpNVGxfZzkwcXZaX25rM0ZUZWJ1djI4ZEQ1STNtTmE0NUE3VXhCdjRzNUpJQkN0YVp2TkEzWG8xUWk0QkhKbFQyb2ExeWtxajRVS1NVVnFK",
    "CBMirgFBVV95cUxQR0xoYmlXUXlVRUdMNk41Um1kMkRYTEhVY3o1ZVFEVzFJM2kxTU9mcVdHTkdnM2dEck5rcG1JYm4yS2VCYWRqek1yM0NuMTlKYXhOQldBbDIyY0prX000Nk5zc2JVSFo0SG5CREc2VFhkMEhqaWV4d0NHQ0llQ1VndG51NnVseWc3SGJCQUZHcEt1SXI5THN4ZXJ4aEN1N1pXMVNyMnlxeFRhbGZKOGc",
    "CBMickFVX3lxTE1ieV9wNkRvMm00eHZ6REswNDYyOFUtVHJDYk16WTFORUxBMmJIUmVrT1c5djNQUVdjOTNGMWdXYzAzUGtxSmhETUZnWXVleVY5dXZzQVVrTW90WV93TkI4TUc3TFpQQjVpejVYcngtOXRTQQ",
@@ -4271,6 +4273,14 @@
     "published": 1798462260,
     "source": "Search Engine Roundtable",
     "title": "Google Algorithm Updates 2026 Infographic"
+   },
+   {
+    "found_at": 1798468936.432209,
+    "gist": "",
+    "link": "https://news.google.com/rss/articles/CBMiekFVX3lxTE41c1hmeU5nVlh6ZzRSbTZRdXQ5bDg3YlR4ZklySWZmWHVKUzFFTVF4X0stNWNZOVhtdGJMdHlzaVJBMXQ3dHhNMzNJQm9yc0NjM0VxQ3VtTE1WanJNUENYT2swZ25WRld4aXpOZ1RsSWNQUkdsRWM2V29R?oc=5",
+    "published": 1798464228,
+    "source": "Search Engine Land",
+    "title": "- Search Engine Land"
    }
   ]
  },
