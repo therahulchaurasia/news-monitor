@@ -3962,6 +3962,7 @@
  },
  "The Verge AI": {
   "seen": [
+   "https://www.theverge.com/?p=1062867",
    "https://www.theverge.com/?p=1062169",
    "https://www.theverge.com/?p=1062023",
    "https://www.theverge.com/?p=1061012",
@@ -4053,7 +4054,9 @@
    "https://www.theverge.com/?p=1051811"
   ]
  },
- "_backoff": {},
+ "_backoff": {
+  "Search Engine Land": 1798474559.2723598
+ },
  "_digest_last_sent_ai": "2026-12-28",
  "_digest_last_sent_seo": "2026-12-28",
  "_digest_pending": {
@@ -4185,6 +4188,14 @@
     "published": 1798462800,
     "source": "The Verge AI",
     "title": "I\u2019m ready to hand my inbox over to AI"
+   },
+   {
+    "found_at": 1798470959.2723598,
+    "gist": "President Donald Trump says he won't sign an export control bill limiting China's access to advanced AI chips, but will allow it to become law, as reported earlier by CNBC. In a Truth Social post on Sunday, Trump writes\u2026",
+    "link": "https://www.theverge.com/ai-artificial-intelligence/1062867/trump-export-controls-modernization-act",
+    "published": 1798470790,
+    "source": "The Verge AI",
+    "title": "Trump refuses to sign tougher AI export control bill \u2014 but will let it become law"
    }
   ],
   "seo": [
