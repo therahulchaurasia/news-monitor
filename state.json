@@ -394,6 +394,7 @@
  },
  "Hacker News (500+ points)": {
   "seen": [
+   "https://news.ycombinator.com/item?id=51093837",
    "https://news.ycombinator.com/item?id=51083354",
    "https://news.ycombinator.com/item?id=51086611",
    "https://news.ycombinator.com/item?id=51079241",
@@ -3826,6 +3827,7 @@
  },
  "TechCrunch AI": {
   "seen": [
+   "https://techcrunch.com/?p=3203814",
    "https://techcrunch.com/?p=3202321",
    "https://techcrunch.com/?p=3203733",
    "https://techcrunch.com/?p=3203724",
@@ -4210,6 +4212,14 @@
     "published": 1798489981,
     "source": "TechCrunch AI",
     "title": "When OpenAI ships your roadmap: 5 lessons for AI founders in 2027"
+   },
+   {
+    "found_at": 1798497077.091635,
+    "gist": "AI hasn't brought a job apocalypse yet, but it's squeezing junior programmers while creating construction work and, potentially, more demand for people to defend against cyber threats.",
+    "link": "https://techcrunch.com/2026/12/28/ais-gift-to-workers-in-2027-could-be-more-security-holes-to-patch/",
+    "published": 1798497028,
+    "source": "TechCrunch AI",
+    "title": "AI\u2019s gift to workers in 2027 could be more security holes to patch"
    }
   ],
   "seo": [
