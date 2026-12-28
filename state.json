@@ -3249,6 +3249,7 @@
  },
  "Ramp blog": {
   "seen": [
+   "https://ramp.com/blog/fpa-best-practices",
    "https://ramp.com/blog/enterprise-spend-management-for-controllers",
    "https://ramp.com/blog/pay-invoice-with-credit-card",
    "https://ramp.com/blog/ramp-at-78-billion",
@@ -3307,6 +3308,7 @@
  },
  "Search Engine Journal": {
   "seen": [
+   "https://www.searchenginejournal.com/google-ads-guide-how-to-set-up-run-and-optimize-campaigns/568028/",
    "https://www.searchenginejournal.com/i-fact-checked-6-think-with-google-articles/602296/",
    "https://www.searchenginejournal.com/googles-new-topic-discovery-algorithm-for-classifying-shopping-queries/603110/",
    "https://www.searchenginejournal.com/anthropic-confirms-claude-desktop-spying-was-a-test/603119/",
@@ -4281,6 +4283,14 @@
     "published": 1798464228,
     "source": "Search Engine Land",
     "title": "- Search Engine Land"
+   },
+   {
+    "found_at": 1798470095.4259505,
+    "gist": "Google Ads looks very different in 2027. Learn how the auction works, when to use each campaign type, and how to set budgets and bids.",
+    "link": "https://www.searchenginejournal.com/google-ads-guide-how-to-set-up-run-and-optimize-campaigns/568028/",
+    "published": 1798470013,
+    "source": "Search Engine Journal",
+    "title": "Google Ads Guide: How To Set Up, Run, And Optimize Campaigns"
    }
   ]
  },
