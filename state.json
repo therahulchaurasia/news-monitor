@@ -96,6 +96,7 @@
  },
  "GitHub trending": {
   "seen": [
+   "https://github.com/yushui2022/Moltskin-Browser",
    "https://github.com/Panniantong/Agent-Reach",
    "https://github.com/openai/whisper",
    "https://github.com/HeyPuter/everything",
@@ -4130,6 +4131,14 @@
     "published": 1797597692,
     "source": "Product Hunt",
     "title": "AI Engineering from Scratch"
+   },
+   {
+    "found_at": 1798446674.1141353,
+    "gist": "Open-source anti-detect fingerprint browser built on patched Chromium \u2014 isolated profiles, proxies & local runtime for AI agents (Claude, GPT/Codex, Antigravity & MCP). https://moltskin.org/zh/ Open-Source Anti-Detect\u2026",
+    "link": "https://github.com/yushui2022/Moltskin-Browser",
+    "published": null,
+    "source": "GitHub trending",
+    "title": "yushui2022/Moltskin-Browser"
    }
   ],
   "seo": [
