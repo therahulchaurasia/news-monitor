@@ -3945,8 +3945,8 @@
   ]
  },
  "The Verge AI": {
-  "last_checked": 1798263072.5434442,
   "seen": [
+   "https://www.theverge.com/?p=1061012",
    "https://www.theverge.com/?p=1057707",
    "https://www.theverge.com/?p=1062692",
    "https://www.theverge.com/?p=1062683",
@@ -4145,6 +4145,14 @@
     "published": null,
     "source": "GitHub trending",
     "title": "yushui2022/Moltskin-Browser"
+   },
+   {
+    "found_at": 1798459290.910864,
+    "gist": "Whatever it is we're trying to achieve with AI, it feels like we're not doing it fast enough. We hear so much about the great AI race - the wonderfully versatile excuse for everything from spending extraordinary sums of\u2026",
+    "link": "https://www.theverge.com/ai-artificial-intelligence/1061012/ai-race-rush-openai-anthropic-win",
+    "published": 1798459200,
+    "source": "The Verge AI",
+    "title": "The AI race to where?"
    }
   ],
   "seo": [
