@@ -3399,8 +3399,8 @@
   ]
  },
  "Search Engine Land": {
-  "last_checked": 1798263072.5434442,
   "seen": [
+   "CBMickFVX3lxTE1ieV9wNkRvMm00eHZ6REswNDYyOFUtVHJDYk16WTFORUxBMmJIUmVrT1c5djNQUVdjOTNGMWdXYzAzUGtxSmhETUZnWXVleVY5dXZzQVVrTW90WV93TkI4TUc3TFpQQjVpejVYcngtOXRTQQ",
    "CBMikgFBVV95cUxNNUY4dHVyZ184Z0RZODViUFYxbnBqVFAxcVBPNHVsR3ZGQjd5UjliOV9wdmlvLUhpU1VkdUJlNnNOb3p5U0RTdlVlUmF3VW5yQ21Mbi16UjA1VkR0UjdUN2RibkluTmxPRExzQUdubklfWC10NVNhelo1bUJDYnpnQm5hWWxQWEF2Z3VpcXhPWE04dw",
    "CBMijwFBVV95cUxOREVwQnp6VWhVd0dsN3pEejgwMkFuS0hGM1k4RVIwdGZoZGxCMkFramkzT2R1NE9Mak9YODhLbzNyLU1sSzBhek5rNWVYQjhiaGhxb1BkRllRQllkNDV4UldaZWZzeEIxWTJEeUdnT3pUWDZZUVNnZ3hDYzZ3N05XOWV3dTByVDgxWUdTT0FHcw",
    "CBMiiwFBVV95cUxNOUZhUnVaQWk3SjZCWjFPSFlDR0F3bWZNRnlhU2x0RFhxZzFLb0V6OGFsc1g1ODVtM2VJbFltNDdTZkNmNWZzMlAyakZITGpoWWJJU05EZVUtZG4yY2xYYm5WVDBEMmwySXBYV25VOGh0N2VPc2dCN0NQTm44OEd4amFaVlAydFFzbjhn",
@@ -4022,7 +4022,16 @@
  "_digest_last_sent_seo": "2026-12-28",
  "_digest_pending": {
   "ai": [],
-  "seo": []
+  "seo": [
+   {
+    "found_at": 1798436751.7923925,
+    "gist": "",
+    "link": "https://news.google.com/rss/articles/CBMickFVX3lxTE1ieV9wNkRvMm00eHZ6REswNDYyOFUtVHJDYk16WTFORUxBMmJIUmVrT1c5djNQUVdjOTNGMWdXYzAzUGtxSmhETUZnWXVleVY5dXZzQVVrTW90WV93TkI4TUc3TFpQQjVpejVYcngtOXRTQQ?oc=5",
+    "published": 1798032339,
+    "source": "Search Engine Land",
+    "title": "Mastering social media content creation: Your complete guide"
+   }
+  ]
  },
  "_reminder_noon": "2026-12-27",
  "_reminder_six": "2026-12-27"
