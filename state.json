@@ -393,6 +393,7 @@
  },
  "Hacker News (500+ points)": {
   "seen": [
+   "https://news.ycombinator.com/item?id=51081074",
    "https://news.ycombinator.com/item?id=51083345",
    "https://news.ycombinator.com/item?id=51080048",
    "https://news.ycombinator.com/item?id=51072336",
@@ -3948,6 +3949,7 @@
  },
  "The Verge AI": {
   "seen": [
+   "https://www.theverge.com/?p=1062023",
    "https://www.theverge.com/?p=1061012",
    "https://www.theverge.com/?p=1057707",
    "https://www.theverge.com/?p=1062692",
@@ -4153,6 +4155,14 @@
     "published": 1798459200,
     "source": "The Verge AI",
     "title": "The AI race to where?"
+   },
+   {
+    "found_at": 1798461955.0642009,
+    "gist": "AI writing is everywhere: on fanfiction websites and the opinion pages of major newspapers, in small literary journals you've never heard of, and magazines you have. Publishers are pulling books whose authors have been\u2026",
+    "link": "https://www.theverge.com/tech/1062023/pangram-ai-writing-2026",
+    "published": 1798461000,
+    "source": "The Verge AI",
+    "title": "The year AI broke our faith in the written world"
    }
   ],
   "seo": [
