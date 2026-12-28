@@ -3301,6 +3301,7 @@
  },
  "Search Engine Journal": {
   "seen": [
+   "https://www.searchenginejournal.com/googles-new-topic-discovery-algorithm-for-classifying-shopping-queries/603110/",
    "https://www.searchenginejournal.com/anthropic-confirms-claude-desktop-spying-was-a-test/603119/",
    "https://www.searchenginejournal.com/google-christmas-wish-list-2026/602044/",
    "https://www.searchenginejournal.com/openai-explains-how-chatgpt-search-ranks-web-results/603007/",
@@ -4160,6 +4161,14 @@
     "published": 1798451989,
     "source": "Search Engine Journal",
     "title": "Anthropic Confirms Claude Desktop Spying Was A Test"
+   },
+   {
+    "found_at": 1798453879.0577521,
+    "gist": "Google developed a new way to categorize shopping queries that offers insights into how AI search understands user intent.",
+    "link": "https://www.searchenginejournal.com/googles-new-topic-discovery-algorithm-for-classifying-shopping-queries/603110/",
+    "published": 1798453064,
+    "source": "Search Engine Journal",
+    "title": "Google\u2019s New Topic Discovery Algorithm For Classifying Shopping Queries"
    }
   ]
  },
