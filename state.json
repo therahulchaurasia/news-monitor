@@ -3249,6 +3249,7 @@
  },
  "Ramp blog": {
   "seen": [
+   "https://ramp.com/blog/accounting-for-startups",
    "https://ramp.com/blog/fpa-best-practices",
    "https://ramp.com/blog/enterprise-spend-management-for-controllers",
    "https://ramp.com/blog/pay-invoice-with-credit-card",
@@ -3584,6 +3585,7 @@
  },
  "Search Engine Roundtable": {
   "seen": [
+   "https://www.seroundtable.com/recap-12-28-2026-42866.html",
    "https://www.seroundtable.com/google-2026-algorithm-updates-infographic-42801.html",
    "https://www.seroundtable.com/tools-affiliate-content-problem-42856.html",
    "https://www.seroundtable.com/google-ads-unicode-42857.html",
@@ -4302,6 +4304,14 @@
     "published": 1798470013,
     "source": "Search Engine Journal",
     "title": "Google Ads Guide: How To Set Up, Run, And Optimize Campaigns"
+   },
+   {
+    "found_at": 1798473696.8705807,
+    "gist": "Here is a recap of what happened in the search forums today...",
+    "link": "https://www.seroundtable.com/recap-12-28-2026-42866.html",
+    "published": 1798470000,
+    "source": "Search Engine Roundtable",
+    "title": "Daily Search Forum Recap: December 28, 2026"
    }
   ]
  },
