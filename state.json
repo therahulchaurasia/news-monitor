@@ -3573,6 +3573,8 @@
  },
  "Search Engine Roundtable": {
   "seen": [
+   "https://www.seroundtable.com/google-image-traffic-drop-site-quality-42861.html",
+   "https://www.seroundtable.com/google-ai-overviews-and-ai-mode-autocomplete-42860.html",
    "https://www.seroundtable.com/google-new-years-2027-fireworks-42867.html",
    "https://www.seroundtable.com/reports-google-business-profile-suspensions-42863.html",
    "https://www.seroundtable.com/recap-12-25-2026-42858.html",
@@ -4185,9 +4187,25 @@
     "published": 1798455720,
     "source": "Search Engine Roundtable",
     "title": "Google New Years 2027 Fireworks Are Live"
+   },
+   {
+    "found_at": 1798461080.130169,
+    "gist": "A website documented how it, along with others, lost all its Google Image Search traffic on February 24, 2026, and that several months later, the traffic has not returned. Google's John Mueller replied to the post with\u2026",
+    "link": "https://www.seroundtable.com/google-image-traffic-drop-site-quality-42861.html",
+    "published": 1798460460,
+    "source": "Search Engine Roundtable",
+    "title": "A Site Loses All Image Traffic, Google Says Focus On Overall Site Quality"
+   },
+   {
+    "found_at": 1798461080.130169,
+    "gist": "Google seems to have rolled out autocomplete search suggestions as you type in the AI Overview and AI Mode follow-up search box, the Ask Anything box. This seemed to have started rolling out more widely on Christmas\u2026",
+    "link": "https://www.seroundtable.com/google-ai-overviews-and-ai-mode-autocomplete-42860.html",
+    "published": 1798459860,
+    "source": "Search Engine Roundtable",
+    "title": "Google Adds Autocomplete To AI Overviews & AI Mode"
    }
   ]
  },
  "_reminder_noon": "2026-12-28",
- "_reminder_six": "2026-12-27"
+ "_reminder_six": "2026-12-28"
 }
