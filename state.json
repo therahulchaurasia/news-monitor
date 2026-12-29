@@ -396,6 +396,7 @@
  },
  "Hacker News (500+ points)": {
   "seen": [
+   "https://news.ycombinator.com/item?id=51093899",
    "https://news.ycombinator.com/item?id=51092981",
    "https://news.ycombinator.com/item?id=51097445",
    "https://news.ycombinator.com/item?id=51093131",
@@ -3471,6 +3472,7 @@
  },
  "Search Engine Land": {
   "seen": [
+   "CBMicEFVX3lxTFAyX0pGUlRHdGlXbHJESnlPWklsLTNKZWNWbHUyclBveWxyUms1YnpySVNlb3pKZ0RlV01EYUU5NFhBaDhpYVlJVmRSSXBGRTJGLTFNT09oT0tLTlhFeXJ3M1ZadnZfYzRrd0Z2WENZY0o",
    "CBMiZkFVX3lxTE1yU05KSVNSS3hfYXhHWm5iNG5NMW1veHE1VlgwczRoMmg1aXFIZWpLUHlqcUhHdmdMdFdhNTdWNTdfUkNPMG51SXMtbnR1Q2dXRGR4R2s4NFFtMGFtUExHOUhpSUhpZw",
    "CBMiekFVX3lxTE41c1hmeU5nVlh6ZzRSbTZRdXQ5bDg3YlR4ZklySWZmWHVKUzFFTVF4X0stNWNZOVhtdGJMdHlzaVJBMXQ3dHhNMzNJQm9yc0NjM0VxQ3VtTE1WanJNUENYT2swZ25WRld4aXpOZ1RsSWNQUkdsRWM2V29R",
    "CBMidEFVX3lxTE1KQ1BJZ2pqN181OU5XaFJkcFdteG5PdHlTdE9FRlpNVGxfZzkwcXZaX25rM0ZUZWJ1djI4ZEQ1STNtTmE0NUE3VXhCdjRzNUpJQkN0YVp2TkEzWG8xUWk0QkhKbFQyb2ExeWtxajRVS1NVVnFK",
@@ -4017,6 +4019,8 @@
  },
  "The Verge AI": {
   "seen": [
+   "https://www.theverge.com/?p=1058674",
+   "https://www.theverge.com/?p=1062287",
    "https://www.theverge.com/?p=1063167",
    "https://www.theverge.com/?p=1062867",
    "https://www.theverge.com/?p=1062169",
@@ -4110,9 +4114,7 @@
    "https://www.theverge.com/?p=1051811"
   ]
  },
- "_backoff": {
-  "Search Engine Land": 1798549296.8071063
- },
+ "_backoff": {},
  "_digest_last_sent_ai": "2026-12-29",
  "_digest_last_sent_seo": "2026-12-29",
  "_digest_pending": {
@@ -4404,6 +4406,26 @@
     "published": 1798542689,
     "source": "The Verge AI",
     "title": "Anthropic removes Claude feature that silently scanned your devices"
+   },
+   {
+    "extra_link": null,
+    "found_at": 1798550163.4722524,
+    "gist": "Claude's version of Google Docs makes perfect sense. If you spend a lot of time with Claude at work, and I know people who do, then why not have a handy place to build shareable documents right alongside the chatbot?\u2026",
+    "link": "https://www.theverge.com/ai-artificial-intelligence/1058674/claude-docs-slides-office-suite-ai-slop",
+    "note": "",
+    "published": 1798549200,
+    "source": "The Verge AI",
+    "title": "Claude\u2019s office suite is a logical step toward workplace slopification"
+   },
+   {
+    "extra_link": null,
+    "found_at": 1798550163.4722524,
+    "gist": "Democrats talked a big game in the 2026 midterm elections about Big Tech and AI regulation. Come January 3rd, they'll get a chance to put those plans into action. The election was dominated by messaging about\u2026",
+    "link": "https://www.theverge.com/policy/1062287/democrats-congress-tech-policy-ai-data-centers",
+    "note": "",
+    "published": 1798549200,
+    "source": "The Verge AI",
+    "title": "A guide to Congress\u2019 big plans for Big Tech"
    }
   ],
   "seo": [
@@ -4486,6 +4508,16 @@
     "published": 1798549215,
     "source": "Search Engine Journal",
     "title": "AI Visibility Is The New Vanity Metric \u2013 How To Prove Revenue Instead"
+   },
+   {
+    "extra_link": null,
+    "found_at": 1798550163.4722524,
+    "gist": "",
+    "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTFAyX0pGUlRHdGlXbHJESnlPWklsLTNKZWNWbHUyclBveWxyUms1YnpySVNlb3pKZ0RlV01EYUU5NFhBaDhpYVlJVmRSSXBGRTJGLTFNT09oT0tLTlhFeXJ3M1ZadnZfYzRrd0Z2WENZY0o?oc=5",
+    "note": "",
+    "published": 1798549200,
+    "source": "Search Engine Land",
+    "title": "Top 10 PPC expert columns of 2026"
    }
   ]
  },
