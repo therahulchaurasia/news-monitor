@@ -3365,6 +3365,7 @@
  },
  "Search Engine Journal": {
   "seen": [
+   "https://www.searchenginejournal.com/google-confirms-gemini-code-theft-and-anti-distillation-sampling/603156/",
    "https://www.searchenginejournal.com/social-media/the-top-10-social-media-sites-platforms/",
    "https://www.searchenginejournal.com/ai-visibility-is-the-new-vanity-metric-how-to-prove-revenue-instead/601662/",
    "https://www.searchenginejournal.com/wordpress-ecosystem-in-2027-will-be-shaped-by-these-5-trends/603146/",
@@ -4632,6 +4633,16 @@
     "published": 1798567380,
     "source": "Search Engine Roundtable",
     "title": "Google: A Lot Of Weird / Questionable Stuff Is Hosted On Github Domain"
+   },
+   {
+    "extra_link": null,
+    "found_at": 1798579884.466835,
+    "gist": "Google confirms the theft of AI model code and describes measures it takes to prevent the unauthorized replication of its AI capabilities.",
+    "link": "https://www.searchenginejournal.com/google-confirms-gemini-code-theft-and-anti-distillation-sampling/603156/",
+    "note": "",
+    "published": 1798579548,
+    "source": "Search Engine Journal",
+    "title": "Google Confirms Gemini Code Theft And Anti-Distillation Sampling"
    }
   ]
  },
