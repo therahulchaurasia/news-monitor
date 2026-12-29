@@ -165,6 +165,8 @@
  },
  "Google AI": {
   "seen": [
+   "https://blog.google/innovation-and-ai/technology/ai/google-announcements-recap-2026/",
+   "https://blog.google/innovation-and-ai/technology/ai/google-ai-updates-december-2026/",
    "https://blog.google/products-and-platforms/products/search/new-years-resolutions-tips-2027/",
    "https://blog.google/innovation-and-ai/technology/ai/google-ai-tips-2026/",
    "https://blog.google/innovation-and-ai/technology/ai/2026-google-year-in-review/",
@@ -321,6 +323,8 @@
  },
  "Google Gemini": {
   "seen": [
+   "https://blog.google/innovation-and-ai/technology/ai/google-announcements-recap-2026/",
+   "https://blog.google/innovation-and-ai/technology/ai/google-ai-updates-december-2026/",
    "https://blog.google/innovation-and-ai/models-and-research/google-deepmind/gemini-post-training-qa-melvin-johnson/",
    "https://blog.google/innovation-and-ai/technology/ai/google-ai-tips-2026/",
    "https://blog.google/innovation-and-ai/models-and-research/gemini-models/introducing-gemini-helium/",
@@ -3359,6 +3363,7 @@
  },
  "Search Engine Journal": {
   "seen": [
+   "https://www.searchenginejournal.com/social-media/the-top-10-social-media-sites-platforms/",
    "https://www.searchenginejournal.com/ai-visibility-is-the-new-vanity-metric-how-to-prove-revenue-instead/601662/",
    "https://www.searchenginejournal.com/wordpress-ecosystem-in-2027-will-be-shaped-by-these-5-trends/603146/",
    "https://www.searchenginejournal.com/essential-wordpress-plugins-worth-installing-in-2027/599502/",
@@ -4582,6 +4587,16 @@
     "published": 1798556400,
     "source": "Search Engine Roundtable",
     "title": "Daily Search Forum Recap: December 29, 2026"
+   },
+   {
+    "extra_link": null,
+    "found_at": 1798567315.7272072,
+    "gist": "Compare the biggest social media networks by user reach, monetization power, and opportunities for brand growth.",
+    "link": "https://www.searchenginejournal.com/social-media/the-top-10-social-media-sites-platforms/",
+    "note": "",
+    "published": 1798567203,
+    "source": "Search Engine Journal",
+    "title": "The Top 10 Social Media Sites & Platforms"
    }
   ]
  },
