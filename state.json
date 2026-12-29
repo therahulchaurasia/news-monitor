@@ -3290,6 +3290,7 @@
  },
  "Ramp blog": {
   "seen": [
+   "https://ramp.com/blog/accounts-payable/2-way-match",
    "https://ramp.com/blog/accounts-payable/accounts-payable-outsourcing",
    "https://ramp.com/blog/accounts-payable/4-way-match",
    "https://ramp.com/blog/accounting-for-startups",
@@ -3633,6 +3634,7 @@
  },
  "Search Engine Roundtable": {
   "seen": [
+   "https://www.seroundtable.com/google-publisher-center-updates-42847.html",
    "https://www.seroundtable.com/google-ai-mode-location-tags-on-product-images-42799.html",
    "https://www.seroundtable.com/google-ads-lead-form-assets-doc-42802.html",
    "https://www.seroundtable.com/google-shopping-participating-sites-42850.html",
@@ -4518,6 +4520,16 @@
     "published": 1798549200,
     "source": "Search Engine Land",
     "title": "Top 10 PPC expert columns of 2026"
+   },
+   {
+    "extra_link": null,
+    "found_at": 1798552888.8886151,
+    "gist": "Google made a number of updates to the Google Publisher Center help documentation right before Christmas that cover changes and more details on pricing and access limitation, paywall and contribution monetization\u2026",
+    "link": "https://www.seroundtable.com/google-publisher-center-updates-42847.html",
+    "note": "",
+    "published": 1798548660,
+    "source": "Search Engine Roundtable",
+    "title": "Google Publisher Center Updates To Pricing & Access, Paywall & Contributions & CTAs"
    }
   ]
  },
