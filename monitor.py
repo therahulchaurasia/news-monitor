@@ -183,10 +183,27 @@ def items_from_feed(source):
         if not item_id or not title or title.endswith(" Archives"):
             continue
         stamp = entry.get("published_parsed") or entry.get("updated_parsed")
-        items.append({"id": item_id, "title": title, "link": link,
-                      "gist": make_gist(entry.get("summary", ""), title),
-                      "published": calendar.timegm(stamp) if stamp else None})
+        item = {"id": item_id, "title": title, "link": link,
+                "gist": make_gist(entry.get("summary", ""), title),
+                "published": calendar.timegm(stamp) if stamp else None}
+        product_hunt_launch(item)
+        items.append(item)
     return items
+
+
+def product_hunt_launch(item):
+    """Product Hunt's feed links to the product page, which is the same for
+    every launch of a product and may not show this one. Link the title to the
+    launch's own /r/p/<id> link (it opens the product's website), keep the
+    Product Hunt page as a second link, and show the launch date."""
+    launch = re.fullmatch(r"tag:www\.producthunt\.com,\d+:Post/(\d+)", item["id"])
+    if not launch:
+        return
+    item["extra_link"] = ["Product Hunt page", item["link"]]
+    item["link"] = f"https://www.producthunt.com/r/p/{launch.group(1)}"
+    if item["published"]:
+        day = dt.datetime.fromtimestamp(item["published"], dt.timezone.utc)
+        item["note"] = f"PH, {day:%b} {day.day}"
 
 
 def items_from_page(source):
@@ -263,16 +280,31 @@ def visible_length(text):
 MESSAGE_LIMIT = 3900  # a little under Telegram's 4096
 
 
+def item_block(item, full=True):
+    """One post as Telegram HTML: linked title, optional note like (PH, Dec 27),
+    then (if full) the summary and any second link."""
+    title = html.escape(item["title"])
+    link = html.escape(item["link"], quote=True)
+    block = f'• <a href="{link}">{title}</a>' if link else f"• {title}"
+    if item.get("note"):
+        block += f" ({html.escape(item['note'])})"
+    extra = item.get("extra_link")
+    if full:
+        if item.get("gist"):
+            block += f"\n   <i>{html.escape(item['gist'])}</i>"
+        if extra:
+            block += f'\n   <a href="{html.escape(extra[1], quote=True)}">{html.escape(extra[0])}</a>'
+    elif extra:
+        block += f' · <a href="{html.escape(extra[1], quote=True)}">{html.escape(extra[0])}</a>'
+    return block
+
+
 def format_alerts(source_name, items, icon="🆕"):
     """Build Telegram messages, splitting before the 4096-character limit."""
     header = f"{icon} <b>{html.escape(source_name)}</b>"
     messages, current = [], header
     for item in items:
-        title = html.escape(item["title"])
-        link = html.escape(item["link"], quote=True)
-        block = f'• <a href="{link}">{title}</a>' if link else f"• {title}"
-        if item.get("gist"):
-            block += f"\n   <i>{html.escape(item['gist'])}</i>"
+        block = item_block(item)
         if visible_length(current) + visible_length(block) + 2 > MESSAGE_LIMIT:
             messages.append(current)
             current = header + " (cont.)"
@@ -336,21 +368,14 @@ def format_digest(items, title):
         heading = f"<b>{html.escape(source)}</b>"
         current += "\n\n" + heading
         for item in group:
-            name = html.escape(item["title"])
-            link = html.escape(item["link"], quote=True)
-            block = f'• <a href="{link}">{name}</a>' if link else f"• {name}"
-            if item.get("gist"):
-                block += f"\n   <i>{html.escape(item['gist'])}</i>"
-            add(block, heading)
+            add(item_block(item), heading)
     if short:
         current += f"\n\n➕ <b>Also new today ({len(short)})</b>"
         for source, group in group_by_source(short):
             heading = f"<i>{html.escape(source)}</i>"
             current += "\n\n" + heading
             for item in group:
-                name = html.escape(item["title"])
-                link = html.escape(item["link"], quote=True)
-                add(f'• <a href="{link}">{name}</a>' if link else f"• {name}", heading)
+                add(item_block(item, full=False), heading)
     messages.append(current)
     return messages
 
@@ -364,8 +389,12 @@ def digest_markdown(items, title):
         lines += [f"## {source}", ""]
         for item in group:
             line = f"- [{clean(item['title'])}]({item['link']})"
+            if item.get("note"):
+                line += f" ({item['note']})"
             if item.get("gist"):
                 line += f": {item['gist']}"
+            if item.get("extra_link"):
+                line += f" [{item['extra_link'][0]}]({item['extra_link'][1]})"
             lines.append(line)
         lines.append("")
     return "\n".join(lines)
@@ -547,6 +576,7 @@ def main():
             for item in queued:
                 queue.append({"source": name, "title": item["title"], "link": item["link"],
                               "gist": item.get("gist", ""), "published": item.get("published"),
+                              "note": item.get("note", ""), "extra_link": item.get("extra_link"),
                               "found_at": now})
             print(f"[queued] {name}: {len(queued)} held for the {channel} digest")
 
