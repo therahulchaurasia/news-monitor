@@ -400,6 +400,7 @@
  },
  "Hacker News (500+ points)": {
   "seen": [
+   "https://news.ycombinator.com/item?id=51101985",
    "https://news.ycombinator.com/item?id=51104148",
    "https://news.ycombinator.com/item?id=51102198",
    "https://news.ycombinator.com/item?id=51104011",
@@ -3646,6 +3647,7 @@
  },
  "Search Engine Roundtable": {
   "seen": [
+   "https://www.seroundtable.com/google-weird-questionable-github-42871.html",
    "https://www.seroundtable.com/recap-12-29-2026-42869.html",
    "https://www.seroundtable.com/google-publisher-center-updates-42847.html",
    "https://www.seroundtable.com/google-ai-mode-location-tags-on-product-images-42799.html",
@@ -4132,7 +4134,9 @@
    "https://www.theverge.com/?p=1051811"
   ]
  },
- "_backoff": {},
+ "_backoff": {
+  "Search Engine Land": 1798574489.4427183
+ },
  "_digest_last_sent_ai": "2026-12-29",
  "_digest_last_sent_seo": "2026-12-29",
  "_digest_pending": {
@@ -4596,6 +4600,16 @@
     "published": 1798567203,
     "source": "Search Engine Journal",
     "title": "The Top 10 Social Media Sites & Platforms"
+   },
+   {
+    "extra_link": null,
+    "found_at": 1798570889.4427183,
+    "gist": "Google's John Mueller wrote on a Reddit thread that it probably isn't best to host your content on a Github domain because, as he wrote, \"there's a lot of weird / questionable stuff hosted on a Github domain.\" John\u2026",
+    "link": "https://www.seroundtable.com/google-weird-questionable-github-42871.html",
+    "note": "",
+    "published": 1798567380,
+    "source": "Search Engine Roundtable",
+    "title": "Google: A Lot Of Weird / Questionable Stuff Is Hosted On Github Domain"
    }
   ]
  },
