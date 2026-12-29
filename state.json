@@ -3291,6 +3291,7 @@
  },
  "Ramp blog": {
   "seen": [
+   "https://ramp.com/blog/procurement-documents",
    "https://ramp.com/blog/cash-flow-forecasting",
    "https://ramp.com/blog/accounts-payable/2-way-match",
    "https://ramp.com/blog/accounts-payable/accounts-payable-outsourcing",
@@ -3636,6 +3637,7 @@
  },
  "Search Engine Roundtable": {
   "seen": [
+   "https://www.seroundtable.com/recap-12-29-2026-42869.html",
    "https://www.seroundtable.com/google-publisher-center-updates-42847.html",
    "https://www.seroundtable.com/google-ai-mode-location-tags-on-product-images-42799.html",
    "https://www.seroundtable.com/google-ads-lead-form-assets-doc-42802.html",
@@ -4545,6 +4547,16 @@
     "published": 1798548660,
     "source": "Search Engine Roundtable",
     "title": "Google Publisher Center Updates To Pricing & Access, Paywall & Contributions & CTAs"
+   },
+   {
+    "extra_link": null,
+    "found_at": 1798560034.2157412,
+    "gist": "Here is a recap of what happened in the search forums today...",
+    "link": "https://www.seroundtable.com/recap-12-29-2026-42869.html",
+    "note": "",
+    "published": 1798556400,
+    "source": "Search Engine Roundtable",
+    "title": "Daily Search Forum Recap: December 29, 2026"
    }
   ]
  },
