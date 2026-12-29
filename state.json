@@ -396,6 +396,7 @@
  },
  "Hacker News (500+ points)": {
   "seen": [
+   "https://news.ycombinator.com/item?id=51097527",
    "https://news.ycombinator.com/item?id=51093899",
    "https://news.ycombinator.com/item?id=51092981",
    "https://news.ycombinator.com/item?id=51097445",
@@ -4021,6 +4022,7 @@
  },
  "The Verge AI": {
   "seen": [
+   "https://www.theverge.com/?p=1063188",
    "https://www.theverge.com/?p=1058674",
    "https://www.theverge.com/?p=1062287",
    "https://www.theverge.com/?p=1063167",
@@ -4428,6 +4430,16 @@
     "published": 1798549200,
     "source": "The Verge AI",
     "title": "A guide to Congress\u2019 big plans for Big Tech"
+   },
+   {
+    "extra_link": null,
+    "found_at": 1798553755.7256525,
+    "gist": "Sony may have been using personal data it automatically collects from PlayStation accounts to train its AI systems for the last few months despite informing users of the change only last week. According to a\u2026",
+    "link": "https://www.theverge.com/games/1063188/sony-playstation-policy-update-ai-training",
+    "note": "",
+    "published": 1798552634,
+    "source": "The Verge AI",
+    "title": "PlayStation has been training AI on your personal data for months"
    }
   ],
   "seo": [
