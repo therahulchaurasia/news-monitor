@@ -3892,6 +3892,7 @@
  },
  "TechCrunch AI": {
   "seen": [
+   "https://techcrunch.com/?p=3202350",
    "https://techcrunch.com/?p=2942343",
    "https://techcrunch.com/?p=3202869",
    "https://techcrunch.com/?p=3203814",
@@ -4487,6 +4488,16 @@
     "published": 1798575875,
     "source": "Simon Willison",
     "title": "Datasette video advent calendar retrospective"
+   },
+   {
+    "extra_link": null,
+    "found_at": 1798577153.6248136,
+    "gist": "XPeng founder and CEO Xiaopeng He told TechCrunch that he expects the company\u2019s humanoid robotics business to generate more profit than its automotive business within three to four years.",
+    "link": "https://techcrunch.com/2026/12/29/xpeng-ceo-says-humanoid-robots-could-become-more-profitable-than-its-cars/",
+    "note": "",
+    "published": 1798575300,
+    "source": "TechCrunch AI",
+    "title": "XPeng CEO says humanoid robots could become more profitable than its cars"
    }
   ],
   "seo": [
