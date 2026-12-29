@@ -2851,6 +2851,9 @@
  },
  "Product Hunt": {
   "seen": [
+   "tag:www.producthunt.com,2005:Post/1356710",
+   "tag:www.producthunt.com,2005:Post/1388941",
+   "tag:www.producthunt.com,2005:Post/1387672",
    "tag:www.producthunt.com,2005:Post/1387818",
    "tag:www.producthunt.com,2005:Post/1388229",
    "tag:www.producthunt.com,2005:Post/1389022",
@@ -3461,6 +3464,7 @@
  },
  "Search Engine Land": {
   "seen": [
+   "CBMiZkFVX3lxTE1yU05KSVNSS3hfYXhHWm5iNG5NMW1veHE1VlgwczRoMmg1aXFIZWpLUHlqcUhHdmdMdFdhNTdWNTdfUkNPMG51SXMtbnR1Q2dXRGR4R2s4NFFtMGFtUExHOUhpSUhpZw",
    "CBMiekFVX3lxTE41c1hmeU5nVlh6ZzRSbTZRdXQ5bDg3YlR4ZklySWZmWHVKUzFFTVF4X0stNWNZOVhtdGJMdHlzaVJBMXQ3dHhNMzNJQm9yc0NjM0VxQ3VtTE1WanJNUENYT2swZ25WRld4aXpOZ1RsSWNQUkdsRWM2V29R",
    "CBMidEFVX3lxTE1KQ1BJZ2pqN181OU5XaFJkcFdteG5PdHlTdE9FRlpNVGxfZzkwcXZaX25rM0ZUZWJ1djI4ZEQ1STNtTmE0NUE3VXhCdjRzNUpJQkN0YVp2TkEzWG8xUWk0QkhKbFQyb2ExeWtxajRVS1NVVnFK",
    "CBMirgFBVV95cUxQR0xoYmlXUXlVRUdMNk41Um1kMkRYTEhVY3o1ZVFEVzFJM2kxTU9mcVdHTkdnM2dEck5rcG1JYm4yS2VCYWRqek1yM0NuMTlKYXhOQldBbDIyY0prX000Nk5zc2JVSFo0SG5CREc2VFhkMEhqaWV4d0NHQ0llQ1VndG51NnVseWc3SGJCQUZHcEt1SXI5THN4ZXJ4aEN1N1pXMVNyMnlxeFRhbGZKOGc",
@@ -4094,9 +4098,7 @@
    "https://www.theverge.com/?p=1051811"
   ]
  },
- "_backoff": {
-  "Search Engine Land": 1798537557.4593189
- },
+ "_backoff": {},
  "_digest_last_sent_ai": "2026-12-29",
  "_digest_last_sent_seo": "2026-12-29",
  "_digest_pending": {
@@ -4300,6 +4302,45 @@
     "published": 1798529314,
     "source": "Product Hunt",
     "title": "Trinkets"
+   },
+   {
+    "extra_link": [
+     "Product Hunt page",
+     "https://www.producthunt.com/products/roque"
+    ],
+    "found_at": 1798537564.5502768,
+    "gist": "One workspace and shared memory for all your AI agents",
+    "link": "https://www.producthunt.com/r/p/1356710",
+    "note": "PH, Dec 11",
+    "published": 1797027699,
+    "source": "Product Hunt",
+    "title": "Roque"
+   },
+   {
+    "extra_link": [
+     "Product Hunt page",
+     "https://www.producthunt.com/products/nuko"
+    ],
+    "found_at": 1798537564.5502768,
+    "gist": "AI-friendly browser-based motion design tool",
+    "link": "https://www.producthunt.com/r/p/1388941",
+    "note": "PH, Dec 29",
+    "published": 1798526305,
+    "source": "Product Hunt",
+    "title": "Nuko"
+   },
+   {
+    "extra_link": [
+     "Product Hunt page",
+     "https://www.producthunt.com/products/latte"
+    ],
+    "found_at": 1798537564.5502768,
+    "gist": "Queue up Claude Code, close your laptop, go to bed",
+    "link": "https://www.producthunt.com/r/p/1387672",
+    "note": "PH, Dec 28",
+    "published": 1798469496,
+    "source": "Product Hunt",
+    "title": "Latte"
    }
   ],
   "seo": [
@@ -4312,6 +4353,16 @@
     "published": 1798502400,
     "source": "Google Search Central",
     "title": "Thank you, 2026! (With extra confetti and rubber chickens!)"
+   },
+   {
+    "extra_link": null,
+    "found_at": 1798537564.5502768,
+    "gist": "",
+    "link": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE1yU05KSVNSS3hfYXhHWm5iNG5NMW1veHE1VlgwczRoMmg1aXFIZWpLUHlqcUhHdmdMdFdhNTdWNTdfUkNPMG51SXMtbnR1Q2dXRGR4R2s4NFFtMGFtUExHOUhpSUhpZw?oc=5",
+    "note": "",
+    "published": 1798039830,
+    "source": "Search Engine Land",
+    "title": "11 awesome ChatGPT alternatives to try + 17 runner ups"
    }
   ]
  },
