@@ -3795,6 +3795,7 @@
  },
  "Simon Willison": {
   "seen": [
+   "https://simonwillison.net/2026/Dec/29/advent-calendar-retrospective/",
    "https://simonwillison.net/2026/Dec/27/git-repos-static/",
    "https://simonwillison.net/2026/Dec/27/endings-and-beginnings/",
    "https://simonwillison.net/2026/Dec/27/hn-51072289/",
@@ -4476,6 +4477,16 @@
     "published": 1798560300,
     "source": "TechCrunch AI",
     "title": "Nvidia\u2019s biggest startup bets since 2023, from AI labs to robots"
+   },
+   {
+    "extra_link": null,
+    "found_at": 1798576278.3213189,
+    "gist": "From December 1st to 25th I published a short daily video illustrating one of the features that we added to the Datasette ecosystem of tools over the course of 2026. I recorded 22 of these videos and Alex Garcia made\u2026",
+    "link": "https://simonwillison.net/2026/Dec/29/advent-calendar-retrospective/",
+    "note": "",
+    "published": 1798575875,
+    "source": "Simon Willison",
+    "title": "Datasette video advent calendar retrospective"
    }
   ],
   "seo": [
