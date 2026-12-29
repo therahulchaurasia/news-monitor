@@ -2848,6 +2848,22 @@
  },
  "Product Hunt": {
   "seen": [
+   "tag:www.producthunt.com,2005:Post/1387118",
+   "tag:www.producthunt.com,2005:Post/1387094",
+   "tag:www.producthunt.com,2005:Post/1376626",
+   "tag:www.producthunt.com,2005:Post/1320389",
+   "tag:www.producthunt.com,2005:Post/1385550",
+   "tag:www.producthunt.com,2005:Post/1382693",
+   "tag:www.producthunt.com,2005:Post/1388155",
+   "tag:www.producthunt.com,2005:Post/1384564",
+   "tag:www.producthunt.com,2005:Post/1388722",
+   "tag:www.producthunt.com,2005:Post/1388163",
+   "tag:www.producthunt.com,2005:Post/1368437",
+   "tag:www.producthunt.com,2005:Post/1388631",
+   "tag:www.producthunt.com,2005:Post/1387637",
+   "tag:www.producthunt.com,2005:Post/1387407",
+   "tag:www.producthunt.com,2005:Post/1365994",
+   "tag:www.producthunt.com,2005:Post/1384725",
    "tag:www.producthunt.com,2005:Post/1386770",
    "tag:www.producthunt.com,2005:Post/1369796",
    "tag:www.producthunt.com,2005:Post/1259002",
@@ -4077,7 +4093,136 @@
  "_digest_last_sent_ai": "2026-12-29",
  "_digest_last_sent_seo": "2026-12-29",
  "_digest_pending": {
-  "ai": [],
+  "ai": [
+   {
+    "found_at": 1798531290.2060616,
+    "gist": "Live English subtitles for Japanese TV, on your Google TV",
+    "link": "https://www.producthunt.com/products/jife",
+    "published": 1798450253,
+    "source": "Product Hunt",
+    "title": "Jife"
+   },
+   {
+    "found_at": 1798531290.2060616,
+    "gist": "Every post you saved. One library on your Mac",
+    "link": "https://www.producthunt.com/products/resaved",
+    "published": 1798449626,
+    "source": "Product Hunt",
+    "title": "Resaved"
+   },
+   {
+    "found_at": 1798531290.2060616,
+    "gist": "",
+    "link": "https://www.producthunt.com/products/poolside",
+    "published": 1797940366,
+    "source": "Product Hunt",
+    "title": "Poolside Desktop Assistant"
+   },
+   {
+    "found_at": 1798531290.2060616,
+    "gist": "Self-hosted AI operating system for your team and agents",
+    "link": "https://www.producthunt.com/products/neuralis",
+    "published": 1794925532,
+    "source": "Product Hunt",
+    "title": "Neuralis"
+   },
+   {
+    "found_at": 1798531290.2060616,
+    "gist": "Simple, open-source alternative to Crisp and Intercom",
+    "link": "https://www.producthunt.com/products/dinghy-2",
+    "published": 1798378024,
+    "source": "Product Hunt",
+    "title": "Dinghy Chat"
+   },
+   {
+    "found_at": 1798531290.2060616,
+    "gist": "",
+    "link": "https://www.producthunt.com/products/wee-woo",
+    "published": 1798222127,
+    "source": "Product Hunt",
+    "title": "Wee Woo"
+   },
+   {
+    "found_at": 1798531290.2060616,
+    "gist": "A typewriter diary for 2027 that never leaves your PC",
+    "link": "https://www.producthunt.com/products/geulsoe",
+    "published": 1798487209,
+    "source": "Product Hunt",
+    "title": "Geulsoe"
+   },
+   {
+    "found_at": 1798531290.2060616,
+    "gist": "",
+    "link": "https://www.producthunt.com/products/vessel-10",
+    "published": 1798326706,
+    "source": "Product Hunt",
+    "title": "Vessel"
+   },
+   {
+    "found_at": 1798531290.2060616,
+    "gist": "Open-source AI agent for secure computer automation",
+    "link": "https://www.producthunt.com/products/nvidia",
+    "published": 1798518780,
+    "source": "Product Hunt",
+    "title": "NVIDIA Open Computer Agent (NOCA)"
+   },
+   {
+    "found_at": 1798531290.2060616,
+    "gist": "A headless browser in Rust for scripts, crawlers and agents",
+    "link": "https://www.producthunt.com/products/stint",
+    "published": 1798487563,
+    "source": "Product Hunt",
+    "title": "Stint Browser"
+   },
+   {
+    "found_at": 1798531290.2060616,
+    "gist": "Upload your last labs, get a cheaper retest plan",
+    "link": "https://www.producthunt.com/products/mito-health",
+    "published": 1797554035,
+    "source": "Product Hunt",
+    "title": "Mito Upload Your Existing Labs"
+   },
+   {
+    "found_at": 1798531290.2060616,
+    "gist": "StepFun\u2019s coding agent for long-running tasks",
+    "link": "https://www.producthunt.com/products/step-3-5-flash",
+    "published": 1798513567,
+    "source": "Product Hunt",
+    "title": "Step Code"
+   },
+   {
+    "found_at": 1798531290.2060616,
+    "gist": "Only 738 KB - Monitor Your Cloudflare Workers from your Mac",
+    "link": "https://www.producthunt.com/products/cloudy-7",
+    "published": 1798468229,
+    "source": "Product Hunt",
+    "title": "Cloudy"
+   },
+   {
+    "found_at": 1798531290.2060616,
+    "gist": "Offline speech to text in 75 languages, about 35 MB a model",
+    "link": "https://www.producthunt.com/products/telegram-messenger",
+    "published": 1798460307,
+    "source": "Product Hunt",
+    "title": "TinyASR by Telegram"
+   },
+   {
+    "found_at": 1798531290.2060616,
+    "gist": "A fast security model that scores threats in one pass",
+    "link": "https://www.producthunt.com/products/perplexity-ai",
+    "published": 1797450191,
+    "source": "Product Hunt",
+    "title": "Perplexity Guardian 1 Decider"
+   },
+   {
+    "found_at": 1798531290.2060616,
+    "gist": "See where every extracted value came from",
+    "link": "https://www.producthunt.com/products/invofox",
+    "published": 1798339745,
+    "source": "Product Hunt",
+    "title": "Invofox Field Provenance"
+   }
+  ],
   "seo": []
  },
  "_reminder_noon": "2026-12-29",
