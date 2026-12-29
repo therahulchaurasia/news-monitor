@@ -2851,6 +2851,10 @@
  },
  "Product Hunt": {
   "seen": [
+   "tag:www.producthunt.com,2005:Post/1387818",
+   "tag:www.producthunt.com,2005:Post/1388229",
+   "tag:www.producthunt.com,2005:Post/1389022",
+   "tag:www.producthunt.com,2005:Post/1389026",
    "tag:www.producthunt.com,2005:Post/1387118",
    "tag:www.producthunt.com,2005:Post/1387094",
    "tag:www.producthunt.com,2005:Post/1376626",
@@ -4244,6 +4248,58 @@
     "published": null,
     "source": "GitHub trending",
     "title": "BitterSecurity/Decepticon"
+   },
+   {
+    "extra_link": [
+     "Product Hunt page",
+     "https://www.producthunt.com/products/swapcap"
+    ],
+    "found_at": 1798536688.5723534,
+    "gist": "Remap your Mac keyboard visually like swapping keycaps",
+    "link": "https://www.producthunt.com/r/p/1387818",
+    "note": "PH, Dec 28",
+    "published": 1798474274,
+    "source": "Product Hunt",
+    "title": "SwapCap"
+   },
+   {
+    "extra_link": [
+     "Product Hunt page",
+     "https://www.producthunt.com/products/rimlet"
+    ],
+    "found_at": 1798536688.5723534,
+    "gist": "Control your Mac from the edges of its trackpad",
+    "link": "https://www.producthunt.com/r/p/1388229",
+    "note": "PH, Dec 28",
+    "published": 1798490431,
+    "source": "Product Hunt",
+    "title": "Rimlet"
+   },
+   {
+    "extra_link": [
+     "Product Hunt page",
+     "https://www.producthunt.com/products/andromedus"
+    ],
+    "found_at": 1798536688.5723534,
+    "gist": "The open-source realtime database for TypeScript",
+    "link": "https://www.producthunt.com/r/p/1389022",
+    "note": "PH, Dec 29",
+    "published": 1798529245,
+    "source": "Product Hunt",
+    "title": "Andromedus"
+   },
+   {
+    "extra_link": [
+     "Product Hunt page",
+     "https://www.producthunt.com/products/trinkets"
+    ],
+    "found_at": 1798536688.5723534,
+    "gist": "",
+    "link": "https://www.producthunt.com/r/p/1389026",
+    "note": "PH, Dec 29",
+    "published": 1798529314,
+    "source": "Product Hunt",
+    "title": "Trinkets"
    }
   ],
   "seo": [
