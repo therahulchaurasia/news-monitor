@@ -2851,6 +2851,9 @@
  },
  "Product Hunt": {
   "seen": [
+   "tag:www.producthunt.com,2005:Post/1387638",
+   "tag:www.producthunt.com,2005:Post/1377600",
+   "tag:www.producthunt.com,2005:Post/1387313",
    "tag:www.producthunt.com,2005:Post/1356710",
    "tag:www.producthunt.com,2005:Post/1388941",
    "tag:www.producthunt.com,2005:Post/1387672",
@@ -4098,9 +4101,7 @@
    "https://www.theverge.com/?p=1051811"
   ]
  },
- "_backoff": {
-  "Search Engine Land": 1798542092.499325
- },
+ "_backoff": {},
  "_digest_last_sent_ai": "2026-12-29",
  "_digest_last_sent_seo": "2026-12-29",
  "_digest_pending": {
@@ -4343,6 +4344,45 @@
     "published": 1798469496,
     "source": "Product Hunt",
     "title": "Latte"
+   },
+   {
+    "extra_link": [
+     "Product Hunt page",
+     "https://www.producthunt.com/products/all-things-pm-ai-pm-course"
+    ],
+    "found_at": 1798542093.2690065,
+    "gist": "Ask a product question, see who said it and where",
+    "link": "https://www.producthunt.com/r/p/1387638",
+    "note": "PH, Dec 28",
+    "published": 1798468367,
+    "source": "Product Hunt",
+    "title": "Ask by AllthingsPM"
+   },
+   {
+    "extra_link": [
+     "Product Hunt page",
+     "https://www.producthunt.com/products/miniartisan"
+    ],
+    "found_at": 1798542093.2690065,
+    "gist": "Design laser cut book nooks & wooden models",
+    "link": "https://www.producthunt.com/r/p/1377600",
+    "note": "PH, Dec 22",
+    "published": 1797978396,
+    "source": "Product Hunt",
+    "title": "MiniArtisan"
+   },
+   {
+    "extra_link": [
+     "Product Hunt page",
+     "https://www.producthunt.com/products/clipstyles"
+    ],
+    "found_at": 1798542093.2690065,
+    "gist": "The video editor for Claude that makes finished reels",
+    "link": "https://www.producthunt.com/r/p/1387313",
+    "note": "PH, Dec 28",
+    "published": 1798456944,
+    "source": "Product Hunt",
+    "title": "ClipStyles"
    }
   ],
   "seo": [
