@@ -4010,6 +4010,7 @@
  },
  "The Verge AI": {
   "seen": [
+   "https://www.theverge.com/?p=1063167",
    "https://www.theverge.com/?p=1062867",
    "https://www.theverge.com/?p=1062169",
    "https://www.theverge.com/?p=1062023",
@@ -4384,6 +4385,16 @@
     "published": 1798456944,
     "source": "Product Hunt",
     "title": "ClipStyles"
+   },
+   {
+    "extra_link": null,
+    "found_at": 1798544755.701093,
+    "gist": "Anthropic has removed an intrusive module from the Claude Desktop app that was used to silently gather information about some users' devices, following backlash that described the inspection feature as \"spyware.\" The\u2026",
+    "link": "https://www.theverge.com/ai-artificial-intelligence/1063167/anthropic-claude-umber-finch-module-device-scanner",
+    "note": "",
+    "published": 1798542689,
+    "source": "The Verge AI",
+    "title": "Anthropic removes Claude feature that silently scanned your devices"
    }
   ],
   "seo": [
