@@ -96,6 +96,8 @@
  },
  "GitHub trending": {
   "seen": [
+   "https://github.com/thisnick/agent-wechat",
+   "https://github.com/BitterSecurity/Decepticon",
    "https://github.com/yushui2022/Moltskin-Browser",
    "https://github.com/Panniantong/Agent-Reach",
    "https://github.com/openai/whisper",
@@ -342,8 +344,8 @@
   ]
  },
  "Google Search Central": {
-  "last_checked": 1798263072.5434442,
   "seen": [
+   "2026-12-29-Thank-you,-2026!-(With-extra-confetti-and-rubber-chickens!)",
    "2026-12-09-Generative-AI-performance-data-and-platform-properties-in-the-Search-Console-API",
    "2026-12-01-How-to-be-heard-within-the-AI-search-conversation",
    "2026-12-01-Deeper-insights-into-your-Search-generative-AI-and-property-group-performance-in-Search-Console",
@@ -4222,9 +4224,40 @@
     "published": 1798339745,
     "source": "Product Hunt",
     "title": "Invofox Field Provenance"
+   },
+   {
+    "extra_link": null,
+    "found_at": 1798534897.726075,
+    "gist": "Open source WeChat client alternative for desktop, CLI, API & AI agents (OpenClaw) \u00b7 \u5f00\u6e90\u5fae\u4fe1\u5ba2\u6237\u7aef https://thisnick.github.io/agent-wechat/ Agent WeChat English | \u7b80\u4f53\u4e2d\u6587 Open source WeChat client alternative for desktop, AI\u2026",
+    "link": "https://github.com/thisnick/agent-wechat",
+    "note": "",
+    "published": null,
+    "source": "GitHub trending",
+    "title": "thisnick/agent-wechat"
+   },
+   {
+    "extra_link": null,
+    "found_at": 1798534897.726075,
+    "gist": "Autonomous Hacking Agent for Red Team https://decepticon.red Decepticon \u2014 Autonomous Red Team Agent What you can install: The latest final OSS release provides the terminal CLI and its Docker Compose stack. Published\u2026",
+    "link": "https://github.com/BitterSecurity/Decepticon",
+    "note": "",
+    "published": null,
+    "source": "GitHub trending",
+    "title": "BitterSecurity/Decepticon"
    }
   ],
-  "seo": []
+  "seo": [
+   {
+    "extra_link": null,
+    "found_at": 1798534897.726075,
+    "gist": "Happy end of the year, everyone! 2026 is almost wrapped up! (Seriously, where did the year go?!)",
+    "link": "https://developers.google.com/search/blog/2026/12/thank-you-2026",
+    "note": "",
+    "published": 1798502400,
+    "source": "Google Search Central",
+    "title": "Thank you, 2026! (With extra confetti and rubber chickens!)"
+   }
+  ]
  },
  "_reminder_noon": "2026-12-29",
  "_reminder_six": "2026-12-28"
