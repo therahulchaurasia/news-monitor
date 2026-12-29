@@ -400,6 +400,7 @@
  },
  "Hacker News (500+ points)": {
   "seen": [
+   "https://news.ycombinator.com/item?id=51107845",
    "https://news.ycombinator.com/item?id=51101985",
    "https://news.ycombinator.com/item?id=51104148",
    "https://news.ycombinator.com/item?id=51102198",
@@ -4138,7 +4139,7 @@
   ]
  },
  "_backoff": {
-  "Search Engine Land": 1798581693.031371
+  "Search Engine Land": 1798585300.8167074
  },
  "_digest_last_sent_ai": "2026-12-29",
  "_digest_last_sent_seo": "2026-12-29",
