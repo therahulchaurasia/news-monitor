@@ -396,6 +396,7 @@
  },
  "Hacker News (500+ points)": {
   "seen": [
+   "https://news.ycombinator.com/item?id=51104011",
    "https://news.ycombinator.com/item?id=51097527",
    "https://news.ycombinator.com/item?id=51093899",
    "https://news.ycombinator.com/item?id=51092981",
@@ -3880,6 +3881,7 @@
  },
  "TechCrunch AI": {
   "seen": [
+   "https://techcrunch.com/?p=2942343",
    "https://techcrunch.com/?p=3202869",
    "https://techcrunch.com/?p=3203814",
    "https://techcrunch.com/?p=3202321",
@@ -4122,9 +4124,7 @@
    "https://www.theverge.com/?p=1051811"
   ]
  },
- "_backoff": {
-  "Search Engine Land": 1798560112.0658429
- },
+ "_backoff": {},
  "_digest_last_sent_ai": "2026-12-29",
  "_digest_last_sent_seo": "2026-12-29",
  "_digest_pending": {
@@ -4456,6 +4456,16 @@
     "published": 1798559100,
     "source": "TechCrunch AI",
     "title": "AI will get cheaper to use, and pricier to build, in 2027"
+   },
+   {
+    "extra_link": null,
+    "found_at": 1798560954.476345,
+    "gist": "Over the last few years, Nvidia has used its ballooning fortunes to invest in more than 100 AI startups. Here are the semiconductor giant's largest investments.",
+    "link": "https://techcrunch.com/2026/12/29/nvidias-ai-empire-a-look-at-its-top-startup-investments/",
+    "note": "",
+    "published": 1798560300,
+    "source": "TechCrunch AI",
+    "title": "Nvidia\u2019s biggest startup bets since 2023, from AI labs to robots"
    }
   ],
   "seo": [
