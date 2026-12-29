@@ -394,6 +394,7 @@
  },
  "Hacker News (500+ points)": {
   "seen": [
+   "https://news.ycombinator.com/item?id=51097445",
    "https://news.ycombinator.com/item?id=51093131",
    "https://news.ycombinator.com/item?id=51090466",
    "https://news.ycombinator.com/item?id=51087429",
@@ -4087,7 +4088,9 @@
    "https://www.theverge.com/?p=1051811"
   ]
  },
- "_backoff": {},
+ "_backoff": {
+  "Search Engine Land": 1798537557.4593189
+ },
  "_digest_last_sent_ai": "2026-12-29",
  "_digest_last_sent_seo": "2026-12-29",
  "_digest_pending": {
