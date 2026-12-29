@@ -396,6 +396,7 @@
  },
  "Hacker News (500+ points)": {
   "seen": [
+   "https://news.ycombinator.com/item?id=51092981",
    "https://news.ycombinator.com/item?id=51097445",
    "https://news.ycombinator.com/item?id=51093131",
    "https://news.ycombinator.com/item?id=51090466",
@@ -3288,6 +3289,7 @@
  },
  "Ramp blog": {
   "seen": [
+   "https://ramp.com/blog/accounts-payable/accounts-payable-outsourcing",
    "https://ramp.com/blog/accounts-payable/4-way-match",
    "https://ramp.com/blog/accounting-for-startups",
    "https://ramp.com/blog/fpa-best-practices",
@@ -3349,6 +3351,7 @@
  },
  "Search Engine Journal": {
   "seen": [
+   "https://www.searchenginejournal.com/ai-visibility-is-the-new-vanity-metric-how-to-prove-revenue-instead/601662/",
    "https://www.searchenginejournal.com/wordpress-ecosystem-in-2027-will-be-shaped-by-these-5-trends/603146/",
    "https://www.searchenginejournal.com/essential-wordpress-plugins-worth-installing-in-2027/599502/",
    "https://www.searchenginejournal.com/google-ads-guide-how-to-set-up-run-and-optimize-campaigns/568028/",
@@ -3628,6 +3631,10 @@
  },
  "Search Engine Roundtable": {
   "seen": [
+   "https://www.seroundtable.com/google-ai-mode-location-tags-on-product-images-42799.html",
+   "https://www.seroundtable.com/google-ads-lead-form-assets-doc-42802.html",
+   "https://www.seroundtable.com/google-shopping-participating-sites-42850.html",
+   "https://www.seroundtable.com/google-ads-not-a-government-website-label-42865.html",
    "https://www.seroundtable.com/linkedin-company-pages-hit-google-42868.html",
    "https://www.seroundtable.com/recap-12-28-2026-42866.html",
    "https://www.seroundtable.com/google-2026-algorithm-updates-infographic-42801.html",
@@ -4429,6 +4436,56 @@
     "published": 1798543816,
     "source": "Search Engine Journal",
     "title": "WordPress Ecosystem In 2027 Will Be Shaped By These 5 Trends"
+   },
+   {
+    "extra_link": null,
+    "found_at": 1798549292.5023758,
+    "gist": "Google is testing adding location tags or labels to product images on the AI Mode sponsored results. We have this in the normal search results, and Google even says how many miles away the store is to your location.",
+    "link": "https://www.seroundtable.com/google-ai-mode-location-tags-on-product-images-42799.html",
+    "note": "",
+    "published": 1798548060,
+    "source": "Search Engine Roundtable",
+    "title": "Google AI Mode Tests Location Tags On Product Images"
+   },
+   {
+    "extra_link": null,
+    "found_at": 1798549292.5023758,
+    "gist": "Google Ads added a boatload of information to its lead form assets help documentation that explained the eligibility requirements, including spend minimums, how to handle campaigns with multiple goals, customizing the\u2026",
+    "link": "https://www.seroundtable.com/google-ads-lead-form-assets-doc-42802.html",
+    "note": "",
+    "published": 1798547460,
+    "source": "Search Engine Roundtable",
+    "title": "Google Ads Lead Form Assets Adds Minimum Spend Requirements & More"
+   },
+   {
+    "extra_link": null,
+    "found_at": 1798549292.5023758,
+    "gist": "In the European Union, Google rolled out a new Google Shopping Ads carousel where comparison shopping services (CSSs) will now compete to own that carousel. I posted numerous examples of what that looked like back then\u2026",
+    "link": "https://www.seroundtable.com/google-shopping-participating-sites-42850.html",
+    "note": "",
+    "published": 1798546860,
+    "source": "Search Engine Roundtable",
+    "title": "Google Shopping Ads Carousel In EU With Participating Sites"
+   },
+   {
+    "extra_link": null,
+    "found_at": 1798549292.5023758,
+    "gist": "Google Ads introduced the Not a government website policy and a new label back in September of this year, but we haven't seen it on any actual Google Ads sponsored result listings until this week. Here is a screenshot\u2026",
+    "link": "https://www.seroundtable.com/google-ads-not-a-government-website-label-42865.html",
+    "note": "",
+    "published": 1798546260,
+    "source": "Search Engine Roundtable",
+    "title": "Google Ads Not A Government Website Sponsored Result Label"
+   },
+   {
+    "extra_link": null,
+    "found_at": 1798549292.5023758,
+    "gist": "A customer finds you through AI search, then calls the number on your Google Business Profile. Which channel gets credit for the sale?",
+    "link": "https://www.searchenginejournal.com/ai-visibility-is-the-new-vanity-metric-how-to-prove-revenue-instead/601662/",
+    "note": "",
+    "published": 1798549215,
+    "source": "Search Engine Journal",
+    "title": "AI Visibility Is The New Vanity Metric \u2013 How To Prove Revenue Instead"
    }
   ]
  },
