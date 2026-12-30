@@ -3332,6 +3332,7 @@
  },
  "Ramp blog": {
   "seen": [
+   "https://ramp.com/blog/accounts-payable/what-is-invoice-to-pay",
    "https://ramp.com/blog/what-is-managed-travel",
    "https://ramp.com/blog/procurement-and-contracts-understanding",
    "https://ramp.com/blog/how-to-automate-expense-audits",
@@ -3400,6 +3401,7 @@
  },
  "Search Engine Journal": {
   "seen": [
+   "https://www.searchenginejournal.com/wordpress-vs-squarespace-7-key-differences-compared/601995/",
    "https://www.searchenginejournal.com/the-top-10-digital-marketing-trends-for-2027/601647/",
    "https://www.searchenginejournal.com/google-confirms-gemini-code-theft-and-anti-distillation-sampling/603156/",
    "https://www.searchenginejournal.com/social-media/the-top-10-social-media-sites-platforms/",
@@ -4652,6 +4654,16 @@
     "published": 1798635600,
     "source": "Search Engine Land",
     "title": "The 10 most-read SEO and AI search stories of 2026"
+   },
+   {
+    "extra_link": null,
+    "found_at": 1798642892.8083227,
+    "gist": "A head-to-head comparison of WordPress and Squarespace shows clear benefits of one over the other, helping you identify which platform best suits your needs.",
+    "link": "https://www.searchenginejournal.com/wordpress-vs-squarespace-7-key-differences-compared/601995/",
+    "note": "",
+    "published": 1798642819,
+    "source": "Search Engine Journal",
+    "title": "WordPress Vs. Squarespace: 7 Key Differences Compared"
    }
   ]
  },
