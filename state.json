@@ -3332,6 +3332,7 @@
  },
  "Ramp blog": {
   "seen": [
+   "https://ramp.com/blog/what-is-managed-travel",
    "https://ramp.com/blog/procurement-and-contracts-understanding",
    "https://ramp.com/blog/how-to-automate-expense-audits",
    "https://ramp.com/blog/procurement-documents",
@@ -3522,6 +3523,7 @@
  },
  "Search Engine Land": {
   "seen": [
+   "CBMifEFVX3lxTE1Nd3hPM19aNTBHdGN0S0s5Mk11cVZ4eDRyVXdsd01INFItYlVsR0tIaTE0NERoNzRpM3puZHQzcVJjZGliRnpWUk1RbEtQM2tTMXowdkhzYUo2ZmVCaVhDQTNvZmRfbWpzNmdWeHpsb25yQ2puWHVQVS1vT3Q",
    "CBMioAFBVV95cUxOYnJRbFYyQ2k5LVFVS3JST0Y2NkIxNEtKR2tFdEpwM2lrMG9zXzZENS1BNmxsRkJQMUNzclVMNUplVXFSc21TekJ4WkNmemRDU0V4bmRhTXN1bXBJQkNpWWxpb2t5X283eXRYR3JXbURjRU0wbWNISjV1ZUhrT1prZWZjc1REN2pDazdHV0xtTEs4WmpNaEJhUmdrZjZqTmpE",
    "CBMicEFVX3lxTFAyX0pGUlRHdGlXbHJESnlPWklsLTNKZWNWbHUyclBveWxyUms1YnpySVNlb3pKZ0RlV01EYUU5NFhBaDhpYVlJVmRSSXBGRTJGLTFNT09oT0tLTlhFeXJ3M1ZadnZfYzRrd0Z2WENZY0o",
    "CBMiZkFVX3lxTE1yU05KSVNSS3hfYXhHWm5iNG5NMW1veHE1VlgwczRoMmg1aXFIZWpLUHlqcUhHdmdMdFdhNTdWNTdfUkNPMG51SXMtbnR1Q2dXRGR4R2s4NFFtMGFtUExHOUhpSUhpZw",
@@ -4188,9 +4190,7 @@
    "https://www.theverge.com/?p=1051811"
   ]
  },
- "_backoff": {
-  "Search Engine Land": 1798638357.3232818
- },
+ "_backoff": {},
  "_digest_last_sent_ai": "2026-12-30",
  "_digest_last_sent_seo": "2026-12-30",
  "_digest_pending": {
@@ -4629,6 +4629,16 @@
     "published": 1798634460,
     "source": "Search Engine Roundtable",
     "title": "PSA: Gemini Was Able To Connect To Google Ads For Months"
+   },
+   {
+    "extra_link": null,
+    "found_at": 1798639289.9986274,
+    "gist": "",
+    "link": "https://news.google.com/rss/articles/CBMifEFVX3lxTE1Nd3hPM19aNTBHdGN0S0s5Mk11cVZ4eDRyVXdsd01INFItYlVsR0tIaTE0NERoNzRpM3puZHQzcVJjZGliRnpWUk1RbEtQM2tTMXowdkhzYUo2ZmVCaVhDQTNvZmRfbWpzNmdWeHpsb25yQ2puWHVQVS1vT3Q?oc=5",
+    "note": "",
+    "published": 1798635600,
+    "source": "Search Engine Land",
+    "title": "The 10 most-read SEO and AI search stories of 2026"
    }
   ]
  },
