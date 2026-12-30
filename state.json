@@ -3403,6 +3403,7 @@
  },
  "Search Engine Journal": {
   "seen": [
+   "https://www.searchenginejournal.com/google-ads-expands-account-pausing-certification/603175/",
    "https://www.searchenginejournal.com/catch-google-ads-automation-drift-before-it-wastes-your-budget/598638/",
    "https://www.searchenginejournal.com/wordpress-vs-squarespace-7-key-differences-compared/601995/",
    "https://www.searchenginejournal.com/the-top-10-digital-marketing-trends-for-2027/601647/",
@@ -4699,6 +4700,16 @@
     "published": 1798653604,
     "source": "Search Engine Journal",
     "title": "Catch Google Ads Automation Drift Before It Wastes Your Budget"
+   },
+   {
+    "extra_link": null,
+    "found_at": 1798656352.8190126,
+    "gist": "Google Ads is expanding its account pausing policy in January 2027. Learn which advertisers are affected and how to avoid an account pause.",
+    "link": "https://www.searchenginejournal.com/google-ads-expands-account-pausing-certification/603175/",
+    "note": "",
+    "published": 1798655783,
+    "source": "Search Engine Journal",
+    "title": "Google Ads Expands Account Pauses For Missing Certification"
    }
   ]
  },
