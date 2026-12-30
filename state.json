@@ -96,6 +96,11 @@
  },
  "GitHub trending": {
   "seen": [
+   "https://github.com/shinyobjectz/raea",
+   "https://github.com/infiniflow/ragflow",
+   "https://github.com/mattpocock/skills",
+   "https://github.com/pbakaus/impeccable",
+   "https://github.com/NousResearch/hermes-agent",
    "https://github.com/thisnick/agent-wechat",
    "https://github.com/BitterSecurity/Decepticon",
    "https://github.com/yushui2022/Moltskin-Browser",
@@ -2867,6 +2872,24 @@
  },
  "Product Hunt": {
   "seen": [
+   "tag:www.producthunt.com,2005:Post/1390441",
+   "tag:www.producthunt.com,2005:Post/1390485",
+   "tag:www.producthunt.com,2005:Post/1390754",
+   "tag:www.producthunt.com,2005:Post/1391005",
+   "tag:www.producthunt.com,2005:Post/1390818",
+   "tag:www.producthunt.com,2005:Post/1385859",
+   "tag:www.producthunt.com,2005:Post/1388107",
+   "tag:www.producthunt.com,2005:Post/1389133",
+   "tag:www.producthunt.com,2005:Post/1390787",
+   "tag:www.producthunt.com,2005:Post/1388999",
+   "tag:www.producthunt.com,2005:Post/1389964",
+   "tag:www.producthunt.com,2005:Post/1378899",
+   "tag:www.producthunt.com,2005:Post/1389271",
+   "tag:www.producthunt.com,2005:Post/1390446",
+   "tag:www.producthunt.com,2005:Post/1296345",
+   "tag:www.producthunt.com,2005:Post/1348439",
+   "tag:www.producthunt.com,2005:Post/1389135",
+   "tag:www.producthunt.com,2005:Post/1357893",
    "tag:www.producthunt.com,2005:Post/1387638",
    "tag:www.producthunt.com,2005:Post/1377600",
    "tag:www.producthunt.com,2005:Post/1387313",
@@ -4148,11 +4171,298 @@
    "https://www.theverge.com/?p=1051811"
   ]
  },
- "_backoff": {},
+ "_backoff": {
+  "Search Engine Land": 1798621287.2471354
+ },
  "_digest_last_sent_ai": "2026-12-30",
  "_digest_last_sent_seo": "2026-12-30",
  "_digest_pending": {
-  "ai": [],
+  "ai": [
+   {
+    "extra_link": [
+     "Product Hunt page",
+     "https://www.producthunt.com/products/bloodmotion"
+    ],
+    "found_at": 1798617687.2471354,
+    "gist": "Open-source software to turn HTML to video without a browser",
+    "link": "https://www.producthunt.com/r/p/1390441",
+    "note": "PH, Dec 29",
+    "published": 1798580114,
+    "source": "Product Hunt",
+    "title": "Bloodmotion"
+   },
+   {
+    "extra_link": [
+     "Product Hunt page",
+     "https://www.producthunt.com/products/workflou"
+    ],
+    "found_at": 1798617687.2471354,
+    "gist": "AI wrote your app. Now see how it works.",
+    "link": "https://www.producthunt.com/r/p/1390485",
+    "note": "PH, Dec 29",
+    "published": 1798581323,
+    "source": "Product Hunt",
+    "title": "workflou"
+   },
+   {
+    "extra_link": [
+     "Product Hunt page",
+     "https://www.producthunt.com/products/wislet"
+    ],
+    "found_at": 1798617687.2471354,
+    "gist": "Your weather as a small living 3D island",
+    "link": "https://www.producthunt.com/r/p/1390754",
+    "note": "PH, Dec 30",
+    "published": 1798597783,
+    "source": "Product Hunt",
+    "title": "Wislet"
+   },
+   {
+    "extra_link": [
+     "Product Hunt page",
+     "https://www.producthunt.com/products/ai-usb-hub"
+    ],
+    "found_at": 1798617687.2471354,
+    "gist": "Let your AI agent reboot one USB device at a time",
+    "link": "https://www.producthunt.com/r/p/1391005",
+    "note": "PH, Dec 30",
+    "published": 1798609456,
+    "source": "Product Hunt",
+    "title": "AI USB Hub"
+   },
+   {
+    "extra_link": [
+     "Product Hunt page",
+     "https://www.producthunt.com/products/outpost-7"
+    ],
+    "found_at": 1798617687.2471354,
+    "gist": "Security for the machines that build software",
+    "link": "https://www.producthunt.com/r/p/1390818",
+    "note": "PH, Dec 30",
+    "published": 1798601073,
+    "source": "Product Hunt",
+    "title": "Outpost"
+   },
+   {
+    "extra_link": [
+     "Product Hunt page",
+     "https://www.producthunt.com/products/magic-middle-click"
+    ],
+    "found_at": 1798617687.2471354,
+    "gist": "",
+    "link": "https://www.producthunt.com/r/p/1385859",
+    "note": "PH, Dec 27",
+    "published": 1798388348,
+    "source": "Product Hunt",
+    "title": "Magic Middle Click"
+   },
+   {
+    "extra_link": [
+     "Product Hunt page",
+     "https://www.producthunt.com/products/git-jukebox"
+    ],
+    "found_at": 1798617687.2471354,
+    "gist": "Turn your GitHub commits into a cozy little song",
+    "link": "https://www.producthunt.com/r/p/1388107",
+    "note": "PH, Dec 28",
+    "published": 1798484754,
+    "source": "Product Hunt",
+    "title": "git-jukebox"
+   },
+   {
+    "extra_link": [
+     "Product Hunt page",
+     "https://www.producthunt.com/products/aware-10"
+    ],
+    "found_at": 1798617687.2471354,
+    "gist": "Share a live coding agent session with a link",
+    "link": "https://www.producthunt.com/r/p/1389133",
+    "note": "PH, Dec 29",
+    "published": 1798532650,
+    "source": "Product Hunt",
+    "title": "Remote for Aware Sessions"
+   },
+   {
+    "extra_link": [
+     "Product Hunt page",
+     "https://www.producthunt.com/products/minicpm-4-0"
+    ],
+    "found_at": 1798617687.2471354,
+    "gist": "",
+    "link": "https://www.producthunt.com/r/p/1390787",
+    "note": "PH, Dec 30",
+    "published": 1798599365,
+    "source": "Product Hunt",
+    "title": "CPM-o Desktop"
+   },
+   {
+    "extra_link": [
+     "Product Hunt page",
+     "https://www.producthunt.com/products/github-copilot"
+    ],
+    "found_at": 1798617687.2471354,
+    "gist": "Schedule recurring AI coding tasks in JetBrains IDEs",
+    "link": "https://www.producthunt.com/r/p/1388999",
+    "note": "PH, Dec 29",
+    "published": 1798528420,
+    "source": "Product Hunt",
+    "title": "GitHub Copilot Automations for JetBrains"
+   },
+   {
+    "extra_link": [
+     "Product Hunt page",
+     "https://www.producthunt.com/products/left-on-readme"
+    ],
+    "found_at": 1798617687.2471354,
+    "gist": "See how you treat your coding agents, and what they cost",
+    "link": "https://www.producthunt.com/r/p/1389964",
+    "note": "PH, Dec 29",
+    "published": 1798561056,
+    "source": "Product Hunt",
+    "title": "Left on README"
+   },
+   {
+    "extra_link": [
+     "Product Hunt page",
+     "https://www.producthunt.com/products/fumadocs"
+    ],
+    "found_at": 1798617687.2471354,
+    "gist": "",
+    "link": "https://www.producthunt.com/r/p/1378899",
+    "note": "PH, Dec 23",
+    "published": 1798030774,
+    "source": "Product Hunt",
+    "title": "Fumadocs Factory"
+   },
+   {
+    "extra_link": [
+     "Product Hunt page",
+     "https://www.producthunt.com/products/ideogram"
+    ],
+    "found_at": 1798617687.2471354,
+    "gist": "Build reusable AI workflows for image, video and 3D",
+    "link": "https://www.producthunt.com/r/p/1389271",
+    "note": "PH, Dec 29",
+    "published": 1798538185,
+    "source": "Product Hunt",
+    "title": "Ideogram Canvas"
+   },
+   {
+    "extra_link": [
+     "Product Hunt page",
+     "https://www.producthunt.com/products/tesser-2"
+    ],
+    "found_at": 1798617687.2471354,
+    "gist": "A cloud machine for every coding agent and worktree",
+    "link": "https://www.producthunt.com/r/p/1390446",
+    "note": "PH, Dec 29",
+    "published": 1798580296,
+    "source": "Product Hunt",
+    "title": "Tesser"
+   },
+   {
+    "extra_link": [
+     "Product Hunt page",
+     "https://www.producthunt.com/products/thingz"
+    ],
+    "found_at": 1798617687.2471354,
+    "gist": "Your saves, finally used. Your finds, from people not ads.",
+    "link": "https://www.producthunt.com/r/p/1296345",
+    "note": "PH, Oct 28",
+    "published": 1793217408,
+    "source": "Product Hunt",
+    "title": "Thingz"
+   },
+   {
+    "extra_link": [
+     "Product Hunt page",
+     "https://www.producthunt.com/products/dingbat"
+    ],
+    "found_at": 1798617687.2471354,
+    "gist": "A free Mac widget that tells you which app just dinged",
+    "link": "https://www.producthunt.com/r/p/1348439",
+    "note": "PH, Dec 7",
+    "published": 1796669417,
+    "source": "Product Hunt",
+    "title": "Dingbat"
+   },
+   {
+    "extra_link": [
+     "Product Hunt page",
+     "https://www.producthunt.com/products/taperec-cassette-memo"
+    ],
+    "found_at": 1798617687.2471354,
+    "gist": "A tactile analog cassette voice recorder for iPhone",
+    "link": "https://www.producthunt.com/r/p/1389135",
+    "note": "PH, Dec 29",
+    "published": 1798532763,
+    "source": "Product Hunt",
+    "title": "TapeREC - Cassette Memo"
+   },
+   {
+    "extra_link": [
+     "Product Hunt page",
+     "https://www.producthunt.com/products/raycast"
+    ],
+    "found_at": 1798617687.2471354,
+    "gist": "Bring live, interactive widgets into Raycast\u2019s Root Search",
+    "link": "https://www.producthunt.com/r/p/1357893",
+    "note": "PH, Dec 12",
+    "published": 1797094597,
+    "source": "Product Hunt",
+    "title": "Raycast Widgets"
+   },
+   {
+    "extra_link": null,
+    "found_at": 1798617687.2471354,
+    "gist": "Render Anything Engine: tell your AI what to make. Videos, motion graphics, 3D and games in TypeScript, with Solid and Three.js, rendered on your own GPU. macOS, Linux and Windows. https://renderanything.ai Install \u00b7\u2026",
+    "link": "https://github.com/shinyobjectz/raea",
+    "note": "",
+    "published": null,
+    "source": "GitHub trending",
+    "title": "shinyobjectz/raea"
+   },
+   {
+    "extra_link": null,
+    "found_at": 1798617687.2471354,
+    "gist": "RAGFlow is an agent-native database: a Retrieval-Augmented Generation (RAG) engine that grew into context infrastructure. https://ragflow.io Cloud | Documentation | Roadmap | Discord \ud83d\udcd5 Table of Contents \ud83d\udca1 What is\u2026",
+    "link": "https://github.com/infiniflow/ragflow",
+    "note": "",
+    "published": null,
+    "source": "GitHub trending",
+    "title": "infiniflow/ragflow"
+   },
+   {
+    "extra_link": null,
+    "found_at": 1798617687.2471354,
+    "gist": "Skills for Real Engineers. Straight from my .agents directory. https://aihero.dev/skills Skills For Real Engineers My agent skills that I use every day to do real engineering - not vibe coding. Developing real\u2026",
+    "link": "https://github.com/mattpocock/skills",
+    "note": "",
+    "published": null,
+    "source": "GitHub trending",
+    "title": "mattpocock/skills"
+   },
+   {
+    "extra_link": null,
+    "found_at": 1798617687.2471354,
+    "gist": "The design vocabulary for your coding agent. Steer with polish and bolder, review with critique and audit, catch AI slop before it ships. https://impeccable.style Impeccable The bar for what you ship when you build with\u2026",
+    "link": "https://github.com/pbakaus/impeccable",
+    "note": "",
+    "published": null,
+    "source": "GitHub trending",
+    "title": "pbakaus/impeccable"
+   },
+   {
+    "extra_link": null,
+    "found_at": 1798617687.2471354,
+    "gist": "The agent that grows with you https://hermesagent.com Hermes Agent \u2624 The self-improving AI agent from Nous Research hermesagent.com \u00b7 Docs \u00b7 Discord \u00b7 MIT English \u00b7 Espa\u00f1ol \u00b7 \u7b80\u4f53\u4e2d\u6587 \u00b7 \u0627\u0631\u062f\u0648 Hermes remembers your\u2026",
+    "link": "https://github.com/NousResearch/hermes-agent",
+    "note": "",
+    "published": null,
+    "source": "GitHub trending",
+    "title": "NousResearch/hermes-agent"
+   }
+  ],
   "seo": []
  },
  "_reminder_noon": "2026-12-30",
