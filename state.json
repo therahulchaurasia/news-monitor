@@ -2873,6 +2873,9 @@
  },
  "Product Hunt": {
   "seen": [
+   "tag:www.producthunt.com,2005:Post/1388924",
+   "tag:www.producthunt.com,2005:Post/1381815",
+   "tag:www.producthunt.com,2005:Post/1387527",
    "tag:www.producthunt.com,2005:Post/1390441",
    "tag:www.producthunt.com,2005:Post/1390485",
    "tag:www.producthunt.com,2005:Post/1390754",
@@ -4462,6 +4465,45 @@
     "published": null,
     "source": "GitHub trending",
     "title": "NousResearch/hermes-agent"
+   },
+   {
+    "extra_link": [
+     "Product Hunt page",
+     "https://www.producthunt.com/products/yapshelf"
+    ],
+    "found_at": 1798619475.3111906,
+    "gist": "Turn the AI chats you already have into a second brain",
+    "link": "https://www.producthunt.com/r/p/1388924",
+    "note": "PH, Dec 29",
+    "published": 1798525407,
+    "source": "Product Hunt",
+    "title": "YapShelf"
+   },
+   {
+    "extra_link": [
+     "Product Hunt page",
+     "https://www.producthunt.com/products/anvil-9"
+    ],
+    "found_at": 1798619475.3111906,
+    "gist": "Train open models with Claude Code, Codex, or any agent",
+    "link": "https://www.producthunt.com/r/p/1381815",
+    "note": "PH, Dec 25",
+    "published": 1798180495,
+    "source": "Product Hunt",
+    "title": "Anvil"
+   },
+   {
+    "extra_link": [
+     "Product Hunt page",
+     "https://www.producthunt.com/products/hunyuan-a13b"
+    ],
+    "found_at": 1798619475.3111906,
+    "gist": "Coding-agent harnesses, adapted to control robots",
+    "link": "https://www.producthunt.com/r/p/1387527",
+    "note": "PH, Dec 28",
+    "published": 1798464305,
+    "source": "Product Hunt",
+    "title": "Tencent Hy Hypa"
    }
   ],
   "seo": []
