@@ -4079,6 +4079,7 @@
  },
  "The Verge AI": {
   "seen": [
+   "https://www.theverge.com/?p=1063485",
    "https://www.theverge.com/?p=1063402",
    "https://www.theverge.com/?p=1063188",
    "https://www.theverge.com/?p=1058674",
@@ -4505,6 +4506,16 @@
     "published": 1798464305,
     "source": "Product Hunt",
     "title": "Tencent Hy Hypa"
+   },
+   {
+    "extra_link": null,
+    "found_at": 1798628497.1077735,
+    "gist": "After making its debut on the Pixel 10 last year, Google is now scrapping the Camera Coach feature that's designed to help you take better photos. In an email sent to Pixel users, Google says Camera Coach will be\u2026",
+    "link": "https://www.theverge.com/tech/1063485/google-pixel-ai-removes-camera-coach-feature",
+    "note": "",
+    "published": 1798628448,
+    "source": "The Verge AI",
+    "title": "Google pulls yet another Pixel AI feature that it hyped at launch"
    }
   ],
   "seo": []
