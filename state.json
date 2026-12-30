@@ -3682,6 +3682,10 @@
  },
  "Search Engine Roundtable": {
   "seen": [
+   "https://www.seroundtable.com/google-reverting-site-move-42862.html",
+   "https://www.seroundtable.com/chatgpt-business-name-60-days-42803.html",
+   "https://www.seroundtable.com/google-ads-automated-bidding-ad-group-level-42874.html",
+   "https://www.seroundtable.com/apples-labonnes-markets-google-seo-42859.html",
    "https://www.seroundtable.com/google-weird-questionable-github-42871.html",
    "https://www.seroundtable.com/recap-12-29-2026-42869.html",
    "https://www.seroundtable.com/google-publisher-center-updates-42847.html",
@@ -4178,7 +4182,9 @@
    "https://www.theverge.com/?p=1051811"
   ]
  },
- "_backoff": {},
+ "_backoff": {
+  "Search Engine Land": 1798638357.3232818
+ },
  "_digest_last_sent_ai": "2026-12-30",
  "_digest_last_sent_seo": "2026-12-30",
  "_digest_pending": {
@@ -4527,7 +4533,48 @@
     "title": "The year AI hacked it all"
    }
   ],
-  "seo": []
+  "seo": [
+   {
+    "extra_link": null,
+    "found_at": 1798634757.3232818,
+    "gist": "Google's John Mueller replied to a Reddit thread over the holiday weekend about a site move and how the site wants to move back to its old domain name after a year. He wanted to know whether it violates Google's policy\u2026",
+    "link": "https://www.seroundtable.com/google-reverting-site-move-42862.html",
+    "note": "",
+    "published": 1798633860,
+    "source": "Search Engine Roundtable",
+    "title": "Google On Reverting A Site Move A Year Later: It's With Risk"
+   },
+   {
+    "extra_link": null,
+    "found_at": 1798634757.3232818,
+    "gist": "OpenAI clarified in its help documentation that you can update your business name in the ChatGPT Business Hub once every 60 days. The name change also requires the name to be \"related to the original\" if you want to\u2026",
+    "link": "https://www.seroundtable.com/chatgpt-business-name-60-days-42803.html",
+    "note": "",
+    "published": 1798633260,
+    "source": "Search Engine Roundtable",
+    "title": "You Update Your Business Name In ChatGPT Once Every 60 Days"
+   },
+   {
+    "extra_link": null,
+    "found_at": 1798634757.3232818,
+    "gist": "Google Ads now allows for automated bidding options at the ad group level. The option says \"Automated\" and \"Let Google optimize your bid based on real-time auction dynamics.\"",
+    "link": "https://www.seroundtable.com/google-ads-automated-bidding-ad-group-level-42874.html",
+    "note": "",
+    "published": 1798632720,
+    "source": "Search Engine Roundtable",
+    "title": "Google Ads Gains Automated Bidding At Ad Group Level"
+   },
+   {
+    "extra_link": null,
+    "found_at": 1798634757.3232818,
+    "gist": "Almost two months ago, the President of LaBonne's Markets, Rob LaBonne, posted on X that he hired an SEO and that SEO got his supermarket's website to rank in the top of the Google search results for the search term\u2026",
+    "link": "https://www.seroundtable.com/apples-labonnes-markets-google-seo-42859.html",
+    "note": "",
+    "published": 1798632660,
+    "source": "Search Engine Roundtable",
+    "title": "LaBonne's Markets: How About Them Apples"
+   }
+  ]
  },
  "_reminder_noon": "2026-12-30",
  "_reminder_six": "2026-12-30"
