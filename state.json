@@ -3942,6 +3942,7 @@
  },
  "TechCrunch AI": {
   "seen": [
+   "https://techcrunch.com/?p=3134048",
    "https://techcrunch.com/?p=3203884",
    "https://techcrunch.com/?p=3203609",
    "https://techcrunch.com/?p=3202350",
@@ -4194,7 +4195,7 @@
   ]
  },
  "_backoff": {
-  "Search Engine Land": 1798643766.1046925
+  "Search Engine Land": 1798648277.9975934
  },
  "_digest_last_sent_ai": "2026-12-30",
  "_digest_last_sent_seo": "2026-12-30",
@@ -4572,6 +4573,16 @@
     "published": 1798640927,
     "source": "The Verge AI",
     "title": "Google\u2019s Gemini AI code breach is being investigated by the FBI"
+   },
+   {
+    "extra_link": null,
+    "found_at": 1798644677.9975934,
+    "gist": "Here's what you need to do to get those pesky \"write with Gemini\" pop-ups to go away.",
+    "link": "https://techcrunch.com/2026/12/30/how-to-turn-off-ai-in-your-google-docs/",
+    "note": "",
+    "published": 1798644420,
+    "source": "TechCrunch AI",
+    "title": "How to get the AI pop-ups in your Google Docs to go away"
    }
   ],
   "seo": [
