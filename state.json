@@ -4079,6 +4079,7 @@
  },
  "The Verge AI": {
   "seen": [
+   "https://www.theverge.com/?p=1061417",
    "https://www.theverge.com/?p=1063485",
    "https://www.theverge.com/?p=1063402",
    "https://www.theverge.com/?p=1063188",
@@ -4177,9 +4178,7 @@
    "https://www.theverge.com/?p=1051811"
   ]
  },
- "_backoff": {
-  "Search Engine Land": 1798631164.5335987
- },
+ "_backoff": {},
  "_digest_last_sent_ai": "2026-12-30",
  "_digest_last_sent_seo": "2026-12-30",
  "_digest_pending": {
@@ -4516,6 +4515,16 @@
     "published": 1798628448,
     "source": "The Verge AI",
     "title": "Google pulls yet another Pixel AI feature that it hyped at launch"
+   },
+   {
+    "extra_link": null,
+    "found_at": 1798632101.7838435,
+    "gist": "2026 was the year of fibermaxxing, Robert Pattinson's omnipresence, and the Knicks' historic championship run. It was also, undoubtedly, the year of AI security disasters - and the people trying to stop them. Starting\u2026",
+    "link": "https://www.theverge.com/ai-artificial-intelligence/1061417/ai-security-hugging-face-openai-anthropic",
+    "note": "",
+    "published": 1798632000,
+    "source": "The Verge AI",
+    "title": "The year AI hacked it all"
    }
   ],
   "seo": []
