@@ -3800,6 +3800,8 @@
  },
  "Simon Willison": {
   "seen": [
+   "https://simonwillison.net/2026/Dec/30/jarvis/",
+   "https://simonwillison.net/2026/Dec/30/amos-wenger/",
    "https://simonwillison.net/2026/Dec/29/advent-calendar-retrospective/",
    "https://simonwillison.net/2026/Dec/27/git-repos-static/",
    "https://simonwillison.net/2026/Dec/27/endings-and-beginnings/",
@@ -4144,7 +4146,9 @@
    "https://www.theverge.com/?p=1051811"
   ]
  },
- "_backoff": {},
+ "_backoff": {
+  "Search Engine Land": 1798597878.416842
+ },
  "_digest_last_sent_ai": "2026-12-29",
  "_digest_last_sent_seo": "2026-12-29",
  "_digest_pending": {
@@ -4536,6 +4540,26 @@
     "published": 1798588946,
     "source": "TechCrunch AI",
     "title": "Meta has been selling a sunny story about AI, but in private, its chief AI officer painted a different picture"
+   },
+   {
+    "extra_link": null,
+    "found_at": 1798594278.416842,
+    "gist": "Using OpenAI's Skydive to voice control Bambu Studio on my Mac, describing a simple 3D object out loud which it then models and sends to the printer , is the most Tony Stark Jarvis experience I've ever had. Tags\u2026",
+    "link": "https://simonwillison.net/2026/Dec/30/jarvis/",
+    "note": "",
+    "published": 1798594091,
+    "source": "Simon Willison",
+    "title": "Jarvis"
+   },
+   {
+    "extra_link": null,
+    "found_at": 1798594278.416842,
+    "gist": "I did enjoy writing code by hand, just like I enjoyed arguing over the merits of zero-based indexing over one-based indexing, in my twenties. Your mileage may vary: you\u2019re entitled to your own deeply held convictions no\u2026",
+    "link": "https://simonwillison.net/2026/Dec/30/amos-wenger/",
+    "note": "",
+    "published": 1798593563,
+    "source": "Simon Willison",
+    "title": "Quoting Amos Wenger"
    }
   ],
   "seo": [
