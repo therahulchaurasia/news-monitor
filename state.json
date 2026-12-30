@@ -3332,6 +3332,7 @@
  },
  "Ramp blog": {
   "seen": [
+   "https://ramp.com/blog/procurement-and-contracts-understanding",
    "https://ramp.com/blog/how-to-automate-expense-audits",
    "https://ramp.com/blog/procurement-documents",
    "https://ramp.com/blog/cash-flow-forecasting",
@@ -3834,6 +3835,7 @@
  },
  "Simon Willison": {
   "seen": [
+   "https://simonwillison.net/2026/Dec/30/helen-toner/",
    "https://simonwillison.net/2026/Dec/30/jarvis/",
    "https://simonwillison.net/2026/Dec/30/amos-wenger/",
    "https://simonwillison.net/2026/Dec/29/advent-calendar-retrospective/",
@@ -4083,6 +4085,7 @@
  },
  "The Verge AI": {
   "seen": [
+   "https://www.theverge.com/?p=1063028",
    "https://www.theverge.com/?p=1061417",
    "https://www.theverge.com/?p=1063485",
    "https://www.theverge.com/?p=1063402",
@@ -4531,6 +4534,26 @@
     "published": 1798632000,
     "source": "The Verge AI",
     "title": "The year AI hacked it all"
+   },
+   {
+    "extra_link": null,
+    "found_at": 1798635650.545318,
+    "gist": "Neoclouds, the companies that buy Nvidia chips and rent the compute to companies developing and running AI models, are poised for a tumultuous 2027. The industry was built with a great deal of support from Nvidia. The\u2026",
+    "link": "https://www.theverge.com/ai-artificial-intelligence/1063028/nvidia-neocloud-coreweave-financing",
+    "note": "",
+    "published": 1798635600,
+    "source": "The Verge AI",
+    "title": "Nvidia funded an explosion of AI companies \u2014 now it might leave them hanging"
+   },
+   {
+    "extra_link": null,
+    "found_at": 1798635650.545318,
+    "gist": "If Google's model weights were not stolen, they should make that crystal clear immediately. The current announcement makes it sound like the weights might indeed have been taken, which would be the first known case of\u2026",
+    "link": "https://simonwillison.net/2026/Dec/30/helen-toner/",
+    "note": "",
+    "published": 1798634662,
+    "source": "Simon Willison",
+    "title": "Quoting Helen Toner"
    }
   ],
   "seo": [
