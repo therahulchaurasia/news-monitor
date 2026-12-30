@@ -3696,6 +3696,8 @@
  },
  "Search Engine Roundtable": {
   "seen": [
+   "https://www.seroundtable.com/google-ads-pause-without-cert-42879.html",
+   "https://www.seroundtable.com/google-new-years-eve-2026-doodle-42878.html",
    "https://www.seroundtable.com/recap-12-30-2026-42872.html",
    "https://www.seroundtable.com/google-ads-ai-qualified-call-leads-42870.html",
    "https://www.seroundtable.com/gemini-connect-to-google-ads-42864.html",
@@ -4734,6 +4736,26 @@
     "published": 1798664965,
     "source": "Search Engine Journal",
     "title": "Google Explains Two Factors That Can Help Boost SEO"
+   },
+   {
+    "extra_link": null,
+    "found_at": 1798669871.7927175,
+    "gist": "Google is updating its account-pausing policy to include accounts serving ads for restricted content without the required certification. These Google Ads accounts will remain paused until Google receives the required\u2026",
+    "link": "https://www.seroundtable.com/google-ads-pause-without-cert-42879.html",
+    "note": "",
+    "published": 1798669620,
+    "source": "Search Engine Roundtable",
+    "title": "Google Ads To Pause Restricted Ads Accounts Without Certification"
+   },
+   {
+    "extra_link": null,
+    "found_at": 1798669871.7927175,
+    "gist": "The Google New Year's Eve 2026 Doodle is now live in regions where it is already December 31st. So if you access Google.com in Australia, you will see it early. You can also check it out on the Google Doodle's page over\u2026",
+    "link": "https://www.seroundtable.com/google-new-years-eve-2026-doodle-42878.html",
+    "note": "",
+    "published": 1798668900,
+    "source": "Search Engine Roundtable",
+    "title": "Google New Year's Eve 2026 Doodle Is Live"
    }
   ]
  },
