@@ -3684,6 +3684,8 @@
  },
  "Search Engine Roundtable": {
   "seen": [
+   "https://www.seroundtable.com/google-ads-ai-qualified-call-leads-42870.html",
+   "https://www.seroundtable.com/gemini-connect-to-google-ads-42864.html",
    "https://www.seroundtable.com/google-reverting-site-move-42862.html",
    "https://www.seroundtable.com/chatgpt-business-name-60-days-42803.html",
    "https://www.seroundtable.com/google-ads-automated-bidding-ad-group-level-42874.html",
@@ -4607,6 +4609,26 @@
     "published": 1798635613,
     "source": "Search Engine Journal",
     "title": "Top 10 Digital Marketing Trends For 2027: 8 Forecasts Tested Against The Evidence"
+   },
+   {
+    "extra_link": null,
+    "found_at": 1798638357.0828192,
+    "gist": "In April, we covered a new Google Ads help document named About AI-qualified call leads. But I don't think we've actually seen them in the Google Ads console, until now. Natasha Kaurra posted a screenshot of\u2026",
+    "link": "https://www.seroundtable.com/google-ads-ai-qualified-call-leads-42870.html",
+    "note": "",
+    "published": 1798635060,
+    "source": "Search Engine Roundtable",
+    "title": "Google Ads AI-Qualified Call Leads In The Wild"
+   },
+   {
+    "extra_link": null,
+    "found_at": 1798638357.0828192,
+    "gist": "You have been able to connect Gemini to Google Ads since at least October 2026, it is one of the many Gemini apps you can connect to Gemini for more personalized information. Google has had a help document on this in\u2026",
+    "link": "https://www.seroundtable.com/gemini-connect-to-google-ads-42864.html",
+    "note": "",
+    "published": 1798634460,
+    "source": "Search Engine Roundtable",
+    "title": "PSA: Gemini Was Able To Connect To Google Ads For Months"
    }
   ]
  },
