@@ -3403,6 +3403,7 @@
  },
  "Search Engine Journal": {
   "seen": [
+   "https://www.searchenginejournal.com/catch-google-ads-automation-drift-before-it-wastes-your-budget/598638/",
    "https://www.searchenginejournal.com/wordpress-vs-squarespace-7-key-differences-compared/601995/",
    "https://www.searchenginejournal.com/the-top-10-digital-marketing-trends-for-2027/601647/",
    "https://www.searchenginejournal.com/google-confirms-gemini-code-theft-and-anti-distillation-sampling/603156/",
@@ -4197,7 +4198,9 @@
    "https://www.theverge.com/?p=1051811"
   ]
  },
- "_backoff": {},
+ "_backoff": {
+  "Search Engine Land": 1798657290.6795795
+ },
  "_digest_last_sent_ai": "2026-12-30",
  "_digest_last_sent_seo": "2026-12-30",
  "_digest_pending": {
@@ -4686,6 +4689,16 @@
     "published": 1798642800,
     "source": "Search Engine Roundtable",
     "title": "Daily Search Forum Recap: December 30, 2026"
+   },
+   {
+    "extra_link": null,
+    "found_at": 1798653690.6795795,
+    "gist": "Catch automation drift before you raise your Google Ads budget by checking whether reported returns line up with what customers actually buy.",
+    "link": "https://www.searchenginejournal.com/catch-google-ads-automation-drift-before-it-wastes-your-budget/598638/",
+    "note": "",
+    "published": 1798653604,
+    "source": "Search Engine Journal",
+    "title": "Catch Google Ads Automation Drift Before It Wastes Your Budget"
    }
   ]
  },
