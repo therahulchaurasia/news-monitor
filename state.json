@@ -4090,6 +4090,7 @@
  },
  "The Verge AI": {
   "seen": [
+   "https://www.theverge.com/?p=1063534",
    "https://www.theverge.com/?p=1063028",
    "https://www.theverge.com/?p=1061417",
    "https://www.theverge.com/?p=1063485",
@@ -4559,6 +4560,16 @@
     "published": 1798634662,
     "source": "Simon Willison",
     "title": "Quoting Helen Toner"
+   },
+   {
+    "extra_link": null,
+    "found_at": 1798641957.192564,
+    "gist": "The FBI is reportedly investigating the cyberattack against Google that enabled hackers to steal code from two recently released Gemini AI models. Citing \"a person familiar with the matter,\" the Financial Times reports\u2026",
+    "link": "https://www.theverge.com/tech/1063534/google-gemini-hydrogen-carbon-ai-code-theft-fbi",
+    "note": "",
+    "published": 1798640927,
+    "source": "The Verge AI",
+    "title": "Google\u2019s Gemini AI code breach is being investigated by the FBI"
    }
   ],
   "seo": [
