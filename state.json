@@ -2888,6 +2888,7 @@
  },
  "Product Hunt": {
   "seen": [
+   "tag:www.producthunt.com,2005:Post/1391715",
    "tag:www.producthunt.com,2005:Post/1392298",
    "tag:www.producthunt.com,2005:Post/1391870",
    "tag:www.producthunt.com,2005:Post/1389507",
@@ -4125,6 +4126,7 @@
  },
  "The Verge AI": {
   "seen": [
+   "https://www.theverge.com/?p=1057753",
    "https://www.theverge.com/?p=1063534",
    "https://www.theverge.com/?p=1063028",
    "https://www.theverge.com/?p=1061417",
@@ -4391,6 +4393,29 @@
     "published": null,
     "source": "GitHub trending",
     "title": "togg53192-cmd/jailbreaks"
+   },
+   {
+    "extra_link": null,
+    "found_at": 1798718486.8663535,
+    "gist": "At the start of the year, Meta's new AI data center in rural Louisiana was expected to consume triple the amount of electricity annually that the City of New Orleans uses. Local utility Entergy intended to build three\u2026",
+    "link": "https://www.theverge.com/report/1057753/ai-tech-data-center-influence-energy-electricity-grids",
+    "note": "",
+    "published": 1798718400,
+    "source": "The Verge AI",
+    "title": "2026\u2019s biggest power play"
+   },
+   {
+    "extra_link": [
+     "Product Hunt page",
+     "https://www.producthunt.com/products/meta"
+    ],
+    "found_at": 1798718486.8663535,
+    "gist": "Split any song into vocals, drums, bass and the rest",
+    "link": "https://www.producthunt.com/r/p/1391715",
+    "note": "PH, Dec 30",
+    "published": 1798632875,
+    "source": "Product Hunt",
+    "title": "Stem Fission by Meta"
    }
   ],
   "seo": []
