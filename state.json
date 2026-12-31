@@ -96,6 +96,13 @@
  },
  "GitHub trending": {
   "seen": [
+   "https://github.com/cursor/plugins",
+   "https://github.com/OpenBMB/VoxCPM",
+   "https://github.com/coreyhaines31/marketingskills",
+   "https://github.com/firecrawl/firecrawl",
+   "https://github.com/obra/superpowers",
+   "https://github.com/physicsdolphin/nv-uefi-unlocker",
+   "https://github.com/togg53192-cmd/jailbreaks",
    "https://github.com/shinyobjectz/raea",
    "https://github.com/infiniflow/ragflow",
    "https://github.com/mattpocock/skills",
@@ -2880,6 +2887,13 @@
  },
  "Product Hunt": {
   "seen": [
+   "tag:www.producthunt.com,2005:Post/1392298",
+   "tag:www.producthunt.com,2005:Post/1391870",
+   "tag:www.producthunt.com,2005:Post/1389507",
+   "tag:www.producthunt.com,2005:Post/1384029",
+   "tag:www.producthunt.com,2005:Post/1086168",
+   "tag:www.producthunt.com,2005:Post/1390140",
+   "tag:www.producthunt.com,2005:Post/1393047",
    "tag:www.producthunt.com,2005:Post/1388924",
    "tag:www.producthunt.com,2005:Post/1381815",
    "tag:www.producthunt.com,2005:Post/1387527",
@@ -4217,7 +4231,169 @@
  "_digest_last_sent_ai": "2026-12-31",
  "_digest_last_sent_seo": "2026-12-31",
  "_digest_pending": {
-  "ai": [],
+  "ai": [
+   {
+    "extra_link": [
+     "Product Hunt page",
+     "https://www.producthunt.com/products/0security"
+    ],
+    "found_at": 1798704082.7787483,
+    "gist": "Open source AI agents that find and fix security holes",
+    "link": "https://www.producthunt.com/r/p/1392298",
+    "note": "PH, Dec 30",
+    "published": 1798650110,
+    "source": "Product Hunt",
+    "title": "0security"
+   },
+   {
+    "extra_link": [
+     "Product Hunt page",
+     "https://www.producthunt.com/products/blood-dav"
+    ],
+    "found_at": 1798704082.7787483,
+    "gist": "",
+    "link": "https://www.producthunt.com/r/p/1391870",
+    "note": "PH, Dec 30",
+    "published": 1798637927,
+    "source": "Product Hunt",
+    "title": "blood-dav"
+   },
+   {
+    "extra_link": [
+     "Product Hunt page",
+     "https://www.producthunt.com/products/meta"
+    ],
+    "found_at": 1798704082.7787483,
+    "gist": "",
+    "link": "https://www.producthunt.com/r/p/1389507",
+    "note": "PH, Dec 29",
+    "published": 1798546343,
+    "source": "Product Hunt",
+    "title": "ActionMeshV2 by Meta"
+   },
+   {
+    "extra_link": [
+     "Product Hunt page",
+     "https://www.producthunt.com/products/notion"
+    ],
+    "found_at": 1798704082.7787483,
+    "gist": "Build your own tools inside Notion by describing them",
+    "link": "https://www.producthunt.com/r/p/1384029",
+    "note": "PH, Dec 26",
+    "published": 1798300213,
+    "source": "Product Hunt",
+    "title": "Notion Custom Blocks"
+   },
+   {
+    "extra_link": [
+     "Product Hunt page",
+     "https://www.producthunt.com/products/murror"
+    ],
+    "found_at": 1798704082.7787483,
+    "gist": "Practice giving care, and feel it come back",
+    "link": "https://www.producthunt.com/r/p/1086168",
+    "note": "PH, Feb 26",
+    "published": 1772090312,
+    "source": "Product Hunt",
+    "title": "Murror: Practice Care"
+   },
+   {
+    "extra_link": [
+     "Product Hunt page",
+     "https://www.producthunt.com/products/extract-by-firecrawl"
+    ],
+    "found_at": 1798704082.7787483,
+    "gist": "Search 250M+ people directly in ChatGPT and Claude",
+    "link": "https://www.producthunt.com/r/p/1390140",
+    "note": "PH, Dec 29",
+    "published": 1798567413,
+    "source": "Product Hunt",
+    "title": "Firecrawl People Search"
+   },
+   {
+    "extra_link": [
+     "Product Hunt page",
+     "https://www.producthunt.com/products/unsloth"
+    ],
+    "found_at": 1798704082.7787483,
+    "gist": "Create images, video and audio with local AI",
+    "link": "https://www.producthunt.com/r/p/1393047",
+    "note": "PH, Dec 31",
+    "published": 1798689722,
+    "source": "Product Hunt",
+    "title": "Unsloth Creative Studio"
+   },
+   {
+    "extra_link": null,
+    "found_at": 1798704082.7787483,
+    "gist": "Cursor plugin specification and official plugins Cursor plugins Official Cursor plugins for popular developer tools, frameworks, and SaaS products. Each plugin is a standalone directory at the repository root with its\u2026",
+    "link": "https://github.com/cursor/plugins",
+    "note": "",
+    "published": null,
+    "source": "GitHub trending",
+    "title": "cursor/plugins"
+   },
+   {
+    "extra_link": null,
+    "found_at": 1798704082.7787483,
+    "gist": "VoxCPM2: Tokenizer-Free TTS for Multilingual Speech Generation, Creative Voice Design, and True-to-Life Cloning https://voxcpm.com VoxCPM2: Tokenizer-Free TTS for Multilingual Speech Generation, Creative Voice Design\u2026",
+    "link": "https://github.com/OpenBMB/VoxCPM",
+    "note": "",
+    "published": null,
+    "source": "GitHub trending",
+    "title": "OpenBMB/VoxCPM"
+   },
+   {
+    "extra_link": null,
+    "found_at": 1798704082.7787483,
+    "gist": "Marketing skills for Claude Code and AI agents. CRO, copywriting, SEO, analytics, and growth engineering. https://marketing-skills.com Marketing Skills for AI Agents A collection of AI agent skills focused on marketing\u2026",
+    "link": "https://github.com/coreyhaines31/marketingskills",
+    "note": "",
+    "published": null,
+    "source": "GitHub trending",
+    "title": "coreyhaines31/marketingskills"
+   },
+   {
+    "extra_link": null,
+    "found_at": 1798704082.7787483,
+    "gist": "Firecrawl is the knowledge infrastructure to make your agents smarter. It connects your agents to the web, and to Alexandria, our library of everything else. https://firecrawl.dev \ud83d\udd25 Firecrawl Knowledge infrastructure to\u2026",
+    "link": "https://github.com/firecrawl/firecrawl",
+    "note": "",
+    "published": null,
+    "source": "GitHub trending",
+    "title": "firecrawl/firecrawl"
+   },
+   {
+    "extra_link": null,
+    "found_at": 1798704082.7787483,
+    "gist": "An agentic skills framework & software development methodology that works. Superpowers Superpowers is a complete software development methodology for your coding agents, built on top of a set of composable skills and\u2026",
+    "link": "https://github.com/obra/superpowers",
+    "note": "",
+    "published": null,
+    "source": "GitHub trending",
+    "title": "obra/superpowers"
+   },
+   {
+    "extra_link": null,
+    "found_at": 1798704082.7787483,
+    "gist": "UEFI pre-driver NVIDIA GPU unlocker ( SS+rebar+GPC/TPC etc.) for Windows Linux Hackintosh and all EFI-bootable system (Rust): SEC2 scrubber -> FWSEC/WPR2 -> signed Booter -> general-purpose arbitrary-PLM-attack\u2026",
+    "link": "https://github.com/physicsdolphin/nv-uefi-unlocker",
+    "note": "",
+    "published": null,
+    "source": "GitHub trending",
+    "title": "physicsdolphin/nv-uefi-unlocker"
+   },
+   {
+    "extra_link": null,
+    "found_at": 1798704082.7787483,
+    "gist": "LIST OF ALL MY JAILBREAKS Jailbreaks A curated collection of system prompts, persona locks, workspace policies, and agent operating specifications for frontier, open-weight, and free stealth models. About A working\u2026",
+    "link": "https://github.com/togg53192-cmd/jailbreaks",
+    "note": "",
+    "published": null,
+    "source": "GitHub trending",
+    "title": "togg53192-cmd/jailbreaks"
+   }
+  ],
   "seo": []
  },
  "_reminder_noon": "2026-12-31",
