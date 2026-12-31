@@ -3728,6 +3728,7 @@
  },
  "Search Engine Roundtable": {
   "seen": [
+   "https://www.seroundtable.com/new-years-day-2027-google-logo-42881.html",
    "https://www.seroundtable.com/recap-12-31-2026-42880.html",
    "https://www.seroundtable.com/google-ai-content-removal-42875.html",
    "https://www.seroundtable.com/openai-prohibits-instagram-urls-chatgpt-ads-42876.html",
@@ -3992,6 +3993,7 @@
  },
  "TechCrunch AI": {
   "seen": [
+   "https://techcrunch.com/?p=3203975",
    "https://techcrunch.com/?p=3162590",
    "https://techcrunch.com/?p=3134048",
    "https://techcrunch.com/?p=3203884",
@@ -4456,6 +4458,16 @@
     "published": 1798588800,
     "source": "Hugging Face Blog",
     "title": "Agentic Resource Discovery 1.0 and Banyan: Connecting Agents to the World's Open Data"
+   },
+   {
+    "extra_link": null,
+    "found_at": 1798745479.0718179,
+    "gist": "AI may be coming up with ideas of its own now, including a strange new kind of math.",
+    "link": "https://techcrunch.com/2026/12/31/ai-is-coming-up-with-math-that-even-experts-find-strange/",
+    "note": "",
+    "published": 1798745278,
+    "source": "TechCrunch AI",
+    "title": "AI is coming up with math that even experts find strange"
    }
   ],
   "seo": [
@@ -4558,6 +4570,16 @@
     "published": 1798729200,
     "source": "Search Engine Roundtable",
     "title": "Daily Search Forum Recap: December 31, 2026"
+   },
+   {
+    "extra_link": null,
+    "found_at": 1798745479.0718179,
+    "gist": "Here is the New Year's Day 2027 Google Doodle that will go live on Google.com when the calendar flips over from 2026 to 2027. We already covered the Google New Year's Eve 2026 Doodle and here is the New Year's Day 2027\u2026",
+    "link": "https://www.seroundtable.com/new-years-day-2027-google-logo-42881.html",
+    "note": "",
+    "published": 1798743720,
+    "source": "Search Engine Roundtable",
+    "title": "Google New Year's Day 2027 Doodle"
    }
   ]
  },
