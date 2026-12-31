@@ -412,6 +412,7 @@
  },
  "Hacker News (500+ points)": {
   "seen": [
+   "https://news.ycombinator.com/item?id=51130170",
    "https://news.ycombinator.com/item?id=51127182",
    "https://news.ycombinator.com/item?id=51120843",
    "https://news.ycombinator.com/item?id=51125724",
@@ -3426,6 +3427,7 @@
  },
  "Search Engine Journal": {
   "seen": [
+   "https://www.searchenginejournal.com/top-reads-of-2026-you-should-read-again/601842/",
    "https://www.searchenginejournal.com/google-explains-two-factors-that-can-help-boost-seo/603222/",
    "https://www.searchenginejournal.com/google-ads-expands-account-pausing-certification/603175/",
    "https://www.searchenginejournal.com/catch-google-ads-automation-drift-before-it-wastes-your-budget/598638/",
@@ -4463,6 +4465,16 @@
     "published": 1798719060,
     "source": "Search Engine Roundtable",
     "title": "Most Commented Search Engine Roundtable Articles - 2026 Edition"
+   },
+   {
+    "extra_link": null,
+    "found_at": 1798722973.2015285,
+    "gist": "Shelley Walsh explains why she picked these 21 articles from 2026 and what you can take from each one into 2027.",
+    "link": "https://www.searchenginejournal.com/top-reads-of-2026-you-should-read-again/601842/",
+    "note": "",
+    "published": 1798722057,
+    "source": "Search Engine Journal",
+    "title": "21 SEO Articles From 2026 Worth Reading Again \u2013 My Picks As Managing Editor"
    }
   ]
  },
