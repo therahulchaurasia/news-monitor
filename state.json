@@ -3895,6 +3895,7 @@
  },
  "Simon Willison": {
   "seen": [
+   "https://simonwillison.net/2026/Dec/31/grok-5-river-1/",
    "https://simonwillison.net/2026/Dec/30/helen-toner/",
    "https://simonwillison.net/2026/Dec/30/jarvis/",
    "https://simonwillison.net/2026/Dec/30/amos-wenger/",
@@ -4470,6 +4471,16 @@
     "published": 1798745278,
     "source": "TechCrunch AI",
     "title": "AI is coming up with math that even experts find strange"
+   },
+   {
+    "extra_link": null,
+    "found_at": 1798760745.6727262,
+    "gist": "It's the last day of 2026 and two separate labs are rushing out one last model. SpaceX Super Intelligence (they embraced the \"SI\" embarrassment by renaming from SpaceXSI earlier this year - the name switched in their\u2026",
+    "link": "https://simonwillison.net/2026/Dec/31/grok-5-river-1/",
+    "note": "",
+    "published": 1798760016,
+    "source": "Simon Willison",
+    "title": "Grok 5 and River-1-Base"
    }
   ],
   "seo": [
