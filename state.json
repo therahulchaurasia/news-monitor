@@ -3718,6 +3718,10 @@
  },
  "Search Engine Roundtable": {
   "seen": [
+   "https://www.seroundtable.com/chatgpt-google-ai-url-42877.html",
+   "https://www.seroundtable.com/what-were-watching-reading-42853.html",
+   "https://www.seroundtable.com/2026-top-contributors-to-ser-42852.html",
+   "https://www.seroundtable.com/most-commented-articles-2026-42851.html",
    "https://www.seroundtable.com/google-ads-pause-without-cert-42879.html",
    "https://www.seroundtable.com/google-new-years-eve-2026-doodle-42878.html",
    "https://www.seroundtable.com/recap-12-30-2026-42872.html",
@@ -4418,7 +4422,48 @@
     "title": "Stem Fission by Meta"
    }
   ],
-  "seo": []
+  "seo": [
+   {
+    "extra_link": null,
+    "found_at": 1798721153.4988275,
+    "gist": "OpenAI seems to be copying Google's new AI referrer URL, which is only shown in the Google UK search results. These are shown in the ChatGPT search results, which may imply OpenAI is still copying Google's Search\u2026",
+    "link": "https://www.seroundtable.com/chatgpt-google-ai-url-42877.html",
+    "note": "",
+    "published": 1798720500,
+    "source": "Search Engine Roundtable",
+    "title": "ChatGPT Showing Google's AI Referrer URLs In Search Results"
+   },
+   {
+    "extra_link": null,
+    "found_at": 1798721153.4988275,
+    "gist": "I've already shared who in the search community we are citing the most often, but beyond that, I wanted to share the websites and sources we are reading and sharing the most across the Search Engine Roundtable in 2026\u2026",
+    "link": "https://www.seroundtable.com/what-were-watching-reading-42853.html",
+    "note": "",
+    "published": 1798720260,
+    "source": "Search Engine Roundtable",
+    "title": "What We're Watching & Reading At The Search Engine Roundtable - 2026 Edition"
+   },
+   {
+    "extra_link": null,
+    "found_at": 1798721153.4988275,
+    "gist": "The Search Engine Roundtable is made up of what you, the search community, are talking about. What are you, the search community, noticing in the search results, whether it be ranking changes, user interface changes, or\u2026",
+    "link": "https://www.seroundtable.com/2026-top-contributors-to-ser-42852.html",
+    "note": "",
+    "published": 1798719660,
+    "source": "Search Engine Roundtable",
+    "title": "Top Contributors To The Search Engine Roundtable In 2026"
+   },
+   {
+    "extra_link": null,
+    "found_at": 1798721153.4988275,
+    "gist": "Here are the most popular articles on the Search Engine Roundtable by number of comments. In other words, these are the articles with the most comments posted in 2026.",
+    "link": "https://www.seroundtable.com/most-commented-articles-2026-42851.html",
+    "note": "",
+    "published": 1798719060,
+    "source": "Search Engine Roundtable",
+    "title": "Most Commented Search Engine Roundtable Articles - 2026 Edition"
+   }
+  ]
  },
  "_reminder_noon": "2026-12-31",
  "_reminder_six": "2026-12-31"
