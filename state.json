@@ -3355,6 +3355,7 @@
  },
  "Ramp blog": {
   "seen": [
+   "https://ramp.com/blog/accounts-payable/invoice-discrepancies",
    "https://ramp.com/blog/vendor-contract-management-guide",
    "https://ramp.com/blog/why-poor-spend-control-can-hurt-your-revenue",
    "https://ramp.com/blog/how-to-reduce-sales-travel-costs",
@@ -3428,6 +3429,7 @@
  },
  "Search Engine Journal": {
   "seen": [
+   "https://www.searchenginejournal.com/top-google-ads-updates-of-2026-you-need-to-revisit-for-2027/602039/",
    "https://www.searchenginejournal.com/top-reads-of-2026-you-should-read-again/601842/",
    "https://www.searchenginejournal.com/google-explains-two-factors-that-can-help-boost-seo/603222/",
    "https://www.searchenginejournal.com/google-ads-expands-account-pausing-certification/603175/",
@@ -4509,6 +4511,16 @@
     "published": 1798720860,
     "source": "Search Engine Roundtable",
     "title": "OpenAI Now Prohibits Instagram URLs For ChatGPT Ads"
+   },
+   {
+    "extra_link": null,
+    "found_at": 1798729296.8607826,
+    "gist": "Google Ads changed how live campaigns bid, spend, and match in 2026. Revisit the updates that matter most, and new controls to review before 2027.",
+    "link": "https://www.searchenginejournal.com/top-google-ads-updates-of-2026-you-need-to-revisit-for-2027/602039/",
+    "note": "",
+    "published": 1798729201,
+    "source": "Search Engine Journal",
+    "title": "Top Google Ads Updates Of 2026 You Need To Revisit For 2027"
    }
   ]
  },
