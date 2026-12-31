@@ -3993,6 +3993,7 @@
  },
  "TechCrunch AI": {
   "seen": [
+   "https://techcrunch.com/?p=3162590",
    "https://techcrunch.com/?p=3134048",
    "https://techcrunch.com/?p=3203884",
    "https://techcrunch.com/?p=3203609",
@@ -4246,9 +4247,7 @@
    "https://www.theverge.com/?p=1051811"
   ]
  },
- "_backoff": {
-  "Search Engine Land": 1798741873.639868
- },
+ "_backoff": {},
  "_digest_last_sent_ai": "2026-12-31",
  "_digest_last_sent_seo": "2026-12-31",
  "_digest_pending": {
@@ -4436,6 +4435,16 @@
     "published": 1798632875,
     "source": "Product Hunt",
     "title": "Stem Fission by Meta"
+   },
+   {
+    "extra_link": null,
+    "found_at": 1798742766.9968755,
+    "gist": "From Apple's repeatedly delayed Siri AI to OpenAI's messy \"super app\" launch, here's a look at the AI projects that shut down or missed expectations.",
+    "link": "https://techcrunch.com/2026/12/31/the-ai-graveyard-a-running-list-of-projects-and-startups-that-didnt-make-it/",
+    "note": "",
+    "published": 1798741800,
+    "source": "TechCrunch AI",
+    "title": "The AI graveyard: a running list of projects and startups that didn\u2019t make it"
    }
   ],
   "seo": [
