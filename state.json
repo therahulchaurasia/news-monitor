@@ -3555,6 +3555,7 @@
  },
  "Search Engine Land": {
   "seen": [
+   "CBMixwFBVV95cUxQZ1RLcVlORE1UdmRRWTFIVW5rNXhyUUVIc0JYbUk1Q2s5UnFfWDNlOXJIbHliZHhhaldpTkwwTS1zbkwzTHBTZWRvUUtzVGRVcC03R3licUdCTjlWRUJ0N1RodmdwVmdDYVdUMC1fNmRVQmt3TEVaMmF4akZWZURtREtxaVFLOHJpYmFzY0VTTV9TOV9yVDVLQW8zOWRwN3pXZFRnU1ZDVlA1ajJiOW12bGxVWDJoTGY0dUs1UlpMQnRLaTJ5QXpV",
    "CBMinwFBVV95cUxPeDM3LVNtMl9odEtDRXZoWHBfUkg5aFl0QW9NckdZSUQ0TDhVRUxBQjFTTUNudFNzb0pZdFIweGhTdk1vREFuWmhncGJTTkFWR3VHMEZ6a0hhOE11LXAyZzBrMXE4clBqZjEtLXMwZEZXb0lyRi01NGZGX2hkUDlDVzNmVDlYSTRSVGpMazVIVW5udGE0YXlpNE15aEo3QkE",
    "CBMipgFBVV95cUxPUnVmbGFVcmNtOUZrTnBac0RjVHNXcVppWUQwWHV0cUtxRHhIN2taZEl6cWk5cGpmQzRwY0RYRE44SDlRT2ZKQmtiaDZCSm5DLVBOcjhvUWFaVHB3OVJrNlhvdTdSeU9SMHFwaXlzbnh0ZWJsQ1U2a3FGMXVReVBaUS1vOEhyb3FPTUNlYzFGdUV1c25wRTFXVHhMdG5hbkpSVTg1amZn",
    "CBMiwAFBVV95cUxNTjc3M2ZpTkp5c3V0U2xZc0h4cFpBdmZZSzIzZHFZNU00M1dIcHBJYVVxdFdoV01wT25IZ1ZhVjdmSFUzdzMyc1lheldoSjlkWVlpdm5ON3A3djBOc3ZhcTZna2dRSjh4UENJS3ViWC14OHpwS1lRTF91NlJtdTE1RExmeE9zazFxa2hFOFNGUXZxQTkwN0lZdHI0bkRvRHRnWU5TY1RXQkhfdmt6THc1VENxQUtqYy0tOWo1N0huMWc",
@@ -3721,6 +3722,8 @@
  },
  "Search Engine Roundtable": {
   "seen": [
+   "https://www.seroundtable.com/google-ai-content-removal-42875.html",
+   "https://www.seroundtable.com/openai-prohibits-instagram-urls-chatgpt-ads-42876.html",
    "https://www.seroundtable.com/chatgpt-google-ai-url-42877.html",
    "https://www.seroundtable.com/what-were-watching-reading-42853.html",
    "https://www.seroundtable.com/2026-top-contributors-to-ser-42852.html",
@@ -4475,6 +4478,36 @@
     "published": 1798722057,
     "source": "Search Engine Journal",
     "title": "21 SEO Articles From 2026 Worth Reading Again \u2013 My Picks As Managing Editor"
+   },
+   {
+    "extra_link": null,
+    "found_at": 1798723873.5192192,
+    "gist": "",
+    "link": "https://news.google.com/rss/articles/CBMixwFBVV95cUxQZ1RLcVlORE1UdmRRWTFIVW5rNXhyUUVIc0JYbUk1Q2s5UnFfWDNlOXJIbHliZHhhaldpTkwwTS1zbkwzTHBTZWRvUUtzVGRVcC03R3licUdCTjlWRUJ0N1RodmdwVmdDYVdUMC1fNmRVQmt3TEVaMmF4akZWZURtREtxaVFLOHJpYmFzY0VTTV9TOV9yVDVLQW8zOWRwN3pXZFRnU1ZDVlA1ajJiOW12bGxVWDJoTGY0dUs1UlpMQnRLaTJ5QXpV?oc=5",
+    "note": "",
+    "published": 1798683586,
+    "source": "Search Engine Land",
+    "title": "- Search Engine Land"
+   },
+   {
+    "extra_link": null,
+    "found_at": 1798723873.5192192,
+    "gist": "John Mueller from Google provided advice on removing AI-generated content from your website. This was in response to a site that posted over 100,000 AI-generated pages and then began removing the content.",
+    "link": "https://www.seroundtable.com/google-ai-content-removal-42875.html",
+    "note": "",
+    "published": 1798721460,
+    "source": "Search Engine Roundtable",
+    "title": "Google's John Mueller On Removing AI Content From Your Web Site"
+   },
+   {
+    "extra_link": null,
+    "found_at": 1798723873.5192192,
+    "gist": "OpenAI updated its ChatGPT Ads policies and best practices to say it prohibits Instagram URLs for the destination URL of the ads. It now says, \"Advertiser URLs and ad landing pages may not link to Instagram or directly\u2026",
+    "link": "https://www.seroundtable.com/openai-prohibits-instagram-urls-chatgpt-ads-42876.html",
+    "note": "",
+    "published": 1798720860,
+    "source": "Search Engine Roundtable",
+    "title": "OpenAI Now Prohibits Instagram URLs For ChatGPT Ads"
    }
   ]
  },
