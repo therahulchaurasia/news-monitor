@@ -756,8 +756,8 @@
   ]
  },
  "Hugging Face Blog": {
-  "last_checked": 1798263072.5434442,
   "seen": [
+   "https://huggingface.co/blog/agentic-resource-discovery",
    "https://huggingface.co/blog/LiquidAI/lfm3-dflash2",
    "https://huggingface.co/blog/nvidia/from-prompt-to-action-agentic-control-of-microduck",
    "https://huggingface.co/blog/qwen4-harness-adapters",
@@ -1256,8 +1256,7 @@
    "https://huggingface.co/blog/dynamic_speculation_lookahead",
    "https://huggingface.co/blog/improve_parquet_dedupe",
    "https://huggingface.co/blog/leaderboard-finbench",
-   "https://huggingface.co/blog/chinese-ai-expansion",
-   "https://huggingface.co/blog/benczechmark"
+   "https://huggingface.co/blog/chinese-ai-expansion"
   ]
  },
  "Jam blog": {
@@ -4445,6 +4444,16 @@
     "published": 1798741800,
     "source": "TechCrunch AI",
     "title": "The AI graveyard: a running list of projects and startups that didn\u2019t make it"
+   },
+   {
+    "extra_link": null,
+    "found_at": 1798743996.2337816,
+    "gist": "",
+    "link": "https://huggingface.co/blog/agentic-resource-discovery",
+    "note": "",
+    "published": 1798588800,
+    "source": "Hugging Face Blog",
+    "title": "Agentic Resource Discovery 1.0 and Banyan: Connecting Agents to the World's Open Data"
    }
   ],
   "seo": [
