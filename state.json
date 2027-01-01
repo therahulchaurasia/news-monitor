@@ -3395,6 +3395,7 @@
  },
  "Ramp blog": {
   "seen": [
+   "https://ramp.com/blog/how-to-calculate-and-analyze-your-accounts-receivable-turnover-ratio",
    "https://ramp.com/blog/accounts-payable/how-to-calculate-late-fees-on-invoices",
    "https://ramp.com/blog/reimbursement-receipts",
    "https://ramp.com/blog/accounts-payable/invoice-discrepancies",
@@ -4191,6 +4192,7 @@
  },
  "The Verge AI": {
   "seen": [
+   "https://www.theverge.com/?p=1063985",
    "https://www.theverge.com/?p=1062472",
    "https://www.theverge.com/?p=1057753",
    "https://www.theverge.com/?p=1063534",
@@ -4672,6 +4674,16 @@
     "published": 1798808400,
     "source": "The Verge AI",
     "title": "Meet the new tech laws of 2027"
+   },
+   {
+    "extra_link": null,
+    "found_at": 1798822903.7463555,
+    "gist": "Anthropic said it \"unintentionally\" sent Claude chat titles and location data to the third-party fraud prevention platform, Sift, for more than two years. In an update on Friday, Anthropic wrote that \"Sift doesn't need\u2026",
+    "link": "https://www.theverge.com/ai-artificial-intelligence/1063985/anthropic-claude-chat-location-data-sift",
+    "note": "",
+    "published": 1798822607,
+    "source": "The Verge AI",
+    "title": "Anthropic says it \u2018unintentionally\u2019 sent chat and location data to a third party"
    }
   ],
   "seo": [
