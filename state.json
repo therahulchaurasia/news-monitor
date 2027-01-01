@@ -2898,6 +2898,26 @@
  },
  "Product Hunt": {
   "seen": [
+   "tag:www.producthunt.com,2005:Post/1394004",
+   "tag:www.producthunt.com,2005:Post/1393804",
+   "tag:www.producthunt.com,2005:Post/1394159",
+   "tag:www.producthunt.com,2005:Post/1393934",
+   "tag:www.producthunt.com,2005:Post/1394072",
+   "tag:www.producthunt.com,2005:Post/1394476",
+   "tag:www.producthunt.com,2005:Post/1394070",
+   "tag:www.producthunt.com,2005:Post/1394471",
+   "tag:www.producthunt.com,2005:Post/1394449",
+   "tag:www.producthunt.com,2005:Post/1394371",
+   "tag:www.producthunt.com,2005:Post/1394242",
+   "tag:www.producthunt.com,2005:Post/1393436",
+   "tag:www.producthunt.com,2005:Post/1390358",
+   "tag:www.producthunt.com,2005:Post/1389876",
+   "tag:www.producthunt.com,2005:Post/1388130",
+   "tag:www.producthunt.com,2005:Post/1394253",
+   "tag:www.producthunt.com,2005:Post/1394603",
+   "tag:www.producthunt.com,2005:Post/1394357",
+   "tag:www.producthunt.com,2005:Post/1393216",
+   "tag:www.producthunt.com,2005:Post/1394454",
    "tag:www.producthunt.com,2005:Post/1391715",
    "tag:www.producthunt.com,2005:Post/1392298",
    "tag:www.producthunt.com,2005:Post/1391870",
@@ -4261,7 +4281,268 @@
  "_digest_last_sent_ai": "2027-01-01",
  "_digest_last_sent_seo": "2027-01-01",
  "_digest_pending": {
-  "ai": [],
+  "ai": [
+   {
+    "extra_link": [
+     "Product Hunt page",
+     "https://www.producthunt.com/products/audialmusic-ai"
+    ],
+    "found_at": 1798791352.9694126,
+    "gist": "Turn any stem into MIDI. 94% of drum notes right.",
+    "link": "https://www.producthunt.com/r/p/1394004",
+    "note": "PH, Dec 31",
+    "published": 1798731465,
+    "source": "Product Hunt",
+    "title": "Audial Audio to MIDI"
+   },
+   {
+    "extra_link": [
+     "Product Hunt page",
+     "https://www.producthunt.com/products/autumn-5"
+    ],
+    "found_at": 1798791352.9694126,
+    "gist": "Open-source Skydive alternative: control Windows by voice",
+    "link": "https://www.producthunt.com/r/p/1393804",
+    "note": "PH, Dec 31",
+    "published": 1798722210,
+    "source": "Product Hunt",
+    "title": "Autumn"
+   },
+   {
+    "extra_link": [
+     "Product Hunt page",
+     "https://www.producthunt.com/products/grumbo"
+    ],
+    "found_at": 1798791352.9694126,
+    "gist": "A goblin that forces you back to work when your agent\u2019s done",
+    "link": "https://www.producthunt.com/r/p/1394159",
+    "note": "PH, Dec 31",
+    "published": 1798739061,
+    "source": "Product Hunt",
+    "title": "Grumbo"
+   },
+   {
+    "extra_link": [
+     "Product Hunt page",
+     "https://www.producthunt.com/products/omi-teamup"
+    ],
+    "found_at": 1798791352.9694126,
+    "gist": "AI teammates that own a job and ask before anything goes out",
+    "link": "https://www.producthunt.com/r/p/1393934",
+    "note": "PH, Dec 31",
+    "published": 1798728162,
+    "source": "Product Hunt",
+    "title": "Omi TeamUp"
+   },
+   {
+    "extra_link": [
+     "Product Hunt page",
+     "https://www.producthunt.com/products/lucebox"
+    ],
+    "found_at": 1798791352.9694126,
+    "gist": "Run your coding agents on a box under your desk",
+    "link": "https://www.producthunt.com/r/p/1394072",
+    "note": "PH, Dec 31",
+    "published": 1798735255,
+    "source": "Product Hunt",
+    "title": "Lucebox"
+   },
+   {
+    "extra_link": [
+     "Product Hunt page",
+     "https://www.producthunt.com/products/ziptwig"
+    ],
+    "found_at": 1798791352.9694126,
+    "gist": "Self-hosted short links on your own domain",
+    "link": "https://www.producthunt.com/r/p/1394476",
+    "note": "PH, Dec 31",
+    "published": 1798759888,
+    "source": "Product Hunt",
+    "title": "ZipTwig"
+   },
+   {
+    "extra_link": [
+     "Product Hunt page",
+     "https://www.producthunt.com/products/graphify-4"
+    ],
+    "found_at": 1798791352.9694126,
+    "gist": "An open source map of your codebase for your coding agents",
+    "link": "https://www.producthunt.com/r/p/1394070",
+    "note": "PH, Dec 31",
+    "published": 1798735249,
+    "source": "Product Hunt",
+    "title": "Graphify"
+   },
+   {
+    "extra_link": [
+     "Product Hunt page",
+     "https://www.producthunt.com/products/dotell"
+    ],
+    "found_at": 1798791352.9694126,
+    "gist": "An endless canvas where AI maps out your ideas",
+    "link": "https://www.producthunt.com/r/p/1394471",
+    "note": "PH, Dec 31",
+    "published": 1798759563,
+    "source": "Product Hunt",
+    "title": "DoTell"
+   },
+   {
+    "extra_link": [
+     "Product Hunt page",
+     "https://www.producthunt.com/products/hum-9"
+    ],
+    "found_at": 1798791352.9694126,
+    "gist": "",
+    "link": "https://www.producthunt.com/r/p/1394449",
+    "note": "PH, Dec 31",
+    "published": 1798757013,
+    "source": "Product Hunt",
+    "title": "Hum"
+   },
+   {
+    "extra_link": [
+     "Product Hunt page",
+     "https://www.producthunt.com/products/perplexity-ai"
+    ],
+    "found_at": 1798791352.9694126,
+    "gist": "Run coding agents in parallel in one repo on your Mac",
+    "link": "https://www.producthunt.com/r/p/1394371",
+    "note": "PH, Dec 31",
+    "published": 1798750905,
+    "source": "Product Hunt",
+    "title": "Perplexity Computer \u2013 Add a GPU"
+   },
+   {
+    "extra_link": [
+     "Product Hunt page",
+     "https://www.producthunt.com/products/mindmirror-4"
+    ],
+    "found_at": 1798791352.9694126,
+    "gist": "A Mac notes app where your agent answers in the note",
+    "link": "https://www.producthunt.com/r/p/1394242",
+    "note": "PH, Dec 31",
+    "published": 1798742942,
+    "source": "Product Hunt",
+    "title": "mindmirror"
+   },
+   {
+    "extra_link": [
+     "Product Hunt page",
+     "https://www.producthunt.com/products/skope-4"
+    ],
+    "found_at": 1798791352.9694126,
+    "gist": "",
+    "link": "https://www.producthunt.com/r/p/1393436",
+    "note": "PH, Dec 31",
+    "published": 1798707400,
+    "source": "Product Hunt",
+    "title": "Skope"
+   },
+   {
+    "extra_link": [
+     "Product Hunt page",
+     "https://www.producthunt.com/products/metal-3"
+    ],
+    "found_at": 1798791352.9694126,
+    "gist": "Run coding agents in parallel on your Mac",
+    "link": "https://www.producthunt.com/r/p/1390358",
+    "note": "PH, Dec 29",
+    "published": 1798576077,
+    "source": "Product Hunt",
+    "title": "Metal"
+   },
+   {
+    "extra_link": [
+     "Product Hunt page",
+     "https://www.producthunt.com/products/sturdy-2"
+    ],
+    "found_at": 1798791352.9694126,
+    "gist": "n8n alternative that doesn't crash in production",
+    "link": "https://www.producthunt.com/r/p/1389876",
+    "note": "PH, Dec 29",
+    "published": 1798558203,
+    "source": "Product Hunt",
+    "title": "Sturdy"
+   },
+   {
+    "extra_link": [
+     "Product Hunt page",
+     "https://www.producthunt.com/products/claude"
+    ],
+    "found_at": 1798791352.9694126,
+    "gist": "Turn one phone into a two-way voice translator",
+    "link": "https://www.producthunt.com/r/p/1388130",
+    "note": "PH, Dec 28",
+    "published": 1798486193,
+    "source": "Product Hunt",
+    "title": "Claude Live Translation"
+   },
+   {
+    "extra_link": [
+     "Product Hunt page",
+     "https://www.producthunt.com/products/spotyum"
+    ],
+    "found_at": 1798791352.9694126,
+    "gist": "See food in a video? Get its name, then order or cook it",
+    "link": "https://www.producthunt.com/r/p/1394253",
+    "note": "PH, Dec 31",
+    "published": 1798743948,
+    "source": "Product Hunt",
+    "title": "Spotyum"
+   },
+   {
+    "extra_link": [
+     "Product Hunt page",
+     "https://www.producthunt.com/products/devrevenue"
+    ],
+    "found_at": 1798791352.9694126,
+    "gist": "Monetize your Chrome extensions, no backend needed",
+    "link": "https://www.producthunt.com/r/p/1394603",
+    "note": "PH, Jan 1",
+    "published": 1798773591,
+    "source": "Product Hunt",
+    "title": "DevRevenue"
+   },
+   {
+    "extra_link": [
+     "Product Hunt page",
+     "https://www.producthunt.com/products/xiaomi"
+    ],
+    "found_at": 1798791352.9694126,
+    "gist": "One AI model for 200+ real-world robot tasks",
+    "link": "https://www.producthunt.com/r/p/1394357",
+    "note": "PH, Dec 31",
+    "published": 1798749538,
+    "source": "Product Hunt",
+    "title": "Xiaomi-Robotics-2"
+   },
+   {
+    "extra_link": [
+     "Product Hunt page",
+     "https://www.producthunt.com/products/kelvin-2"
+    ],
+    "found_at": 1798791352.9694126,
+    "gist": "Design circuit boards by hand or by prompt",
+    "link": "https://www.producthunt.com/r/p/1393216",
+    "note": "PH, Dec 31",
+    "published": 1798698859,
+    "source": "Product Hunt",
+    "title": "Kelvin"
+   },
+   {
+    "extra_link": [
+     "Product Hunt page",
+     "https://www.producthunt.com/products/vm-bridge"
+    ],
+    "found_at": 1798791352.9694126,
+    "gist": "Run Google Antigravity on cloud VMs that sleep when idle",
+    "link": "https://www.producthunt.com/r/p/1394454",
+    "note": "PH, Dec 31",
+    "published": 1798757945,
+    "source": "Product Hunt",
+    "title": "VM Bridge"
+   }
+  ],
   "seo": []
  },
  "_reminder_noon": "2027-01-01",
