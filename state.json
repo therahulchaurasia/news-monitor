@@ -3895,6 +3895,7 @@
  },
  "Simon Willison": {
   "seen": [
+   "https://simonwillison.net/2026/Dec/31/unkernel/",
    "https://simonwillison.net/2026/Dec/31/grok-5-river-1/",
    "https://simonwillison.net/2026/Dec/30/helen-toner/",
    "https://simonwillison.net/2026/Dec/30/jarvis/",
@@ -4481,6 +4482,16 @@
     "published": 1798760016,
     "source": "Simon Willison",
     "title": "Grok 5 and River-1-Base"
+   },
+   {
+    "extra_link": null,
+    "found_at": 1798761687.65969,
+    "gist": "unkernel describes itself as \"a real Linux kernel, compiled to WebAssembly\". It's a new project from Pooya Parsa , who has serious open source credentials as maintainer/creator of Nitro , H3 , and UnJS . I've previously\u2026",
+    "link": "https://simonwillison.net/2026/Dec/31/unkernel/",
+    "note": "",
+    "published": 1798760859,
+    "source": "Simon Willison",
+    "title": "unkernel"
    }
   ],
   "seo": [
