@@ -97,6 +97,11 @@
  },
  "GitHub trending": {
   "seen": [
+   "https://github.com/KeygraphHQ/shannon",
+   "https://github.com/soxoj/maigret",
+   "https://github.com/hatchet-dev/hatchet",
+   "https://github.com/bytedance/deer-flow",
+   "https://github.com/OpenBMB/MiniCPM-o",
    "https://github.com/cursor/plugins",
    "https://github.com/OpenBMB/VoxCPM",
    "https://github.com/coreyhaines31/marketingskills",
@@ -4281,7 +4286,9 @@
    "https://www.theverge.com/?p=1051811"
   ]
  },
- "_backoff": {},
+ "_backoff": {
+  "Search Engine Land": 1798799466.6513703
+ },
  "_digest_last_sent_ai": "2027-01-01",
  "_digest_last_sent_seo": "2027-01-01",
  "_digest_pending": {
@@ -4597,6 +4604,56 @@
     "published": 1798713609,
     "source": "Product Hunt",
     "title": "meadow"
+   },
+   {
+    "extra_link": null,
+    "found_at": 1798795866.6513703,
+    "gist": "Shannon is an AI pentester for web applications and APIs. It analyzes your source code, identifies attack vectors, and executes real exploits to prove vulnerabilities before they reach production. https://keygraph.io/\u2026",
+    "link": "https://github.com/KeygraphHQ/shannon",
+    "note": "",
+    "published": null,
+    "source": "GitHub trending",
+    "title": "KeygraphHQ/shannon"
+   },
+   {
+    "extra_link": null,
+    "found_at": 1798795866.6513703,
+    "gist": "\ud83d\udd75\ufe0f\u200d\u2642\ufe0f Collect a dossier on a person by username from 30K websites https://maigret.app/gh Maigret English \u00b7 \u7b80\u4f53\u4e2d\u6587 \u00b7 Fran\u00e7ais \ud83d\udcd6 Documentation Maigret collects a dossier on a person by username only , checking for accounts\u2026",
+    "link": "https://github.com/soxoj/maigret",
+    "note": "",
+    "published": null,
+    "source": "GitHub trending",
+    "title": "soxoj/maigret"
+   },
+   {
+    "extra_link": null,
+    "found_at": 1798795866.6513703,
+    "gist": "\ud83e\ude93 An orchestration engine for background tasks, AI agents, and durable workflows https://hatchet.run An orchestration engine for background tasks, AI agents, and durable workflows Hatchet Cloud \u00b7 Documentation \u00b7 Website\u2026",
+    "link": "https://github.com/hatchet-dev/hatchet",
+    "note": "",
+    "published": null,
+    "source": "GitHub trending",
+    "title": "hatchet-dev/hatchet"
+   },
+   {
+    "extra_link": null,
+    "found_at": 1798795866.6513703,
+    "gist": "An open-source long-horizon SuperAgent harness that researches, codes, and creates. With the help of sandboxes, memories, tools, skill, subagents and message gateway, it handles different levels of tasks that could take\u2026",
+    "link": "https://github.com/bytedance/deer-flow",
+    "note": "",
+    "published": null,
+    "source": "GitHub trending",
+    "title": "bytedance/deer-flow"
+   },
+   {
+    "extra_link": null,
+    "found_at": 1798795866.6513703,
+    "gist": "See, listen, and speak while thinking and acting. MiniCPM-o 5.5 MiniCPM-V 4.7 Blog \u00b7 Try It Live \u00b7 API \u00b7 SKILL \u00b7 Desktop APP | \u4e2d\u6587 News 2026-12-29 \ud83d\udd25\ud83d\udd25\ud83d\udd25 We open source MiniCPM-o 5.5 . The blog, model weights, and\u2026",
+    "link": "https://github.com/OpenBMB/MiniCPM-o",
+    "note": "",
+    "published": null,
+    "source": "GitHub trending",
+    "title": "OpenBMB/MiniCPM-o"
    }
   ],
   "seo": []
