@@ -418,6 +418,7 @@
  },
  "Hacker News (500+ points)": {
   "seen": [
+   "https://news.ycombinator.com/item?id=51143406",
    "https://news.ycombinator.com/item?id=51146184",
    "https://news.ycombinator.com/item?id=51139409",
    "https://news.ycombinator.com/item?id=51143884",
@@ -4041,6 +4042,7 @@
  },
  "TechCrunch AI": {
   "seen": [
+   "https://techcrunch.com/?p=3133770",
    "https://techcrunch.com/?p=3203975",
    "https://techcrunch.com/?p=3162590",
    "https://techcrunch.com/?p=3134048",
@@ -4298,7 +4300,9 @@
    "https://www.theverge.com/?p=1051811"
   ]
  },
- "_backoff": {},
+ "_backoff": {
+  "Search Engine Land": 1798830954.6897862
+ },
  "_digest_last_sent_ai": "2027-01-01",
  "_digest_last_sent_seo": "2027-01-01",
  "_digest_pending": {
@@ -4684,6 +4688,16 @@
     "published": 1798822607,
     "source": "The Verge AI",
     "title": "Anthropic says it \u2018unintentionally\u2019 sent chat and location data to a third party"
+   },
+   {
+    "extra_link": null,
+    "found_at": 1798827354.6897862,
+    "gist": "Quitting social media is easier said than done. But, if you're tired of your feeds and aren't ready to give up social media altogether, you can take steps to reclaim your feed and make it work for you again.",
+    "link": "https://techcrunch.com/2027/01/01/social-medias-next-evolution-user-controlled-algorithms/",
+    "note": "",
+    "published": 1798826400,
+    "source": "TechCrunch AI",
+    "title": "How to regain control of your feed if you\u2019re sticking with social media"
    }
   ],
   "seo": [
