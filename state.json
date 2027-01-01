@@ -3764,6 +3764,7 @@
  },
  "Search Engine Roundtable": {
   "seen": [
+   "https://www.seroundtable.com/google-john-mueller-new-years-day-42883.html",
    "https://www.seroundtable.com/new-years-day-2027-google-logo-42881.html",
    "https://www.seroundtable.com/recap-12-31-2026-42880.html",
    "https://www.seroundtable.com/google-ai-content-removal-42875.html",
@@ -4657,7 +4658,18 @@
     "title": "OpenBMB/MiniCPM-o"
    }
   ],
-  "seo": []
+  "seo": [
+   {
+    "extra_link": null,
+    "found_at": 1798803964.1319535,
+    "gist": "John Mueller, the Google Search Relations team lead, is once again responding to SEOs and webmasters on New Year's. He does this pretty much every year, like he also does on Christmas, to see if any of the industry\u2026",
+    "link": "https://www.seroundtable.com/google-john-mueller-new-years-day-42883.html",
+    "note": "",
+    "published": 1798803300,
+    "source": "Search Engine Roundtable",
+    "title": "Google's John Mueller Working On New Year's Day 2027, Again"
+   }
+  ]
  },
  "_reminder_noon": "2027-01-01",
  "_reminder_six": "2026-12-31"
