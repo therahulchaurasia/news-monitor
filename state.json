@@ -3897,6 +3897,7 @@
  },
  "Simon Willison": {
   "seen": [
+   "https://simonwillison.net/2027/Jan/1/ben-collins/",
    "https://simonwillison.net/2026/Dec/31/unkernel/",
    "https://simonwillison.net/2026/Dec/31/grok-5-river-1/",
    "https://simonwillison.net/2026/Dec/30/helen-toner/",
@@ -4492,6 +4493,16 @@
     "published": 1798760859,
     "source": "Simon Willison",
     "title": "unkernel"
+   },
+   {
+    "extra_link": null,
+    "found_at": 1798767944.9872255,
+    "gist": "The best New Years Resolution I ever had was the year when I vowed if an article, song, joke, painting, TV show, movie, or anything moved me in some new or real way, I'd make a real effort to reach out to that person\u2026",
+    "link": "https://simonwillison.net/2027/Jan/1/ben-collins/",
+    "note": "",
+    "published": 1798767552,
+    "source": "Simon Willison",
+    "title": "Quoting Ben Collins"
    }
   ],
   "seo": [
