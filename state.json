@@ -3606,6 +3606,7 @@
  },
  "Search Engine Land": {
   "seen": [
+   "CBMilAFBVV95cUxOeXJ4Vmw5emZuR0tWZVk4N3A0dmNLQWFCVjlaYkNuTlFVUjdPcHBhV3pWeUpmN2x0VjR1akZ3UzVaZjJWSVV2MXdhZXdxRU9OdXFYUElTMUUtQWpJc1Q1S0c0Tjlvek1VVC0yeDdpb2pLZWJ3c1JjU1d1aDB6ZUp4NlZRUTE2SWU3d2x1YUJWVTZWemE1",
    "CBMixwFBVV95cUxQZ1RLcVlORE1UdmRRWTFIVW5rNXhyUUVIc0JYbUk1Q2s5UnFfWDNlOXJIbHliZHhhaldpTkwwTS1zbkwzTHBTZWRvUUtzVGRVcC03R3licUdCTjlWRUJ0N1RodmdwVmdDYVdUMC1fNmRVQmt3TEVaMmF4akZWZURtREtxaVFLOHJpYmFzY0VTTV9TOV9yVDVLQW8zOWRwN3pXZFRnU1ZDVlA1ajJiOW12bGxVWDJoTGY0dUs1UlpMQnRLaTJ5QXpV",
    "CBMinwFBVV95cUxPeDM3LVNtMl9odEtDRXZoWHBfUkg5aFl0QW9NckdZSUQ0TDhVRUxBQjFTTUNudFNzb0pZdFIweGhTdk1vREFuWmhncGJTTkFWR3VHMEZ6a0hhOE11LXAyZzBrMXE4clBqZjEtLXMwZEZXb0lyRi01NGZGX2hkUDlDVzNmVDlYSTRSVGpMazVIVW5udGE0YXlpNE15aEo3QkE",
    "CBMipgFBVV95cUxPUnVmbGFVcmNtOUZrTnBac0RjVHNXcVppWUQwWHV0cUtxRHhIN2taZEl6cWk5cGpmQzRwY0RYRE44SDlRT2ZKQmtiaDZCSm5DLVBOcjhvUWFaVHB3OVJrNlhvdTdSeU9SMHFwaXlzbnh0ZWJsQ1U2a3FGMXVReVBaUS1vOEhyb3FPTUNlYzFGdUV1c25wRTFXVHhMdG5hbkpSVTg1amZn",
@@ -4302,9 +4303,7 @@
    "https://www.theverge.com/?p=1051811"
   ]
  },
- "_backoff": {
-  "Search Engine Land": 1798840902.2707026
- },
+ "_backoff": {},
  "_digest_last_sent_ai": "2027-01-01",
  "_digest_last_sent_seo": "2027-01-01",
  "_digest_pending": {
@@ -4742,6 +4741,16 @@
     "published": 1798808460,
     "source": "Search Engine Roundtable",
     "title": "Search News Buzz Video Recap: New Year Edition: Tools For SEO, AI Content Removal, LinkedIn Hit, SEO, PPC, Google, ChatGPT & More"
+   },
+   {
+    "extra_link": null,
+    "found_at": 1798841493.7655337,
+    "gist": "",
+    "link": "https://news.google.com/rss/articles/CBMilAFBVV95cUxOeXJ4Vmw5emZuR0tWZVk4N3A0dmNLQWFCVjlaYkNuTlFVUjdPcHBhV3pWeUpmN2x0VjR1akZ3UzVaZjJWSVV2MXdhZXdxRU9OdXFYUElTMUUtQWpJc1Q1S0c0Tjlvek1VVC0yeDdpb2pLZWJ3c1JjU1d1aDB6ZUp4NlZRUTE2SWU3d2x1YUJWVTZWemE1?oc=5",
+    "note": "",
+    "published": 1798831801,
+    "source": "Search Engine Land",
+    "title": "Search Engine Land"
    }
   ]
  },
