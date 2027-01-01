@@ -2898,6 +2898,9 @@
  },
  "Product Hunt": {
   "seen": [
+   "tag:www.producthunt.com,2005:Post/1393887",
+   "tag:www.producthunt.com,2005:Post/1390383",
+   "tag:www.producthunt.com,2005:Post/1392700",
    "tag:www.producthunt.com,2005:Post/1394004",
    "tag:www.producthunt.com,2005:Post/1393804",
    "tag:www.producthunt.com,2005:Post/1394159",
@@ -4541,6 +4544,45 @@
     "published": 1798757945,
     "source": "Product Hunt",
     "title": "VM Bridge"
+   },
+   {
+    "extra_link": [
+     "Product Hunt page",
+     "https://www.producthunt.com/products/starvessel"
+    ],
+    "found_at": 1798792274.8127658,
+    "gist": "A coding agent that shows what went into each model request",
+    "link": "https://www.producthunt.com/r/p/1393887",
+    "note": "PH, Dec 31",
+    "published": 1798726126,
+    "source": "Product Hunt",
+    "title": "StarVessel"
+   },
+   {
+    "extra_link": [
+     "Product Hunt page",
+     "https://www.producthunt.com/products/convoza-2"
+    ],
+    "found_at": 1798792274.8127658,
+    "gist": "Every chat app in one Mac window, and help with the reply",
+    "link": "https://www.producthunt.com/r/p/1390383",
+    "note": "PH, Dec 29",
+    "published": 1798577066,
+    "source": "Product Hunt",
+    "title": "Convoza"
+   },
+   {
+    "extra_link": [
+     "Product Hunt page",
+     "https://www.producthunt.com/products/blober-io"
+    ],
+    "found_at": 1798792274.8127658,
+    "gist": "Move files between 25+ clouds, iCloud and Proton included",
+    "link": "https://www.producthunt.com/r/p/1392700",
+    "note": "PH, Dec 30",
+    "published": 1798665753,
+    "source": "Product Hunt",
+    "title": "Blober.io"
    }
   ],
   "seo": []
