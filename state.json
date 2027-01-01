@@ -3469,6 +3469,7 @@
  },
  "Search Engine Journal": {
   "seen": [
+   "https://www.searchenginejournal.com/seo-highlights-and-lowlights-2026/602276/",
    "https://www.searchenginejournal.com/top-google-ads-updates-of-2026-you-need-to-revisit-for-2027/602039/",
    "https://www.searchenginejournal.com/top-reads-of-2026-you-should-read-again/601842/",
    "https://www.searchenginejournal.com/google-explains-two-factors-that-can-help-boost-seo/603222/",
@@ -4187,6 +4188,7 @@
  },
  "The Verge AI": {
   "seen": [
+   "https://www.theverge.com/?p=1062472",
    "https://www.theverge.com/?p=1057753",
    "https://www.theverge.com/?p=1063534",
    "https://www.theverge.com/?p=1063028",
@@ -4655,6 +4657,16 @@
     "published": null,
     "source": "GitHub trending",
     "title": "OpenBMB/MiniCPM-o"
+   },
+   {
+    "extra_link": null,
+    "found_at": 1798808480.9339101,
+    "gist": "As of today, AI and social media users in many states are living under new rules meant to limit online mental health hazards, rising energy costs, undisclosed AI deepfakes, and more. The laws include bans on algorithmic\u2026",
+    "link": "https://www.theverge.com/policy/1062472/state-tech-ai-laws-2027",
+    "note": "",
+    "published": 1798808400,
+    "source": "The Verge AI",
+    "title": "Meet the new tech laws of 2027"
    }
   ],
   "seo": [
@@ -4667,6 +4679,16 @@
     "published": 1798803300,
     "source": "Search Engine Roundtable",
     "title": "Google's John Mueller Working On New Year's Day 2027, Again"
+   },
+   {
+    "extra_link": null,
+    "found_at": 1798808480.9339101,
+    "gist": "From AI citations for instruction manuals to a steakhouse in a rank tracker, here are our five SEO highlights and five lowlights of 2026.",
+    "link": "https://www.searchenginejournal.com/seo-highlights-and-lowlights-2026/602276/",
+    "note": "",
+    "published": 1798808424,
+    "source": "Search Engine Journal",
+    "title": "5 SEO Highlights & 5 Lowlights To Remember From 2026"
    }
   ]
  },
