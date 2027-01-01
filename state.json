@@ -4196,6 +4196,7 @@
  },
  "The Verge AI": {
   "seen": [
+   "https://www.theverge.com/?p=1064085",
    "https://www.theverge.com/?p=1063985",
    "https://www.theverge.com/?p=1062472",
    "https://www.theverge.com/?p=1057753",
@@ -4698,6 +4699,16 @@
     "published": 1798826400,
     "source": "TechCrunch AI",
     "title": "How to regain control of your feed if you\u2019re sticking with social media"
+   },
+   {
+    "extra_link": null,
+    "found_at": 1798838155.7127464,
+    "gist": "Has someone ever recorded you with a Plaud AI voice recorder? It's possible that a hacker now has a complete recording, transcription, and / or AI summary of things you said. Plaud just announced a data breach, one\u2026",
+    "link": "https://www.theverge.com/tech/1064085/plaud-data-breach-december-2026-ai-recorder",
+    "note": "",
+    "published": 1798837711,
+    "source": "The Verge AI",
+    "title": "Plaud says a hacker may have accessed your private recordings and conversations"
    }
   ],
   "seo": [
