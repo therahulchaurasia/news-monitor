@@ -3627,6 +3627,7 @@
  },
  "Search Engine Land": {
   "seen": [
+   "CBMipgFBVV95cUxQMkIyZ0V0cHp2SVkxbWVwYy1PUHJCUlRwZzhtWjlmQ2ZQVjB3YVlFTU5KYk8yM2ZPOTFFVlA5NUExS2lyU0Y5MnZZTWZ2Zm9EZlRodG1mLWYySjNfSjFnVkdibG45VktBLV9ndHJqd1ExMGUxa0U0YS1HQ1VnVXdXX2hOS1JKekxRSG5zenNpVkZ3bk82MVgzSDkxOFVvMkhRMmxSUzJR",
    "CBMixAFBVV95cUxOVC0tSWZKbkVLUWZlekZiOXktaEtQUXF2UVBUakNVTVJ3ZFd1ZDdMWXFVSDVGdXFTM2JVUXVCY0pNUnl4T0NfSlV6SHRjNFQ4XzlIcnIxUHEteTJiOS1CTHRnclh1RWU2b0YtblBvbXZNWjhEZ3gzM1hPV0Fhbk5KZnh5TEVRVnk4X0l1TFJSRVRWSVNHUzNOT0hoMzZmczFYZTNkZG0zaU55QnlzNUdTYW5nbUhLc1pOSDFCMzJpOWNWb3hq",
    "CBMiogFBVV95cUxOaHhKeFRfdkdsN3VIYU9tSl9LU3J2QXBPbGtMaW1GbDFWYkszR2ZUMnM1WGJNNFdaODhZRDhvTEdRQnJ0X1VpVGpIZl9lSFJUVzhCRXFyQy1sdTZNVjBHNFI0allwRUtrb2loenNnTUFEUGNWX3BhTVFONzd3ckJtU19sQk9HVlFNbVB5MUliSjNlUnktcDlFdXZ2NTlnUHBHMVE",
    "CBMioAFBVV95cUxPY3lsT1Q4bnlVYmpNaklqNWRSaVI5aHFId1NNWU1SYndIN3lTeFBLRktHUFZPdm1SRHg5dkRYZGh2bi11cHNUSURVOTZGcVd3VVkxRmdDaVJjV2hjNGhkd0pVcnVhNXdDcHprN3dvYlFqWE5uU3RaTXN1bm9mWUhTekJxZXVRM2MzVUNhWVZiaFM5ZHk4MlR4amxpMU85cHox",
@@ -3967,6 +3968,7 @@
  },
  "Simon Willison": {
   "seen": [
+   "https://simonwillison.net/2027/Jan/2/trivial/",
    "https://simonwillison.net/2027/Jan/1/2026-in-llms/",
    "https://simonwillison.net/2027/Jan/1/ben-collins/",
    "https://simonwillison.net/2026/Dec/31/unkernel/",
@@ -4544,6 +4546,16 @@
     "published": null,
     "source": "GitHub trending",
     "title": "DavidHDev/react-bits"
+   },
+   {
+    "extra_link": null,
+    "found_at": 1798881352.648936,
+    "gist": "I used to joke that if a programmer said something was \"trivial\" it meant they knew how to build it, and \"non-trivial\" meant they did not know how to build it. Sadly that joke doesn't work so well any more, because\u2026",
+    "link": "https://simonwillison.net/2027/Jan/2/trivial/",
+    "note": "",
+    "published": 1798880512,
+    "source": "Simon Willison",
+    "title": "No more trivial problems"
    }
   ],
   "seo": [
@@ -4596,6 +4608,16 @@
     "published": 1798867885,
     "source": "Search Engine Land",
     "title": "Search Engine Land"
+   },
+   {
+    "extra_link": null,
+    "found_at": 1798881352.648936,
+    "gist": "",
+    "link": "https://news.google.com/rss/articles/CBMipgFBVV95cUxQMkIyZ0V0cHp2SVkxbWVwYy1PUHJCUlRwZzhtWjlmQ2ZQVjB3YVlFTU5KYk8yM2ZPOTFFVlA5NUExS2lyU0Y5MnZZTWZ2Zm9EZlRodG1mLWYySjNfSjFnVkdibG45VktBLV9ndHJqd1ExMGUxa0U0YS1HQ1VnVXdXX2hOS1JKekxRSG5zenNpVkZ3bk82MVgzSDkxOFVvMkhRMmxSUzJR?oc=5",
+    "note": "",
+    "published": 1798878583,
+    "source": "Search Engine Land",
+    "title": "Display - Search Engine Land"
    }
   ]
  },
