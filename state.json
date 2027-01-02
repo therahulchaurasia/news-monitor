@@ -2911,6 +2911,10 @@
  },
  "Product Hunt": {
   "seen": [
+   "tag:www.producthunt.com,2005:Post/1394231",
+   "tag:www.producthunt.com,2005:Post/1395915",
+   "tag:www.producthunt.com,2005:Post/1393285",
+   "tag:www.producthunt.com,2005:Post/1395901",
    "tag:www.producthunt.com,2005:Post/1393587",
    "tag:www.producthunt.com,2005:Post/1393887",
    "tag:www.producthunt.com,2005:Post/1390383",
@@ -4314,7 +4318,60 @@
  "_digest_last_sent_ai": "2027-01-02",
  "_digest_last_sent_seo": "2027-01-02",
  "_digest_pending": {
-  "ai": [],
+  "ai": [
+   {
+    "extra_link": [
+     "Product Hunt page",
+     "https://www.producthunt.com/products/spotter-7"
+    ],
+    "found_at": 1798876887.31726,
+    "gist": "See every window on your Mac, and where it is",
+    "link": "https://www.producthunt.com/r/p/1394231",
+    "note": "PH, Dec 31",
+    "published": 1798742552,
+    "source": "Product Hunt",
+    "title": "Spotter"
+   },
+   {
+    "extra_link": [
+     "Product Hunt page",
+     "https://www.producthunt.com/products/fluid-8"
+    ],
+    "found_at": 1798876887.31726,
+    "gist": "GPU machines for AI agents that you can pause and fork",
+    "link": "https://www.producthunt.com/r/p/1395915",
+    "note": "PH, Jan 1",
+    "published": 1798842706,
+    "source": "Product Hunt",
+    "title": "Fluid"
+   },
+   {
+    "extra_link": [
+     "Product Hunt page",
+     "https://www.producthunt.com/products/pastry-2"
+    ],
+    "found_at": 1798876887.31726,
+    "gist": "A Mac design app you share with Claude, Codex and Cursor",
+    "link": "https://www.producthunt.com/r/p/1393285",
+    "note": "PH, Dec 31",
+    "published": 1798701417,
+    "source": "Product Hunt",
+    "title": "Pastry"
+   },
+   {
+    "extra_link": [
+     "Product Hunt page",
+     "https://www.producthunt.com/products/lusor"
+    ],
+    "found_at": 1798876887.31726,
+    "gist": "Let your AI agent use real apps on iPhone and Android",
+    "link": "https://www.producthunt.com/r/p/1395901",
+    "note": "PH, Jan 1",
+    "published": 1798841917,
+    "source": "Product Hunt",
+    "title": "Lusor"
+   }
+  ],
   "seo": [
    {
     "extra_link": null,
