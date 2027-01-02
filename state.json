@@ -97,6 +97,14 @@
  },
  "GitHub trending": {
   "seen": [
+   "https://github.com/t8y2/motty",
+   "https://github.com/AlexsJones/llmfit",
+   "https://github.com/google/osv-scanner",
+   "https://github.com/LadybirdBrowser/ladybird",
+   "https://github.com/unslothai/unsloth",
+   "https://github.com/huggingface/speech-to-speech",
+   "https://github.com/NVIDIA/SkillEvaluator",
+   "https://github.com/DavidHDev/react-bits",
    "https://github.com/KeygraphHQ/shannon",
    "https://github.com/soxoj/maigret",
    "https://github.com/hatchet-dev/hatchet",
@@ -418,6 +426,7 @@
  },
  "Hacker News (500+ points)": {
   "seen": [
+   "https://news.ycombinator.com/item?id=51147014",
    "https://news.ycombinator.com/item?id=51146328",
    "https://news.ycombinator.com/item?id=51147917",
    "https://news.ycombinator.com/item?id=51148915",
@@ -2911,6 +2920,12 @@
  },
  "Product Hunt": {
   "seen": [
+   "tag:www.producthunt.com,2005:Post/1396158",
+   "tag:www.producthunt.com,2005:Post/1395484",
+   "tag:www.producthunt.com,2005:Post/1395493",
+   "tag:www.producthunt.com,2005:Post/1392523",
+   "tag:www.producthunt.com,2005:Post/1394461",
+   "tag:www.producthunt.com,2005:Post/1381951",
    "tag:www.producthunt.com,2005:Post/1394231",
    "tag:www.producthunt.com,2005:Post/1395915",
    "tag:www.producthunt.com,2005:Post/1393285",
@@ -3612,6 +3627,9 @@
  },
  "Search Engine Land": {
   "seen": [
+   "CBMixAFBVV95cUxOVC0tSWZKbkVLUWZlekZiOXktaEtQUXF2UVBUakNVTVJ3ZFd1ZDdMWXFVSDVGdXFTM2JVUXVCY0pNUnl4T0NfSlV6SHRjNFQ4XzlIcnIxUHEteTJiOS1CTHRnclh1RWU2b0YtblBvbXZNWjhEZ3gzM1hPV0Fhbk5KZnh5TEVRVnk4X0l1TFJSRVRWSVNHUzNOT0hoMzZmczFYZTNkZG0zaU55QnlzNUdTYW5nbUhLc1pOSDFCMzJpOWNWb3hq",
+   "CBMiogFBVV95cUxOaHhKeFRfdkdsN3VIYU9tSl9LU3J2QXBPbGtMaW1GbDFWYkszR2ZUMnM1WGJNNFdaODhZRDhvTEdRQnJ0X1VpVGpIZl9lSFJUVzhCRXFyQy1sdTZNVjBHNFI0allwRUtrb2loenNnTUFEUGNWX3BhTVFONzd3ckJtU19sQk9HVlFNbVB5MUliSjNlUnktcDlFdXZ2NTlnUHBHMVE",
+   "CBMioAFBVV95cUxPY3lsT1Q4bnlVYmpNaklqNWRSaVI5aHFId1NNWU1SYndIN3lTeFBLRktHUFZPdm1SRHg5dkRYZGh2bi11cHNUSURVOTZGcVd3VVkxRmdDaVJjV2hjNGhkd0pVcnVhNXdDcHprN3dvYlFqWE5uU3RaTXN1bm9mWUhTekJxZXVRM2MzVUNhWVZiaFM5ZHk4MlR4amxpMU85cHox",
    "CBMiqwFBVV95cUxNRFMxTm5mUTNnQldKS3hrOHdFMTAzNWRFUEV0LVROVG5wbnI1QTlvRFR6SmR0VDdhb05sMGpKdG42dXBoVzJZSTdzXy1WTnFxX29NeVNwWEpXWkxDYzNoUTVPdFE1VmlXQm5ELUk5dXNoVXpVUllGU0xsN3RuOFdOMzA0RlNMZVptZHowbGZGdjdrbi1udmpNWlZ4UWF2RDJEaTNQQ1B5MjA4X0U",
    "CBMitwFBVV95cUxQeHo1N3VTaWNJbGI3MTdicEd3YzdqcEx3VWRnb1RJTWE4TGtwa1ZfUlp6WDNvY01nQ05UNWhyMUxqVUhCelhuNDlNYjNSTjlNUE1fUVdxaGlQZ3JKalcwdm5mS2tPbkh5Q2xOSDlJeGlFY2REQ0ZYS0VjQWxUY1ktUjBDZzA4YnRGNFhxa04tWVJMMHZ6em5zRGd0UVZDR3pKeWVFNk9aaWlYMkdUMUtiN1YzVU9jSUU",
    "CBMilAFBVV95cUxOeXJ4Vmw5emZuR0tWZVk4N3A0dmNLQWFCVjlaYkNuTlFVUjdPcHBhV3pWeUpmN2x0VjR1akZ3UzVaZjJWSVV2MXdhZXdxRU9OdXFYUElTMUUtQWpJc1Q1S0c0Tjlvek1VVC0yeDdpb2pLZWJ3c1JjU1d1aDB6ZUp4NlZRUTE2SWU3d2x1YUJWVTZWemE1",
@@ -4312,9 +4330,7 @@
    "https://www.theverge.com/?p=1051811"
   ]
  },
- "_backoff": {
-  "Search Engine Land": 1798877749.9846463
- },
+ "_backoff": {},
  "_digest_last_sent_ai": "2027-01-02",
  "_digest_last_sent_seo": "2027-01-02",
  "_digest_pending": {
@@ -4370,6 +4386,164 @@
     "published": 1798841917,
     "source": "Product Hunt",
     "title": "Lusor"
+   },
+   {
+    "extra_link": [
+     "Product Hunt page",
+     "https://www.producthunt.com/products/iclare-mail"
+    ],
+    "found_at": 1798877752.31503,
+    "gist": "Open-source email client with an AI agent you control",
+    "link": "https://www.producthunt.com/r/p/1396158",
+    "note": "PH, Jan 2",
+    "published": 1798859507,
+    "source": "Product Hunt",
+    "title": "iClare Mail"
+   },
+   {
+    "extra_link": [
+     "Product Hunt page",
+     "https://www.producthunt.com/products/typekite"
+    ],
+    "found_at": 1798877752.31503,
+    "gist": "The AI keyboard that asks before it changes your text",
+    "link": "https://www.producthunt.com/r/p/1395484",
+    "note": "PH, Jan 1",
+    "published": 1798819485,
+    "source": "Product Hunt",
+    "title": "TypeKite"
+   },
+   {
+    "extra_link": [
+     "Product Hunt page",
+     "https://www.producthunt.com/products/timbrel"
+    ],
+    "found_at": 1798877752.31503,
+    "gist": "Split any song into stems and play your part",
+    "link": "https://www.producthunt.com/r/p/1395493",
+    "note": "PH, Jan 1",
+    "published": 1798819906,
+    "source": "Product Hunt",
+    "title": "Timbrel"
+   },
+   {
+    "extra_link": [
+     "Product Hunt page",
+     "https://www.producthunt.com/products/repertoire-2"
+    ],
+    "found_at": 1798877752.31503,
+    "gist": "Find and reuse your Claude Code, Codex and Cursor prompts",
+    "link": "https://www.producthunt.com/r/p/1392523",
+    "note": "PH, Dec 30",
+    "published": 1798657943,
+    "source": "Product Hunt",
+    "title": "Repertoire"
+   },
+   {
+    "extra_link": [
+     "Product Hunt page",
+     "https://www.producthunt.com/products/memo-20"
+    ],
+    "found_at": 1798877752.31503,
+    "gist": "",
+    "link": "https://www.producthunt.com/r/p/1394461",
+    "note": "PH, Dec 31",
+    "published": 1798758787,
+    "source": "Product Hunt",
+    "title": "Memo"
+   },
+   {
+    "extra_link": [
+     "Product Hunt page",
+     "https://www.producthunt.com/products/agent-doctor"
+    ],
+    "found_at": 1798877752.31503,
+    "gist": "Your AI agent got it wrong. Let a domain expert fix it.",
+    "link": "https://www.producthunt.com/r/p/1381951",
+    "note": "PH, Dec 25",
+    "published": 1798186187,
+    "source": "Product Hunt",
+    "title": "Agent Doctor"
+   },
+   {
+    "extra_link": null,
+    "found_at": 1798877752.31503,
+    "gist": "SSH, SFTP, port forwarding, VNC/RDP, AI assistant and MCP in one native window \u2014 Go desktop app on Viva, no webview. Also runs in a browser via Docker. https://motty.page English | \u7b80\u4f53\u4e2d\u6587 | \u65e5\u672c\u8a9e | \u0420\u0443\u0441\u0441\u043a\u0438\u0439 A real session\u2026",
+    "link": "https://github.com/t8y2/motty",
+    "note": "",
+    "published": null,
+    "source": "GitHub trending",
+    "title": "t8y2/motty"
+   },
+   {
+    "extra_link": null,
+    "found_at": 1798877752.31503,
+    "gist": "Hundreds of models & providers. One command to find what runs on your hardware. llmfit English \u00b7 \u4e2d\u6587 \u00b7 \u65e5\u672c\u8a9e \u00b7 Deutsch Find out which open-source Large Language Models (LLMs) your hardware can comfortably run. llmfit\u2026",
+    "link": "https://github.com/AlexsJones/llmfit",
+    "note": "",
+    "published": null,
+    "source": "GitHub trending",
+    "title": "AlexsJones/llmfit"
+   },
+   {
+    "extra_link": null,
+    "found_at": 1798877752.31503,
+    "gist": "Vulnerability scanner written in Go which uses the data provided by https://osv.dev https://google.github.io/osv-scanner/ Use OSV-Scanner to find existing vulnerabilities affecting your project's dependencies\u2026",
+    "link": "https://github.com/google/osv-scanner",
+    "note": "",
+    "published": null,
+    "source": "GitHub trending",
+    "title": "google/osv-scanner"
+   },
+   {
+    "extra_link": null,
+    "found_at": 1798877752.31503,
+    "gist": "Truly independent web browser https://ladybird.org Ladybird Ladybird is a truly independent web browser, using a novel engine based on web standards. Important Ladybird is alpha software, so some websites won\u2019t work\u2026",
+    "link": "https://github.com/LadybirdBrowser/ladybird",
+    "note": "",
+    "published": null,
+    "source": "GitHub trending",
+    "title": "LadybirdBrowser/ladybird"
+   },
+   {
+    "extra_link": null,
+    "found_at": 1798877752.31503,
+    "gist": "Run and train LLMs and diffusion models locally. Supports GGUF, MLX, Qwen4, DeepSeek-V4.1, Gemma 4, FLUX and more. https://unsloth.ai Unsloth is the first desktop app to run and train models. Features \u2022 Quickstart \u2022\u2026",
+    "link": "https://github.com/unslothai/unsloth",
+    "note": "",
+    "published": null,
+    "source": "GitHub trending",
+    "title": "unslothai/unsloth"
+   },
+   {
+    "extra_link": null,
+    "found_at": 1798877752.31503,
+    "gist": "Build voice agents with open-source models Speech To Speech: Build voice agents with open-source models A low-latency voice agent built from open models that runs entirely on your computer . One command starts a\u2026",
+    "link": "https://github.com/huggingface/speech-to-speech",
+    "note": "",
+    "published": null,
+    "source": "GitHub trending",
+    "title": "huggingface/speech-to-speech"
+   },
+   {
+    "extra_link": null,
+    "found_at": 1798877752.31503,
+    "gist": "Multi-tier framework for evaluating AI agent skills and plugins with quality gates, security scanning, harness compatibility checks, semantic overlap detection, synthetic evaluation dataset generation, and live agent\u2026",
+    "link": "https://github.com/NVIDIA/SkillEvaluator",
+    "note": "",
+    "published": null,
+    "source": "GitHub trending",
+    "title": "NVIDIA/SkillEvaluator"
+   },
+   {
+    "extra_link": null,
+    "found_at": 1798877752.31503,
+    "gist": "The largest open-source library of animated, interactive, and customizable React & Next.js components for building standout web products and experiences. Built for humans and AI agents. https://reactbits.dev Animated\u2026",
+    "link": "https://github.com/DavidHDev/react-bits",
+    "note": "",
+    "published": null,
+    "source": "GitHub trending",
+    "title": "DavidHDev/react-bits"
    }
   ],
   "seo": [
@@ -4392,6 +4566,36 @@
     "published": 1798867885,
     "source": "Search Engine Land",
     "title": "- Search Engine Land"
+   },
+   {
+    "extra_link": null,
+    "found_at": 1798877752.31503,
+    "gist": "",
+    "link": "https://news.google.com/rss/articles/CBMixAFBVV95cUxOVC0tSWZKbkVLUWZlekZiOXktaEtQUXF2UVBUakNVTVJ3ZFd1ZDdMWXFVSDVGdXFTM2JVUXVCY0pNUnl4T0NfSlV6SHRjNFQ4XzlIcnIxUHEteTJiOS1CTHRnclh1RWU2b0YtblBvbXZNWjhEZ3gzM1hPV0Fhbk5KZnh5TEVRVnk4X0l1TFJSRVRWSVNHUzNOT0hoMzZmczFYZTNkZG0zaU55QnlzNUdTYW5nbUhLc1pOSDFCMzJpOWNWb3hq?oc=5",
+    "note": "",
+    "published": 1798867885,
+    "source": "Search Engine Land",
+    "title": "- Search Engine Land"
+   },
+   {
+    "extra_link": null,
+    "found_at": 1798877752.31503,
+    "gist": "",
+    "link": "https://news.google.com/rss/articles/CBMiogFBVV95cUxOaHhKeFRfdkdsN3VIYU9tSl9LU3J2QXBPbGtMaW1GbDFWYkszR2ZUMnM1WGJNNFdaODhZRDhvTEdRQnJ0X1VpVGpIZl9lSFJUVzhCRXFyQy1sdTZNVjBHNFI0allwRUtrb2loenNnTUFEUGNWX3BhTVFONzd3ckJtU19sQk9HVlFNbVB5MUliSjNlUnktcDlFdXZ2NTlnUHBHMVE?oc=5",
+    "note": "",
+    "published": 1798867885,
+    "source": "Search Engine Land",
+    "title": "- Search Engine Land"
+   },
+   {
+    "extra_link": null,
+    "found_at": 1798877752.31503,
+    "gist": "",
+    "link": "https://news.google.com/rss/articles/CBMioAFBVV95cUxPY3lsT1Q4bnlVYmpNaklqNWRSaVI5aHFId1NNWU1SYndIN3lTeFBLRktHUFZPdm1SRHg5dkRYZGh2bi11cHNUSURVOTZGcVd3VVkxRmdDaVJjV2hjNGhkd0pVcnVhNXdDcHprN3dvYlFqWE5uU3RaTXN1bm9mWUhTekJxZXVRM2MzVUNhWVZiaFM5ZHk4MlR4amxpMU85cHox?oc=5",
+    "note": "",
+    "published": 1798867885,
+    "source": "Search Engine Land",
+    "title": "Search Engine Land"
    }
   ]
  },
