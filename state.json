@@ -3941,6 +3941,7 @@
  },
  "Simon Willison": {
   "seen": [
+   "https://simonwillison.net/2027/Jan/1/2026-in-llms/",
    "https://simonwillison.net/2027/Jan/1/ben-collins/",
    "https://simonwillison.net/2026/Dec/31/unkernel/",
    "https://simonwillison.net/2026/Dec/31/grok-5-river-1/",
@@ -4711,6 +4712,16 @@
     "published": 1798837711,
     "source": "The Verge AI",
     "title": "Plaud says a hacker may have accessed your private recordings and conversations"
+   },
+   {
+    "extra_link": null,
+    "found_at": 1798853462.2032864,
+    "gist": "2026 was an extraordinary year for LLMs. The AI labs found a business model which scored Anthropic a trillion dollar IPO. Agents are a useful category of software now. The practice of software development has been\u2026",
+    "link": "https://simonwillison.net/2027/Jan/1/2026-in-llms/",
+    "note": "",
+    "published": 1798847898,
+    "source": "Simon Willison",
+    "title": "2026 in LLMs: The year of tools in a loop"
    }
   ],
   "seo": [
